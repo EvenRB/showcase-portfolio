@@ -23,6 +23,9 @@ Menyer, knapper, hjelp, quiz, vanlige anatomiske navn og korte forklaringer. Fag
 | --- | --- |
 | `messages.txt` | Tekster i grensesnittet, `engelsk|norsk` |
 | `terms.txt` | Anatomiske navn, `engelsk|norsk|alternativt søkeord` |
+| `names.txt` | Flere anatomiske navn, samme format |
+| `latin.mjs` | Regler som setter sammen latinske og norske navn |
+| `descriptions.txt` | Beskrivelser av strukturer |
 | `summaries.txt` | Korte forklaringer |
 | `systems.txt` | Beskrivelser av kroppens systemer |
 | `generate.mjs` | Lager språkfilene |

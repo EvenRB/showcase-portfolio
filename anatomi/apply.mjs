@@ -72,6 +72,27 @@ export function EditionCredit({ norwegian }: { norwegian: boolean }) {
   );
 }
 `);
+// Medical notes are not translated yet. Show the Norwegian description first and
+// keep the English notes together in one clearly marked section.
+edit('app/Details.tsx',
+  ["  const card = note.variant ? undefined : inspectorLookup.card;", "  const card = note.variant ? undefined : inspectorLookup.card;\n  const nbCard = locale === 'nb' ? card : undefined;"],
+  ["  const testable = !!card && ", "  const testable = !!card && !nbCard && "],
+  [") : card ? (", ") : card && !nbCard ? ("],
+  ["        {reference.length > 0 && !concealed && (", `        {nbCard && !illustrated.length && (
+          <Section id="english-notes" title="Faglige detaljer (på engelsk)">
+            <dl className="medical-facts" lang="en">
+              {([['What it does', nbCard.function], ['Description', nbCard.summary], ...reference, ['Try in 3D', nbCard.explore], ['Clinical notes', nbCard.clinical]] as const)
+                .filter(([, text]) => text)
+                .map(([label, text]) => (
+                  <div className="medical-fact" key={label}><dt lang="nb">{useRelations && label === 'Attachments' ? t('Relations') : ui(label)}</dt><dd>{text}</dd></div>
+                ))}
+            </dl>
+          </Section>
+        )}
+        {reference.length > 0 && !concealed && !nbCard && (`],
+  ["{!illustrated.length && card?.explore && (", "{!illustrated.length && !nbCard && card?.explore && ("],
+  ["{!illustrated.length && card?.clinical && (", "{!illustrated.length && !nbCard && card?.clinical && ("],
+);
 const text = 'Utforsk anatomien til mann og kvinne i 3D på norsk. Uoffisiell norsk utgave av Anatomy Studio, laget av anaba5is. Gratis og åpen kildekode.';
 edit('web/index.html',
   ['<html lang="en">', '<html lang="nb">'],

@@ -1,0 +1,441 @@
+abdomen proper|Buken
+abdominal segment of trunk|Bukdelen av kroppen
+accessory subsuperior branch of posterior basal segmental artery|Ekstra subsuperior gren av den bakre basale segmentarterien
+acromial branch of thoraco-acromial artery|R. acromialis av a. thoracoacromialis
+deltoid branch of thoraco-acromial artery|R. deltoideus av a. thoracoacromialis
+anal part of perineum|Regio analis
+anastomosis|Anastomose
+arterial anastomosis|Arteriell anastomose
+venous anastomosis|Venøs anastomose
+vascular anastomosis|Karanastomose
+anatomical cavity|Hulrom
+anatomical structure|Anatomisk struktur
+anterior amygdaloid area|Area amygdaloidea anterior
+anterior branch of anterior interventricular branch of coronary artery|Fremre gren av LAD
+first anterior branch of anterior interventricular branch of coronary artery|1. fremre gren av LAD
+second anterior branch of anterior interventricular branch of coronary artery|2. fremre gren av LAD
+third anterior branch of anterior interventricular branch of coronary artery|3. fremre gren av LAD
+branch of anterior interventricular branch of coronary artery|Gren av LAD
+conus branch of anterior interventricular branch of coronary artery|R. coni arteriosi av LAD
+trunk of anterior interventricular branch of coronary artery|Stammen av LAD
+diagonal branch of anterior descending artery|R. diagonalis av LAD
+diagonal branch of anterior descending branch of coronary artery|R. diagonalis av LAD
+anterior ventricular branch of coronary artery|Fremre kammergren av kransarterien
+first anterior ventricular branch of coronary artery|1. fremre kammergren av kransarterien
+ventricular branch of coronary artery|Kammergren av kransarterien
+posterior interventricular branch of coronary artery|R. interventricularis posterior
+posterior descending branch of circumflex branch of coronary artery|Bakre nedstigende gren av r. circumflexus
+anterior cardiac venous tree|Fremre hjertevener
+anterior cortical nucleus|Nucleus corticalis anterior
+posterior cortical nucleus|Nucleus corticalis posterior
+anterior intermediate orbital gyrus|Gyrus orbitalis intermedius anterior
+posterior intermediate orbital gyrus|Gyrus orbitalis intermedius posterior
+anterior nuclear complex of thalamus|Nuclei anteriores thalami
+anterior olfactory nucleus|Nucleus olfactorius anterior
+anterior sector of liver|Fremre leversektor
+posterior sector of liver|Bakre leversektor
+region of anterior sector of liver (in-vivo)|Område i fremre leversektor
+region of posterior sector of liver (in-vivo)|Område i bakre leversektor
+anterior suboccipital muscle|Fremre suboksipitalmuskel
+posterior suboccipital muscle|Bakre suboksipitalmuskel
+anterior temporal branch of lateral occipital artery|R. temporalis anterior av a. occipitalis lateralis
+middle temporal branch of lateral occipital artery|R. temporalis medius av a. occipitalis lateralis
+set of posterior temporal branches of lateral occipital artery|Rr. temporales posteriores av a. occipitalis lateralis
+middle temporal branch of middle cerebral artery|R. temporalis medius av a. cerebri media
+posterior temporal branch of middle cerebral artery|R. temporalis posterior av a. cerebri media
+temporo-occipital branch of middle cerebral artery|R. temporooccipitalis av a. cerebri media
+antero-medial basal segmental artery|Anteromedial basal segmentarterie
+anteroinferior segment|Nedre fremre segment
+anterosuperior segment|Øvre fremre segment
+posteroinferior segment|Nedre bakre segment
+posterosuperior segment|Øvre bakre segment
+anterolateral segment|Fremre laterale segment
+inferomedial segment|Nedre mediale segment
+superomedial segment|Øvre mediale segment
+superomedial segment 1|Øvre mediale segment 1
+anterolateral central branch of middle cerebral artery|Anterolateral sentral gren av a. cerebri media
+anterolateral head of lateral papillary muscle of ventricle|Fremre laterale hode av lateral papillemuskel
+apical part of apical segmental artery|Apikal del av den apikale segmentarterien
+apical part of apical segmental vein|Apikal del av den apikale segmentvenen
+apical part of posterior segmental artery|Apikal del av den bakre segmentarterien
+apicoposterior division of upper lobar artery|Apikoposterior gren av overlappsarterien
+apicoposterior segmental vein|Apikoposterior segmentvene
+archicortex|Archicortex
+arterial trunk|Arteriestamme
+venous trunk|Venestamme
+nerve trunk|Nervestamme
+arteries of gallbladder|Galleblærens arterier
+arteries of heart|Hjertets arterier
+arteries of kidney|Nyrens arterier
+arteries of large intestine|Tykktarmens arterier
+arteries of liver|Leverens arterier
+arteries of spleen|Miltens arterier
+veins of gallbladder|Galleblærens vener
+veins of heart|Hjertets vener
+veins of kidney|Nyrens vener
+veins of large intestine|Tykktarmens vener
+veins of liver|Leverens vener
+veins of spleen|Miltens vener
+blood vasculature|Blodårer
+blood vasculature of eye|Øyets blodårer
+blood vasculature of gallbladder|Galleblærens blodårer
+blood vasculature of heart|Hjertets blodårer
+blood vasculature of kidney|Nyrens blodårer
+blood vasculature of large intestine|Tykktarmens blodårer
+blood vasculature of liver|Leverens blodårer
+blood vasculature of spleen|Miltens blodårer
+blood vasculature of uterus|Livmorens blodårer
+articular disk of symphysis|Discus interpubicus
+autonomic ganglion|Autonomt ganglion
+parasympathetic ganglion|Parasympatisk ganglion
+cranial parasympathetic ganglion|Parasympatisk ganglion i hodet
+basal segmental bronchial tree|Basale segmentbronkier med grener
+basolateral nucleus basal nucleus|Nucleus basalis lateralis amygdalae
+basomedial nucleus accessory basal nucleus|Nucleus basalis medialis amygdalae
+bed nucleus of stria terminalis|Nucleus striae terminalis
+body wall|Kroppsveggen
+bodyparts3d 4.3 phrenic trunk and branches|Mellomgulvsnerven med grener (BodyParts3D 4.3)
+bodyparts3d 4.3 recurrent laryngeal nerves|Nn. laryngei recurrentes (BodyParts3D 4.3)
+bone organ|Bein
+bony part of nasal septum|Pars ossea septi nasi
+cartilaginous part of nasal septum|Pars cartilaginea septi nasi
+branch of anterior choroidal artery to posterior limb of internal capsule|Gren av a. choroidea anterior til crus posterius capsulae internae
+branch of arterial anastomosis|Gren av arteriell anastomose
+branch of middle cerebral artery to angular gyrus|R. gyri angularis av a. cerebri media
+branch of pontine artery|Gren av a. pontis
+lateral branch of pontine artery|Lateral gren av a. pontis
+medial branch of pontine artery|Medial gren av a. pontis
+pontine artery|A. pontis
+branch of postcommunicating part of anterior cerebral artery|Gren av pars postcommunicalis av a. cerebri anterior
+branch of sphenoid part of middle cerebral artery|Gren av pars sphenoidalis av a. cerebri media
+sphenoid part of middle cerebral artery|Pars sphenoidalis av a. cerebri media
+insular part of middle cerebral artery|Pars insularis av a. cerebri media
+inferior terminal branch of middle cerebral artery|Nedre endegren av a. cerebri media
+superior terminal branch of middle cerebral artery|Øvre endegren av a. cerebri media
+trunk of inferior terminal branch of middle cerebral artery|Stammen av nedre endegren av a. cerebri media
+cartilage organ|Brusk
+cartilaginous skeleton of external nose|Den ytre nesens bruskskjelett
+cartilaginous skeleton of nose|Nesens bruskskjelett
+nasal cartilage|Nesebrusk
+nasal septum|Septum nasi
+septum of internal nose|Septum nasi
+skeleton of nasal septum|Neseskilleveggens skjelett
+nasal skeleton|Nesens skjelett
+osseous skeleton of external nose|Den ytre nesens beinskjelett
+osseous skeleton of internal nose|Den indre nesens beinskjelett
+osseous skeleton of nose|Nesens beinskjelett
+cauda equina (lumbar portion)|Cauda equina (lendedelen)
+caudate lobe branch of hepatic artery|Gren av leverarterien til lobus caudatus
+caudate lobe branch of portal vein|Gren av portvenen til lobus caudatus
+caudate lobe tributary of hepatic biliary tree|Galleganger fra lobus caudatus
+duct of caudate lobe of liver|Gallegang fra lobus caudatus
+central canal of medulla oblongata|Canalis centralis i den forlengede marg
+central nuclear group|Sentral kjernegruppe
+centromedian nucleus of thalamus|Nucleus centromedianus thalami
+mediodorsal nucleus of thalamus|Nucleus mediodorsalis thalami
+parafascicular nucleus of thalamus|Nucleus parafascicularis thalami
+reuniens nucleus medioventral nucleus of thalamus|Nucleus reuniens thalami
+midline nuclear complex|Midtlinjekjernene
+nucleus of thalamus|Thalamuskjerne
+nucleus of brain|Hjernekjerne
+dorsal lateral geniculate nucleus|Nucleus dorsalis corporis geniculati lateralis
+medial geniculate nuclei|Nuclei corporis geniculati medialis
+subthalamic nucleus|Nucleus subthalamicus
+red nucleus|Nucleus ruber
+intermediate hypothalamic region|Regio hypothalamica intermedia
+chamber of eyeball|Øyekammer
+fibrous layer of eyeball|Øyets fiberhinne
+vascular layer of eyeball|Øyets årehinne (uvea)
+layer of wall of eyeball|Lag i øyeveggen
+muscles of eye|Øyemuskler
+communicating branch of nasociliary nerve with ciliary ganglion|R. communicans fra n. nasociliaris til ganglion ciliare
+constrictor muscle of pharynx|M. constrictor pharyngis
+content of abdomen|Bukinnhold
+content of thorax|Innhold i brysthulen
+content of mediastinum (selected structures)|Innhold i mediastinum (utvalg)
+content of anterior mediastinum (selected structures)|Innhold i fremre mediastinum (utvalg)
+content of middle mediastinum (selected structures)|Innhold i midtre mediastinum (utvalg)
+content of posterior mediastinum (selected structures)|Innhold i bakre mediastinum (utvalg)
+content of superior mediastinum (selected structures)|Innhold i øvre mediastinum (utvalg)
+content of inferior mediastinum (selected structures)|Innhold i nedre mediastinum (utvalg)
+coronary sinus tree|Sinus coronarius med grener
+couinaud liver segment|Leversegment etter Couinaud
+cricothyroid|M. cricothyroideus
+oblique part of cricothyroid|Pars obliqua av m. cricothyroideus
+straight part of cricothyroid|Pars recta av m. cricothyroideus
+decussation|Krysning
+superficial cardiac plexus region|Overflatisk del av plexus cardiacus (område)
+deep cardiac plexus region|Dyp del av plexus cardiacus (område)
+extrinsic muscle of shoulder|Ytre skuldermuskel
+deep extrinsic muscle of shoulder|Dyp ytre skuldermuskel
+intrinsic muscle of shoulder|Indre skuldermuskel
+extrinsic muscle of tongue|Ytre tungemuskel
+intrinsic muscle of larynx|Indre strupemuskel
+intrinsic muscle of hand|Kort håndmuskel
+intrinsic muscle of foot|Kort fotmuskel
+intrinsic muscle of dorsum of foot|Kort muskel på fotryggen
+intrinsic muscle of plantar part of foot|Kort muskel i fotsålen
+extrinsic ligament of larynx|Ytre bånd ved strupehodet
+intrinsic ligament of larynx|Indre bånd i strupehodet
+postvertebral muscle|Ryggmuskel
+deep postvertebral muscle|Dyp ryggmuskel
+intermediate postvertebral muscle|Midtre ryggmuskel
+superficial postvertebral muscle|Overflatisk ryggmuskel
+prevertebral muscle|Prevertebral muskel
+dorsal carpal branch of radial artery|R. carpalis dorsalis av a. radialis
+dorsal carpal branch of ulnar artery|R. carpalis dorsalis av a. ulnaris
+dorsum of nose|Neseryggen
+duct|Gang
+ducts of gallbladder|Galleblærens ganger
+ducts of liver|Leverens galleganger
+ducts of pancreas|Bukspyttkjertelens ganger
+pancreatic duct tree|Bukspyttkjertelens gangsystem
+pancreaticobiliary system|Galleveier og bukspyttkjertel
+fibrous ring of mitral valve|Anulus fibrosus i mitralklaffen
+frontal agranular insular cortex area fl|Frontal agranulær insulabark (FI)
+temporal agranular insular cortex area tl|Temporal agranulær insulabark (TI)
+frontal part of head|Regio frontalis
+occipital part of head|Regio occipitalis
+parietal part of head|Regio parietalis
+frontomarginal gyrus|Gyrus frontomarginalis
+rostral gyrus|Gyrus rostralis
+paracingulate gyrus|Gyrus paracinguli
+lateral olfactory gyrus|Gyrus olfactorius lateralis
+ingulo parahippocampal isthmus|Isthmus gyri cinguli
+perirhinal gyrus rostral part of fugt|Gyrus perirhinalis
+piriform region|Piriform bark
+prefrontal cortex|Prefrontal bark
+hippocampal formation|Hippocampusformasjonen
+parietal operculum|Operculum parietale
+posteroventral putamen|Bakre nedre putamen
+midbrain tectum|Tectum mesencephali
+segment of midbrain tectum|Del av tectum mesencephali
+metencephalon|Metencephalon
+segment of metencephalon|Del av metencephalon
+hemiliver|Leverhalvdel
+liver lateral lobe|Lateral leverlapp
+liver medial lobe|Medial leverlapp
+hepatovenous subsector|Leverundersektor
+hilum|Hilum
+hilum lower|Hilum, nedre del
+hilum middle|Hilum, midtre del
+hilum upper|Hilum, øvre del
+hypoglossal nerve (xii)|N. hypoglossus (XII)
+trigeminal nerve (v)|N. trigeminus (V)
+hypothalamic branch of posterior communicating artery|R. hypothalamicus av a. communicans posterior
+inferior division of upper lobe part of bronchial tree|Nedre del av overlappens bronkietre
+superior division of upper lobe part of bronchial tree|Øvre del av overlappens bronkietre
+upper lobe part of bronchial tree|Overlappens bronkietre
+middle lobe part of bronchial tree|Midtlappens bronkietre
+lower lobe part of bronchial tree|Underlappens bronkietre
+inferomedial part of bronchial tree|Nedre mediale del av bronkietreet
+pulmonary segment of bronchial tree|Lungedelen av bronkietreet
+inferior lingular bronchial tree|Nedre lingulabronkie med grener
+superior lingular bronchial tree|Øvre lingulabronkie med grener
+lingula inferior bronchi|Nedre lingulabronkie
+lobar bronchus|Lappebronkie
+tertiary bronchi|Segmentbronkier
+tracheobronchial tree|Luftrøret og bronkietreet
+segment of tracheobronchial tree|Del av luftrøret og bronkietreet
+thoracic part of tracheobronchial tree|Brystdelen av luftrøret og bronkietreet
+respiratory tract|Luftveiene
+lower respiratory tract|Nedre luftveier
+upper urinary tract|Øvre urinveier
+lower urinary tract|Nedre urinveier
+renal calyx|Nyrekalk
+renal pelvis ureter|Nyrebekken og urinleder
+inferior segmental branch of renal artery|Nedre segmentgren av a. renalis
+superior segmental branch of renal artery|Øvre segmentgren av a. renalis
+posterior segmental branch of renal artery|Bakre segmentgren av a. renalis
+ureteric segment of renal artery|Rr. ureterici av a. renalis
+inferior systemic venous tree|Nedre hulvene med grener
+superior systemic venous tree|Øvre hulvene med grener
+subdivision of inferior vena caval tree|Del av nedre hulvenes område
+subdivision of superior vena caval tree|Del av øvre hulvenes område
+vena cava|Hulvene
+inferomedial branch of pulmonary artery|Nedre mediale gren av lungearterien
+inflow part of ventricle|Innløpsdel av hjertekammer
+outflow part of ventricle|Utløpsdel av hjertekammer
+outflow part of atrium|Utløpsdel av forkammer
+wall of inflow part of ventricle|Vegg i hjertekammerets innløpsdel
+myocardium of ventricle proper|Hjertekammerets muskellag
+subendocardial layer of myocardium of ventricle|Subendokardialt muskellag i hjertekammer
+myocardial zone 4|Hjertemuskelsone 4
+myocardial zone 11|Hjertemuskelsone 11
+myocardial zone 12|Hjertemuskelsone 12
+subaortic curtain of ventricle|Subaortalt bindevev i hjertekammer
+side of heart|Hjertehalvdel
+intermediate tendon|Mellomsene
+tendon|Sene
+retinaculum|Retinaculum
+intermediomedial branch of callosomarginal artery|R. frontalis intermediomedialis av a. callosomarginalis
+posteromedial branch of callosomarginal artery|R. frontalis posteromedialis av a. callosomarginalis
+paracentral branch of callosomarginal artery|R. paracentralis av a. callosomarginalis
+precuneal branch of pericallosal artery|R. precunealis av a. pericallosa
+interosseous of foot|Interosseusmuskel i foten
+plantar interosseous of foot|Plantar interosseusmuskel i foten
+lumbrical of foot|Lumbrikalmuskel i foten
+intertransversarius muscle|M. intertransversarius
+lumbar intertransversarius|M. intertransversarius lumborum
+intracranial branch of vertebral artery|Intrakranial gren av a. vertebralis
+intrapulmonary part of inferior pulmonary vein|Nedre lungevene, del inne i lungen
+intrapulmonary part of superior pulmonary vein|Øvre lungevene, del inne i lungen
+intrapulmonary part of pulmonary artery|Lungearterie, del inne i lungen
+trunk of intrapulmonary vein|Stamme av vene inne i lungen
+investing fascia of forearm|Fascia antebrachii
+investing fascia of lower limb|Beinets muskelfascie
+investing fascia of free lower limb|Beinets muskelfascie
+investing fascia of upper limb|Armens muskelfascie
+investing fascia of free upper limb|Armens muskelfascie
+investing fascia of thigh|Fascia lata
+investing fascia of wrist|Håndleddets fascie
+zone of fascia lata|Del av fascia lata
+zone of investing fascia of thigh|Del av fascia lata
+zone of investing fascia of lower limb|Del av beinets muskelfascie
+zone of investing fascia of free lower limb|Del av beinets muskelfascie
+laterobasal branch of posterior basal segmental artery|Laterobasal gren av den bakre basale segmentarterien
+mediobasal branch of posterior basal segmental artery|Mediobasal gren av den bakre basale segmentarterien
+leg muscles (donor)|Leggmuskler (giver)
+muscles of the hip (donor)|Hoftemuskler (giver)
+muscles of the lower leg (donor)|Leggmuskler (giver)
+muscles of the thigh (donor)|Lårmuskler (giver)
+thigh vessel (identity uncertain)|Blodåre i låret (usikker identitet)
+ligaments of uterus and ovaries|Livmorens og eggstokkenes bånd
+ligamentum arteriosum|Ligamentum arteriosum
+ligamentum arteriosum (diagram)|Ligamentum arteriosum (skjematisk)
+lobe branch of hepatic artery|Lappegren av leverarterien
+subdivision of lobe branch of hepatic artery|Undergren av leverarteriens lappegren
+middle hepatic artery branch of hepatic artery|A. hepatica media
+lumbosacral plexus|Plexus lumbosacralis
+major salivary gland|Stor spyttkjertel
+mammary gland locations|Brystkjertlenes plassering
+mediastinal lymph nodes|Lymfeknuter i mediastinum
+mesentery of large intestine|Tykktarmens krøs
+muscle layer of large intestine|Tykktarmens muskellag
+taenia coli|Taenia coli
+peritoneal mesentery|Tarmkrøs
+peritoneal sac|Bukhinnesekken
+peritoneum (selected mesenteries)|Bukhinnen (utvalgte krøs)
+visceral peritoneum (selected mesenteries)|Peritoneum viscerale (utvalgte krøs)
+region of visceral peritoneum|Del av peritoneum viscerale
+middle and inner ear|Mellomøret og det indre øret
+vestibule and semicircular canals|Vestibulum og buegangene
+middle collateral branch of deep brachial artery|A. collateralis media
+radial collateral branch of deep brachial artery|A. collateralis radialis
+mons pubis|Mons pubis
+musculature|Muskulatur
+muscle organ|Muskel
+neurocranium|Neurocranium
+viscerocranium|Viscerocranium
+oblique pericardial sinus|Sinus obliquus pericardii
+transverse pericardial sinus|Sinus transversus pericardii
+pericardial sinuses|Hjerteposens sinuser
+obturator muscle|M. obturatorius
+orbital compartment|Øyehulerommet
+orbital content|Øyehulens innhold
+orbital part of eye|Øyets del i øyehulen
+patellar part of knee|Kneets fremside
+pectoral muscle|Brystmuskel
+pectoral part of chest|Regio pectoralis
+sternal part of chest|Regio sternalis
+pectoral part of pectoral girdle|Brystdel av skulderbuen
+scapular part of pectoral girdle|Skulderbladsdel av skulderbuen
+shoulder girdle|Skulderbue
+pelvic skeleton|Bekkenskjelettet
+pelvic wall|Bekkenveggen
+side of bony pelvis|Bekkenhalvdel
+side of internal nose|Nesehulehalvdel
+side of rib cage|Brystkassehalvdel
+pericardial branch of phrenic nerve (bodyparts3d 4.3)|R. pericardiacus av n. phrenicus (BodyParts3D 4.3)
+phrenic nerve (bodyparts3d 4.3)|N. phrenicus (BodyParts3D 4.3)
+phrenic nerve (estimated course)|N. phrenicus (anslått forløp)
+phrenic nerves (estimated courses)|Nn. phrenici (anslåtte forløp)
+phrenico-abdominal branches (bodyparts3d 4.3)|Rr. phrenicoabdominales (BodyParts3D 4.3)
+phrenico-abdominal branches (inferred) (bodyparts3d 4.3)|Rr. phrenicoabdominales (utledet) (BodyParts3D 4.3)
+recurrent laryngeal nerve (bodyparts3d 4.3)|N. laryngeus recurrens (BodyParts3D 4.3)
+recurrent laryngeal nerve (estimated course)|N. laryngeus recurrens (anslått forløp)
+recurrent laryngeal nerves (estimated courses)|Nn. laryngei recurrentes (anslåtte forløp)
+perineal muscle|Muskel i mellomkjøttet
+plantar tarsal ligament|Plantart fotrotsbånd
+tarsal ligament|Fotrotsbånd
+portal venous system|Portvenesystemet
+portal venous tree|Portvenen med grener
+postcommunicating part of posterior cerebral artery|Pars postcommunicalis av a. cerebri posterior
+precommunicating part of posterior cerebral artery|Pars precommunicalis av a. cerebri posterior
+posteromedial central branch of posterior cerebral artery|Posteromedial sentral gren av a. cerebri posterior
+superior vermian branch of medial branch of superior cerebellar artery|A. vermis superior
+posterior abdominal wall|Bakre bukvegg
+posterior thoracic wall|Bakre brystvegg
+thoracic wall|Brystveggen
+wall of abdomen proper|Bukveggen
+thoracic segment of trunk|Brystdelen av kroppen
+pulmonary arterial tree|Lungearteriene
+pulmonary arterial trunk|Lungearteriestamme
+pulmonary vascular system|Lungekretsløpets blodårer
+pulmonary venous tree organ|Lungevenene
+pulmopleural compartment|Lunge med lungesekk
+ribs|Ribbein
+sacrum and coccyx|Korsbeinet og halebeinet
+scalene muscle|M. scalenus
+vertical intermediate part of longus colli|Midtre rette del av longus colli
+secondary canine tooth|Hjørnetann (permanent)
+secondary incisor tooth|Fortann (permanent)
+secondary molar tooth|Jeksel (permanent)
+tooth row|Tannrekke
+secondary palate|Den sekundære ganen
+uvula|Drøvel
+segment of thoracic aorta|Del av brystaorta
+set of calcaneal branches of posterior tibial artery|Rr. calcanei av a. tibialis posterior
+set of cervical vertebrae|Halsvirvlene
+set of thoracic vertebrae|Brystvirvlene
+set of lumbar vertebrae|Lendevirvlene
+set of esophageal branches of thoracic aorta|Rr. oesophageales av brystaorta
+set of facial hairs|Ansiktshår
+set of plantar digital arteries proper|Aa. digitales plantares propriae
+skeletal ligament|Leddbånd
+skeleton (in vivo)|Skjelett (levende person)
+visible human female ct skeleton|CT-skjelett fra Visible Human Female
+skin appendage|Hudvedheng
+spinal cord and lumbar cauda equina|Ryggmargen og cauda equina i lenden
+spinal cord gray matter horns|Ryggmargens grå horn
+subcutaneous abdominal adipose tissue|Underhudsfett på buken
+visceral adipose|Fettvev rundt indre organer
+subsegmental part of anterior basal segmental artery|Undergren av den fremre basale segmentarterien
+subsegmental part of anterior segmental artery|Undergren av den fremre segmentarterien
+subsegmental part of anterior segmental vein|Undergren av den fremre segmentvenen
+subsegmental part of apical segmental artery|Undergren av den apikale segmentarterien
+subsegmental part of apical segmental vein|Undergren av den apikale segmentvenen
+subsegmental part of lateral basal segmental artery|Undergren av den laterale basale segmentarterien
+subsegmental part of lateral segmental artery|Undergren av den laterale segmentarterien
+subsegmental part of lateral segmental vein|Undergren av den laterale segmentvenen
+subsegmental part of medial segmental artery|Undergren av den mediale segmentarterien
+subsegmental part of medial segmental vein|Undergren av den mediale segmentvenen
+subsegmental part of posterior basal segmental artery|Undergren av den bakre basale segmentarterien
+subsegmental part of posterior segmental artery|Undergren av den bakre segmentarterien
+subsegmental part of superior segmental artery|Undergren av den øvre segmentarterien
+subsegmental pulmonary artery|Subsegmental lungearterie
+subsegmental pulmonary vein|Subsegmental lungevene
+upper lobar vein|Overlappsvene
+supreme intercostal artery|A. intercostalis suprema
+systemic arterial system|Det store kretsløpets arterier
+systemic arterial tree|Det store kretsløpets arterier
+systemic venous system|Det store kretsløpets vener
+systemic artery|Arterie i det store kretsløpet
+systemic vein|Vene i det store kretsløpet
+thyrocervical artery|Truncus thyrocervicalis
+subdivision of thyrocervical artery|Gren av truncus thyrocervicalis
+thyrohyoid ligament|Ligamentum thyrohyoideum
+tributary of plantar venous arch|Sidegren til arcus venosus plantaris
+tributary of venous anastomosis|Sidegren til venøs anastomose
+umbilical|Navleregionen
+upper limbs|Armene
+variant artery|Variabel arterie
+variant bronchial artery|Variabel bronkialarterie
+ventricular system of brain|Hjernens ventrikkelsystem
+region of ventricular system of brain|Del av hjernens ventrikkelsystem
+subdivision of subarachnoid space|Del av subaraknoidalrommet
+subdivision of cranial dura mater|Del av den harde hjernehinnen
+subdivision of laryngopharynx|Del av laryngopharynx
+subdivision of cerebral part of internal carotid artery|Del av pars cerebralis av a. carotis interna
+subdivision of external iliac artery proper|Del av a. iliaca externa
+whole body|Hele kroppen

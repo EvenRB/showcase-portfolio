@@ -941,7 +941,7 @@ Correct. {text}|Riktig. {text}
 You selected {name}. Try another landmark.|Du valgte {name}. Prøv et annet landemerke.
 Return to {name}|Tilbake til {name}
 Part of {name}|Del av {name}
-{name} overview|Oversikt over {name}
+{name} overview|{name}, oversikt
 Attachments and blood supply|Fester og blodforsyning
 Attachments and nerve supply|Fester og nerveforsyning
 In the reference pose.|I modellens stilling.
@@ -1020,3 +1020,264 @@ Vertebrae follow the BoneHub labels for this specimen, counted down from C1. She
 Courtesy of the U.S. National Library of Medicine|Gjengitt med velvilje fra U.S. National Library of Medicine
 Shared surface · {name}|Delt overflate · {name}
 In this model, “{selected}” and “{part}” use the same 3D surface.|I denne modellen bruker «{selected}» og «{part}» samme 3D-overflate.
+Compare the paired nerves at the brainstem and follow their courses toward the orbits and ears.|Sammenlign nerveparene ved hjernestammen, og følg dem mot øyehulene og ørene.
+Inspect maxillary and mandibular branches alongside the jaws and tongue.|Se på grenene til n. maxillaris og n. mandibularis langs kjevene og tungen.
+Find C1 through C8, the ansa cervicalis and branches to the shoulder.|Finn C1 til C8, ansa cervicalis og grenene til skulderen.
+Inspect the proximal anterior interosseous segment and selected palmar digital branches.|Se på den øvre delen av n. interosseus anterior og et utvalg grener til fingrene.
+Trace the pectoral, subscapular, scapular and thoracodorsal branches near the brachial plexus.|Følg nervegrenene til bryst, skulderblad og rygg ved armnervefletningen.
+Inspect the anterior interosseous nerve and median nerve branches to the thumb, index, middle and ring fingers.|Se på n. interosseus anterior og grenene fra n. medianus til tommelen, pekefingeren, langfingeren og ringfingeren.
+Paired CT muscle groups alongside the spine. Individual muscles are not segmented.|Muskelgrupper fra CT på hver side av ryggraden. Enkeltmuskler er ikke skilt ut.
+Right cervical nerves (mirrored)|Høyre halsnerver (speilvendt)
+Phrenic nerves|Mellomgulvsnervene
+Recurrent laryngeal nerves|Nn. laryngei recurrentes
+Recurrent laryngeal nerve|N. laryngeus recurrens
+Thoracic splanchnic nerves|Nn. splanchnici thoracici
+Cardiac plexus|Plexus cardiacus
+Cisterna chyli|Cisterna chyli
+Ligamentum arteriosum|Ligamentum arteriosum
+Pericardial sinuses|Hjerteposens sinuser
+BodyParts3D 4.3 phrenic trunk and branches|Mellomgulvsnerven med grener (BodyParts3D 4.3)
+BodyParts3D 4.3 recurrent laryngeal nerves|Nn. laryngei recurrentes (BodyParts3D 4.3)
+Gluteus maximus, tensor fasciae latae, sartorius, rectus femoris, gracilis, hamstrings, gastrocnemius, and tibialis anterior over the deep lower limb.|Gluteus maximus, tensor fasciae latae, sartorius, rectus femoris, gracilis, hamstringmusklene, gastrocnemius og tibialis anterior over de dypere lagene i beinet.
+Gluteus medius and minimus, piriformis, iliopsoas, vasti, hip adductors, soleus, deep posterior leg compartment, and intrinsic foot muscles.|Gluteus medius og minimus, piriformis, iliopsoas, vastusmusklene, adduktorene, soleus, de dype leggmusklene bak og de små fotmusklene.
+Sciatic, femoral, obturator, tibial, and fibular nerves with iliac, femoral, popliteal, tibial, fibular, and plantar vessels.|N. ischiadicus, n. femoralis, n. obturatorius, n. tibialis og nn. fibulares, med de store blodårene i bekkenet, låret, kneet, leggen og foten.
+Iliotibial tracts, leg interosseous membranes, calcaneal tendons, and long plantar ligaments stabilizing the lower limb skeleton.|Tractus iliotibialis, membrana interossea i leggen, akillessenene og de lange fotsålebåndene som stabiliserer beinet.
+Hip bones, femora, patellae, tibiae, fibulae, tarsals, metatarsals, foot sesamoids, and phalanges of the toes.|Hoftebein, lårbein, kneskåler, skinnebein, leggbein, fotrotsknokler, mellomfotsbein, sesambein og tåknokler.
+Deltoid, biceps brachii, triceps brachii, brachioradialis, and superficial forearm flexors and extensors over the deep upper limb.|Deltoideus, biceps brachii, triceps brachii, brachioradialis og de overflatiske bøye- og strekkemusklene i underarmen.
+Rotator cuff (supraspinatus, infraspinatus, teres minor, subscapularis), teres major, brachialis, coracobrachialis, supinator, pronator quadratus, and deep forearm and hand muscles.|Rotatorcuffen (supraspinatus, infraspinatus, teres minor og subscapularis), teres major, brachialis, coracobrachialis, supinator, pronator quadratus og dype muskler i underarm og hånd.
+Brachial plexus, axillary, musculocutaneous, radial, median, ulnar, suprascapular, and long thoracic nerves with subclavian, axillary, brachial, radial, and ulnar vessels.|Armnervefletningen og de store nervene i armen, med blodårene i armhulen, overarmen og underarmen.
+Forearm interosseous membranes and wrist flexor retinacula stabilizing the upper limb skeleton.|Membrana interossea i underarmen og båndene ved håndleddet som stabiliserer armen.
+Clavicles, scapulae, humeri, radii, ulnae, carpals, metacarpals, and phalanges of the hand.|Kragebein, skulderblad, overarmsbein, spolebein, albuebein, håndrotsknokler, mellomhåndsbein og fingerknokler.
+Descending, transverse, and ascending parts of the trapezius spanning the superficial upper and middle back.|De nedre, midtre og øvre delene av trapezius, over øvre og midtre del av ryggen.
+Rhomboid major, rhomboid minor, levator scapulae, and serratus posterior superior and inferior.|Rhomboideus major og minor, levator scapulae og serratus posterior superior og inferior.
+Splenius capitis and cervicis, erector spinae (iliocostalis, longissimus, spinalis), transversospinalis (semispinalis, rotatores), interspinales, intertransversarii, and suboccipital muscles.|Splenius capitis og cervicis, erector spinae, transversospinalis, interspinales, intertransversarii og de små nakkemusklene.
+Cervical, thoracic, and lumbar vertebrae (including atlas and axis), intervertebral disks, spinal cord, lumbar cauda equina, sacrum, and ribs.|Hals-, bryst- og lendevirvler, mellomvirvelskiver, ryggmargen, cauda equina, korsbeinet og ribbeina.
+Platysma, sternocleidomastoid, and superficial cervical cutaneous nerves (great auricular and supraclavicular nerves).|Platysma, sternocleidomastoideus og overflatiske hudnerver i halsen.
+Infrahyoid and suprahyoid muscles, hyoid bone, thyroid gland, inferior thyroid arteries, submandibular and sublingual glands, and pretracheal lymph nodes.|Musklene over og under tungebeinet, tungebeinet, skjoldbruskkjertelen, blodårene til den, spyttkjertlene og lymfeknuter foran luftrøret.
+Common and internal carotid arteries, internal jugular veins, thyrocervical, costocervical, and vertebral vessels, vagus, cranial nerves IX/XI/XII, ansa cervicalis, and cervical spinal nerves.|Halsarteriene, indre halsvener, vertebralarteriene, vagusnerven, hjernenerve IX, XI og XII, ansa cervicalis og spinalnervene i halsen.
+Laryngeal cartilages, ligaments, and intrinsic muscles, pharyngeal constrictors and longitudinal muscles, trachea, esophagus, and paratracheal lymph nodes.|Strupehodets brusker, bånd og muskler, svelgmusklene, luftrøret, spiserøret og lymfeknuter langs luftrøret.
+Anterior, middle, and posterior scalenes, longus colli, longus capitis, rectus capitis anterior and lateralis, cervical vertebrae (C1–C7), and cervical intervertebral disks.|Scalenusmusklene, longus colli, longus capitis, de korte hodemusklene, halsvirvlene C1–C7 og mellomvirvelskivene.
+Urinary bladder, urethra, ureters, prostate, seminal vesicles, deferent ducts, testes, epididymides, penis, and rectum.|Urinblære, urinrør, urinledere, prostata, sædblærer, sædledere, testikler, bitestikler, penis og endetarm.
+Levator ani (puborectalis, pubococcygeus, iliococcygeus), coccygeus, external anal sphincter, tendinous arch of levator ani, and deep pelvic wall muscles (piriformis, obturator internus, iliacus).|Levator ani, coccygeus, endetarmens ytre lukkemuskel og de dype musklene i bekkenveggen (piriformis, obturator internus og iliacus).
+Common, internal, and external iliac vessels, internal pudendal, obturator, gluteal, sacral, iliolumbar, and superior rectal vessels, sciatic and obturator nerves, and common and external iliac lymph nodes.|Felles, indre og ytre bekkenårer med grener, n. ischiadicus og n. obturatorius, og lymfeknuter i bekkenet.
+Left and right hip bones (ilium, ischium, pubis) and the sacrum forming the bony pelvic girdle.|Høyre og venstre hoftebein (tarmbein, sittebein og skambein) og korsbeinet, som sammen danner bekkenringen.
+External abdominal oblique, superficial epigastric vessels, and superficial inguinal lymph nodes over the anterior abdominal wall.|Obliquus externus abdominis, overflatiske blodårer og lymfeknuter i lysken, over den fremre bukveggen.
+Rectus abdominis, pyramidalis, linea alba, internal abdominal oblique, inguinal ligaments, and superior epigastric vessels.|Rectus abdominis, pyramidalis, linea alba, obliquus internus abdominis, lyskebåndene og de øvre blodårene i bukveggen.
+Deepest flat abdominal wall muscle sheet (transversus abdominis) and the inferior epigastric vessels.|Den dypeste flate bukmuskelen (transversus abdominis) og de nedre blodårene i bukveggen.
+Greater omentum, lesser omentum, transverse mesocolon, mesoappendix, and mesenteric lymph nodes draped over the viscera.|Det store og det lille omentet, tarmkrøset og lymfeknuter over bukorganene.
+Liver, gallbladder, biliary ducts, stomach, spleen, jejunum, ileum, cecum, transverse colon, and appendix.|Lever, galleblære, galleganger, magesekk, milt, jejunum, ileum, blindtarm, tverrgående tykktarm og blindtarmsvedheng.
+Kidneys, ureters, adrenal glands, pancreas, secondarily retroperitoneal duodenum and ascending/descending colon, abdominal aorta, inferior vena cava, celiac/mesenteric/renal/gonadal/common iliac vessels, cisterna chyli, psoas major, and para-aortic and iliac lymph nodes.|Nyrer, urinledere, binyrer, bukspyttkjertel, tolvfingertarm, oppadgående og nedadgående tykktarm, bukaorta, nedre hulvene med grener, cisterna chyli, psoas major og lymfeknuter.
+Pectoralis major and minor, serratus anterior, intercostal muscles, and deep thorax.|Pectoralis major og minor, serratus anterior, ribbeinsmusklene og de dype strukturene i brystveggen.
+Sternum, ribs, costal cartilages, internal thoracic and intercostal vessels, and intercostal nerves.|Brystbein, ribbein, ribbeinsbrusk og blodårer og nerver i brystveggen.
+Parietal pleural envelope over the lungs and mediastinum.|Den ytre lungehinnen rundt lungene og mediastinum.
+Inspect the derived shells on each lung. Peel once more to see the lobes.|Se på de beregnede hinnene på hver lunge. Fjern ett lag til for å se lungelappene.
+Lung lobes, bronchopulmonary segments, trachea, main bronchi, bronchial tree, thymus, and anterior mediastinal lymph nodes.|Lungelapper og lungesegmenter, luftrøret, hovedbronkiene, bronkietreet, brisselen og lymfeknuter foran i mediastinum.
+Reconstructed fibrous pericardium, phrenic nerves, and lateral pericardial lymph nodes around the heart and great vessel roots. Peel once more to expose the myocardium and coronaries.|Den rekonstruerte hjerteposen, mellomgulvsnervene og lymfeknuter rundt hjertet. Fjern ett lag til for å se hjertemuskelen og kransarteriene.
+Heart chambers, valves, coronary vessels, aorta, venae cavae, pulmonary vessels, vagus nerves, and recurrent laryngeal nerves.|Hjertets kamre og klaffer, kransarteriene, aorta, hulvenene, lungeårene, vagusnervene og nn. laryngei recurrentes.
+Esophagus, descending thoracic aorta, azygos system, thoracic duct, sympathetic chains, posterior/tracheobronchial lymph nodes, diaphragm, and thoracic spine.|Spiserøret, brystaorta, azygosvenene, brystlymfegangen, de sympatiske grensestrengene, lymfeknuter, mellomgulvet og brystvirvlene.
+Inspect the mammary structures over the ribs. The pectoral and intercostal muscles are not available on this reference.|Se på brystkjertlene over ribbeina. Bryst- og ribbeinsmusklene finnes ikke i denne modellen.
+Registered ribs and reconstructed cartilage arches surround the original sternum.|Tilpassede ribbein og rekonstruert ribbeinsbrusk rundt det opprinnelige brystbeinet.
+Follow the airways into the lobes and inspect the thymus. This model lacks separate pleural membranes.|Følg luftveiene inn i lungelappene, og se på brisselen. Modellen mangler egne lungehinner.
+Inspect the cardiac chambers and great vessels in front of the spine.|Se på hjertets kamre og de store blodårene foran ryggraden.
+Trace the esophagus and proximal descending aorta in front of the thoracic vertebrae. The diaphragm is an inferred dome, with no segmented attachments.|Følg spiserøret og øvre del av nedadstigende aorta foran brystvirvlene. Mellomgulvet er en anslått kuppel uten fester.
+Human Reference Atlas geometry with the adaptations described above.|Geometri fra Human Reference Atlas, med tilpasningene som er beskrevet over.
+Fitted nerve · Intersects bronchus|Tilpasset nerve · Krysser bronkien
+The fitted vagus intersects the main bronchus in this model. The right-sided crossing also occurs in the source geometry. The left nerve intersects the aortic arch in the assembled view.|Den tilpassede vagusnerven krysser hovedbronkien i modellen. På høyre side gjør den det også i kildedataene. Nerven på venstre side krysser aortabuen i den sammensatte visningen.
+Reconstruction · Estimated dimensions|Rekonstruksjon · Anslåtte mål
+The lymphatic reconstruction follows estimated landmarks. Its course and dimensions may differ from the specimen.|Lymfegangen er rekonstruert etter anslåtte landemerker. Forløp og mål kan avvike fra personen.
+The ligament was reconstructed between vascular landmarks. Its shape and dimensions are approximate.|Båndet er rekonstruert mellom landemerker på blodårene. Form og mål er omtrentlige.
+Fitted pleura · Surfaces intersect|Tilpasset lungehinne · Overflatene krysser
+The pleural surfaces come from different donors and cross in places. Gaps in this model cannot show pleural thickness.|Lungehinnene kommer fra ulike donorer og krysser hverandre noen steder. Mellomrom i modellen viser ikke tykkelsen på hinnen.
+Fitted lung · Branches cross boundaries|Tilpasset lunge · Grener krysser grensene
+The lungs and airways come from different donors. Some branches cross the fitted segment boundaries.|Lungene og luftveiene kommer fra ulike donorer. Noen grener krysser grensene mellom segmentene.
+Abdominal wall · Surface overlap|Bukvegg · Overflater overlapper
+The linea alba was aligned to the abdominal wall. Its deep surface still overlaps parts of the bowel and the internal oblique muscles in this model.|Linea alba er tilpasset bukveggen. Den dype siden overlapper fortsatt deler av tarmen og de indre skrå bukmusklene.
+Left gluteal region · Estimated fit|Venstre seteregion · Anslått tilpasning
+The left gluteus maximus was mirrored from the right. After adjustments to the muscle and two branches of the left internal iliac vein, one branch still extends through the muscle surface in this model.|Venstre gluteus maximus er speilvendt fra høyre. Etter justeringer stikker én venegren fortsatt gjennom muskelen i modellen.
+Left lateral sacral vein · Estimated course|Venstre v. sacralis lateralis · Anslått forløp
+Sacrum · Surface overlap|Korsbein · Overflater overlapper
+The left lateral sacral vein was repositioned between the sacrum and rectum. Its course in this model is approximate.|Venstre v. sacralis lateralis er flyttet til mellom korsbeinet og endetarmen. Forløpet er omtrentlig.
+The left lateral sacral vein intersects the surface of the sacrum in this model.|Venstre v. sacralis lateralis krysser overflaten av korsbeinet i modellen.
+Estimated path · Ends near diaphragm|Anslått forløp · Slutter ved mellomgulvet
+This estimated path ends near the diaphragm. The adjacent lung and pleural surfaces were adjusted to fit the nerve.|Det anslåtte forløpet slutter ved mellomgulvet. Lungen og lungehinnen er justert for å gi plass til nerven.
+Estimated path · Terminal branches omitted|Anslått forløp · Endegrener er utelatt
+This estimated path ends near the cricoid cartilage. The model omits the terminal branches.|Det anslåtte forløpet slutter ved ringbrusken. Endegrenene er utelatt.
+Fitted hand · Approximate pose|Tilpasset hånd · Omtrentlig stilling
+The fingers were opened to fit the hand surface. Each digit’s phalanges share one mesh. Individual joint positions are approximate.|Fingrene er åpnet for å passe til håndens overflate. Knoklene i hver finger er én modell. Leddstillingene er omtrentlige.
+Fitted eyes · Estimated optic canals|Tilpassede øyne · Anslåtte synskanaler
+The eyes were aligned to the CT sockets. The nerves and their coverings follow estimated passages through the skull. Part of the left bony rim is missing. Small vessels and muscle attachments overlap in places.|Øynene er tilpasset øyehulene fra CT. Nervene følger anslåtte ganger gjennom hodeskallen. En del av knokkelkanten på venstre side mangler, og små blodårer og muskelfester overlapper noen steder.
+Labial frenulum · Partial surfaces|Leppebånd · Delvise overflater
+The source supplies two separate patches for this fold. The lips are not modeled separately. The fold is hidden in the whole-body view until selected.|Kilden har to separate deler for denne folden. Leppene er ikke modellert for seg. Folden er skjult til den velges.
+Gingiva · Estimated contour|Tannkjøtt · Anslått form
+The original gum margins were fitted around the HRA teeth and CT jaw. The tissue thickness and the fit at the roots are estimates.|Tannkjøttet er tilpasset tennene fra HRA og kjeven fra CT. Tykkelsen og tilpasningen ved røttene er anslått.
+Dental arches · 14 teeth per row|Tannrekker · 14 tenner per rad
+The upper left row has a gap in the source. Standard view shows the teeth in estimated sockets. Native only and the Digestive layer alone expose the roots because the fitted jaws are absent.|Raden øverst til venstre har et hull i kilden. Standardvisningen viser tennene i anslåtte hulrom. «Bare originalkilden» og Fordøyelsessystem alene viser røttene, fordi kjevene da mangler.
+Fitted skull · Estimated canals and sockets|Tilpasset hodeskalle · Anslåtte kanaler og tannhulrom
+The cranium and upper jaw share one surface. The optic canals follow the donor CT, with part of the left rim missing. The tooth sockets were reconstructed for a different set of teeth. CT skeleton shows the source bones.|Kraniet og overkjeven er én overflate. Synskanalene følger donorens CT, men en del av kanten på venstre side mangler. Tannhulrommene er rekonstruert for andre tenner. CT-skjelettet viser de opprinnelige knoklene.
+Fitted jaws · Estimated sockets|Tilpassede kjever · Anslåtte tannhulrom
+The CT and dental models have different dentition. The fitted jaws follow the HRA teeth. Socket walls are reconstructed, and the upper left row has a gap. The original CT skeleton is available separately.|CT- og tannmodellene har ulike tenner. Kjevene er tilpasset tennene fra HRA, og hulrommene er rekonstruert. Det opprinnelige CT-skjelettet kan vises for seg.
+Cheek lining · Fitted surface|Kinnslimhinne · Tilpasset overflate
+The lining wraps around the dental arches and can obscure them. It is hidden in the whole-body view until selected. Its boundaries with the lip folds and soft palate are approximate.|Slimhinnen ligger rundt tannrekkene og kan skjule dem. Den er skjult til den velges. Grensene mot leppene og den bløte ganen er omtrentlige.
+Fitted palate · Partial surfaces|Tilpasset gane · Delvise overflater
+The hard palate shares part of its volume with the CT upper jaw. The oral surfaces have open margins, especially when isolated. Some overlaps remain near the nasal surface and tonsils.|Den harde ganen overlapper delvis med overkjeven fra CT. Overflatene har åpne kanter, særlig når ganen vises alene. Noe overlapper fortsatt ved nesen og mandlene.
+Oral tissues were fitted to the dental arches and jaws. The reference lacks separate lips and nasal cartilage. Some tissue boundaries remain incomplete.|Vevet i munnen er tilpasset tannrekkene og kjevene. Modellen mangler egne lepper og nesebrusk, og noen grenser er ufullstendige.
+Brain regions were aligned to the cranial vault and the upper cord. The junction is approximate. Paired regions follow the anatomical sides of the body.|Hjerneområdene er tilpasset hodeskallen og øvre del av ryggmargen. Overgangen er omtrentlig.
+The source side labels were reversed relative to the uterine tubes and ovarian ligaments. Both round ligaments retain their original positions.|Høyre og venstre var byttet om i kilden. Båndene ligger der de opprinnelig lå.
+Right anterior scalene|Høyre scalenus anterior
+Left anterior scalene|Venstre scalenus anterior
+T1 vertebral body|T1, virvellegeme
+T2 vertebral body|T2, virvellegeme
+T3 vertebral body|T3, virvellegeme
+Pectoralis major (right)|Pectoralis major (høyre)
+T4 vertebral body|T4, virvellegeme
+Arch of the azygos vein|Buen på v. azygos
+T5 vertebral body|T5, virvellegeme
+Root of the pulmonary trunk|Roten av lungearteriestammen
+Bronchus intermedius|Bronchus intermedius
+T6 vertebral body|T6, virvellegeme
+Aortic root|Aortaroten
+Left ventricle (wall)|Venstre hjertekammer (vegg)
+T7 vertebral body|T7, virvellegeme
+Left ventricle (cavity)|Venstre hjertekammer (hulrom)
+Papillary muscle of left ventricle|Papillemuskel i venstre hjertekammer
+Left atrium (lowest part)|Venstre forkammer (nederste del)
+T8 vertebral body|T8, virvellegeme
+Liver (dome, right lobe)|Lever (kuppel, høyre lapp)
+T9 vertebral body|T9, virvellegeme
+Left ventricle (near the apex)|Venstre hjertekammer (nær spissen)
+Right lung (lower lobe)|Høyre lunge (nedre lapp)
+Left lung (lower lobe)|Venstre lunge (nedre lapp)
+T10 vertebral body|T10, virvellegeme
+Middle hepatic vein|Midtre levervene
+Caudate lobe of liver|Leverens lobus caudatus
+Right crus of diaphragm|Høyre crus av mellomgulvet
+Esophagogastric junction|Overgangen mellom spiserør og magesekk
+T11 vertebral body|T11, virvellegeme
+Liver (right lobe)|Lever (høyre lapp)
+Liver (left lobe)|Lever (venstre lapp)
+Left branch of portal vein|Venstre gren av portvenen
+T12 vertebral body|T12, virvellegeme
+Erector spinae (right)|Erector spinae (høyre)
+Fissure for round ligament|Fissuren for det runde leverbåndet
+Portal vein|Portvenen
+L1 vertebral body|L1, virvellegeme
+Duodenum (first part)|Tolvfingertarmen (første del)
+Duodenum (second part)|Tolvfingertarmen (andre del)
+Portal confluence|Samløpet til portvenen
+L2 vertebral body|L2, virvellegeme
+Cauda equina|Cauda equina
+Pylorus of stomach|Magesekkens portåpning (pylorus)
+Colon near the hepatic flexure|Tykktarmen ved høyre bøyning
+Head of pancreas|Bukspyttkjertelens hode
+Superior mesenteric vein|Øvre krøsvene
+L3 vertebral body|L3, virvellegeme
+Duodenum (third part)|Tolvfingertarmen (tredje del)
+Right kidney (lower pole)|Høyre nyre (nedre pol)
+Right sacroiliac joint|Høyre iliosakralledd
+Transverse colon (low loop)|Tverrgående tykktarm (lav slynge)
+Right piriformis|Høyre piriformis
+Left piriformis|Venstre piriformis
+Left colon (descending to sigmoid)|Venstre del av tykktarmen (nedadgående til sigmoideum)
+Superior thoracic aperture, first ribs, lung apices, subclavian vessels|Øvre åpning av brysthulen, første ribbein, lungetoppene og kragebeinsårene
+Suprasternal notch, upper trachea, arch branches|Halsgropen, øvre del av luftrøret og grenene fra aortabuen
+Superior vena cava, aortic arch apex, esophagus|Øvre hulvene, toppen av aortabuen og spiserøret
+Sternal angle plane (T4-T5 disc), ends of the aortic arch, tracheal carina, azygos arch|Nivået ved brystbeinsvinkelen (T4–T5), endene av aortabuen, luftrørets deling og azygosbuen
+Pulmonary trunk bifurcation, main bronchi, descending aorta|Delingen av lungearteriestammen, hovedbronkiene og nedadstigende aorta
+Left atrium, aortic root, pulmonary veins|Venstre forkammer, aortaroten og lungevenene
+Inferior scapular angle, four-chamber heart|Nedre skulderbladsspiss og hjertet med fire kamre
+Caval hiatus (IVC), right and left ventricles|Åpningen for nedre hulvene, høyre og venstre hjertekammer
+Xiphisternal junction, cardiac apex, hepatic dome|Overgangen til sverdspissen, hjertespissen og leverkuppelen
+Esophageal hiatus, vagal trunks, liver and spleen|Åpningen for spiserøret, vagusnervene, leveren og milten
+Lower thoracic cavity, costodiaphragmatic recess|Nedre del av brysthulen og recessus costodiaphragmaticus
+Aortic hiatus with thoracic duct and azygos vein, celiac trunk origin|Åpningen for aorta med brystlymfegangen og v. azygos, og utspringet til truncus coeliacus
+Transpyloric plane, SMA origin, renal hilum, pancreas, gallbladder|Transpylorisk plan, utspringet til øvre krøsarterie, nyreporten, bukspyttkjertelen og galleblæren
+Conus medullaris (usually L1-L2), renal vessels, duodenum, psoas major|Enden av ryggmargen (vanligvis L1–L2), nyreårene, tolvfingertarmen og psoas major
+Subcostal plane, IMA origin, lower renal poles|Nivået under ribbeina, utspringet til nedre krøsarterie og nyrenes nedre poler
+Iliac crests, aortic bifurcation, umbilical level|Hoftekammene, aortas deling og navlenivået
+Common iliac vessels, IVC confluence, lumbosacral junction|Felles bekkenårer, samløpet til nedre hulvene og overgangen mellom lenderygg og korsbein
+On each side, the subclavian artery passes behind the anterior scalene muscle.|På hver side går kragebeinsarterien bak scalenus anterior.
+The trachea lies in front of the esophagus, with the carotid and subclavian arteries on either side.|Luftrøret ligger foran spiserøret, med hals- og kragebeinsarteriene på hver side.
+Three arteries leaving the aortic arch and both brachiocephalic veins lie around the trachea.|Tre arterier fra aortabuen og begge vv. brachiocephalicae ligger rundt luftrøret.
+The aortic arch sweeps back along the left side of the trachea as the left brachiocephalic vein reaches the superior vena cava.|Aortabuen går bakover langs venstre side av luftrøret, der venstre v. brachiocephalica når øvre hulvene.
+The trachea has divided into two main bronchi, and the azygos vein arches over the right one to reach the superior vena cava.|Luftrøret har delt seg i to hovedbronkier, og v. azygos går i en bue over den høyre til øvre hulvene.
+The right pulmonary artery passes behind the ascending aorta, and just below it the left atrium lies in front of the esophagus.|Høyre lungearterie går bak oppadstigende aorta. Rett under ligger venstre forkammer foran spiserøret.
+The aortic root sits at the center of the heart, with the left atrium behind it and the right ventricle in front.|Aortaroten ligger midt i hjertet, med venstre forkammer bak og høyre hjertekammer foran.
+Compare the thick wall of the left ventricle with the thin wall of the right, and follow the septum between them.|Sammenlign den tykke veggen i venstre hjertekammer med den tynne i det høyre, og følg skilleveggen mellom dem.
+The dome of the liver rises beside the heart, and the inferior vena cava joins the right atrium.|Leverkuppelen ligger ved siden av hjertet, og nedre hulvene går inn i høyre forkammer.
+The liver, stomach and lower lungs share this slice because the diaphragm is dome-shaped.|Leveren, magesekken og nedre del av lungene er i samme snitt fordi mellomgulvet er kuppelformet.
+The esophagus meets the stomach to the left of the midline, just in front of the aorta.|Spiserøret møter magesekken til venstre for midtlinjen, rett foran aorta.
+The caudate lobe lies between the inferior vena cava and the fissure that separates it from the left lobe.|Lobus caudatus ligger mellom nedre hulvene og fissuren som skiller den fra venstre leverlapp.
+The celiac trunk leaves the front of the aorta, and the portal vein lies in front of the inferior vena cava.|Truncus coeliacus går ut fra forsiden av aorta, og portvenen ligger foran nedre hulvene.
+The left renal vein crosses between the aorta and the superior mesenteric artery to reach the inferior vena cava.|Venstre nyrevene krysser mellom aorta og øvre krøsarterie på vei til nedre hulvene.
+The superior mesenteric vein lies to the right of its artery, beside the head of the pancreas.|Øvre krøsvene ligger til høyre for arterien, ved siden av bukspyttkjertelens hode.
+The third part of the duodenum crosses in front of the inferior vena cava and aorta.|Den tredje delen av tolvfingertarmen krysser foran nedre hulvene og aorta.
+The sacrum meets the ilium at the sacroiliac joints, with the iliac vessels beside psoas major.|Korsbeinet møter tarmbeinet i iliosakralleddene, med bekkenårene ved siden av psoas major.
+Piriformis arises from the front of the sacrum, and the gluteal muscles cover the outer surface of the ilium.|Piriformis springer ut fra forsiden av korsbeinet, og setemusklene dekker utsiden av tarmbeinet.
+This view is rebuilt from {n} transverse images about 5 mm apart, and its place in the model is approximate. Blue areas are frozen medium filling gas spaces.|Visningen er bygget opp av {n} tverrsnittbilder med cirka 5 mm avstand, og plasseringen i modellen er omtrentlig. Blå områder er frosset væske som fyller gasslommer.
+964 structures from the Human Reference Atlas, including two reconstructed gum surfaces. The composite adds fitted bones, lower-limb muscles, two deep back groups, seven CT-derived organ and vessel meshes and a female-derived diaphragm approximation.|964 strukturer fra Human Reference Atlas, medregnet to rekonstruerte tannkjøttflater. Den sammensatte modellen har i tillegg tilpassede knokler, beinmuskler, to dype ryggmuskelgrupper, sju organer og blodårer fra CT og et anslått mellomgulv.
+Native only hides the reconstructed gums, supplementary bones and leg muscles. Some head structures have been repositioned. The fitted right arm uses mirrored left bones because the scan missed part of the elbow. Upper-limb muscles and nasal cartilages are absent. Pregnancy is a separate optional layer.|«Bare originalkilden» skjuler rekonstruert tannkjøtt, tilleggsknokler og beinmuskler. Noen strukturer i hodet er flyttet. Høyre arm bruker speilvendte venstreknokler fordi skanningen manglet en del av albuen. Armmuskler og nesebrusk mangler. Graviditet er et eget valgfritt lag.
+143 CT-derived skeletal structures from the Visible Human Female, in the original scanning pose. No bones from a male reference are included.|143 knokler fra CT av Visible Human Female, i den opprinnelige stillingen. Ingen knokler fra en mannsmodell er tatt med.
+The elbows have incomplete coverage. Costal cartilage is absent. Phalanges are grouped by digit, the cranium includes the maxilla, and this reference has six labeled lumbar vertebrae. This scan is shown separately from the organ atlas.|Albuene er ufullstendige, og ribbeinsbrusk mangler. Fingerknoklene er samlet per finger, kraniet omfatter overkjeven, og modellen har seks merkede lendevirvler. Skanningen vises for seg, uten organene.
+Both bodies include lungs and a stomach. Fitted organs come from additional donors. The male model adds HuBMAP lung surfaces. Both thyroid glands and the female stomach, esophagus and adrenal glands come from CT segmentations. The female diaphragm is inferred from female organ boundaries, and costal cartilages are reconstructed from rib and sternum landmarks. Placements are approximate. Neither model has a complete peripheral nerve network.|Begge kroppene har lunger og magesekk. Tilpassede organer kommer fra flere donorer. Mannsmodellen har lungeoverflater fra HuBMAP. Skjoldbruskkjertlene og kvinnens magesekk, spiserør og binyrer kommer fra CT. Kvinnens mellomgulv er anslått, og ribbeinsbrusken er rekonstruert. Plasseringene er omtrentlige. Ingen av modellene har et fullstendig nettverk av perifere nerver.
+Select a stage to highlight the whole attachment bone or muscle. Exact footprints are not mapped.|Velg et trinn for å markere hele knokkelen eller muskelen. De nøyaktige festene er ikke tegnet inn.
+Select a side to highlight it in the pair. Mirrored anatomy may repeat the same shape.|Velg en side for å markere den i paret. Speilvendt anatomi kan ha samme form.
+Select a stage to follow the nerve and its targets. Small connecting branches may be absent.|Velg et trinn for å følge nerven og det den forsyner. Små forbindelsesgrener kan mangle.
+Select a stage to trace the direction of blood flow through these vessels.|Velg et trinn for å følge retningen på blodstrømmen.
+Explore the SA node in 3D · Histology|Utforsk sinusknuten i 3D · Histologi
+This reconstruction comes from a separate human heart. Its orientation follows the source volume. The atlas marker only estimates its location.|Rekonstruksjonen kommer fra et annet menneskehjerte. Retningen følger kildedataene. Markøren i atlaset viser bare omtrent hvor den ligger.
+The 3D view could not load. Close and reopen to retry.|3D-visningen kunne ikke lastes. Lukk og åpne på nytt.
+Sinoatrial node reconstructed from 4,233 tissue voxels|Sinusknuten, rekonstruert fra 4233 vevsvoksler
+Rotate around the slice axis|Snu rundt snittaksen
+Voxel size 0.25 × 0.25 × 0.5 mm. Stepped edges reflect the spacing of the histology slices.|Vokselstørrelse 0,25 × 0,25 × 0,5 mm. Trappekantene skyldes avstanden mellom histologisnittene.
+Explore SPARC|Utforsk SPARC
+Deep cardiac branches|Dype hjertegrener
+Cardiac branch|Hjertegren
+Virtual path|Virtuelt forløp
+Donor segment|Segment fra donor
+Source · {n} points|Kilde · {n} punkter
+Donor source|Donorkilde
+Blue shows the vagus trunk. Orange traces the cardiac branch from the white junction.|Blått viser stammen av vagusnerven. Oransje følger hjertegrenen fra det hvite møtepunktet.
+Blue shows the vagus trunk. Orange traces the recurrent laryngeal nerve from the white junction.|Blått viser stammen av vagusnerven. Oransje følger n. laryngeus recurrens fra det hvite møtepunktet.
+This segment ends where the source labeling stops. It cannot establish the full route to the larynx.|Segmentet slutter der merkingen i kilden stopper. Det viser ikke hele forløpet til strupehodet.
+Switching sides also switches donors.|Når du bytter side, bytter du også donor.
+Virtual model M000. This branch leads toward the deep cardiac plexus. The network itself is omitted.|Virtuell modell M000. Grenen går mot den dype delen av plexus cardiacus. Selve nettverket er utelatt.
+Virtual model M000. The branch follows a literature-based route. Compare the turn on each side.|Virtuell modell M000. Grenen følger et forløp fra faglitteraturen. Sammenlign svingen på hver side.
+Each view fits its own source coordinates. Lines connect source points and do not show nerve thickness.|Hver visning bruker kildens egne koordinater. Linjene forbinder målepunkter og viser ikke nervens tykkelse.
+{side} {target} and adjacent vagus trunk, {source}|{side} {target} og stammen av vagusnerven, {source}
+virtual model|virtuell modell
+donor segment|segment fra donor
+Human Reference Atlas mouth and BoneHub CT|Munn fra Human Reference Atlas og CT fra BoneHub
+Female rib and sternum landmarks · BoneHub + HRA|Landemerker på kvinnens ribbein og brystbein · BoneHub + HRA
+Female organ boundaries · HRA + CT Lite|Grenser for kvinnens organer · HRA + CT Lite
+Derived heart envelope · BodyParts3D|Beregnet hjertepose · BodyParts3D
+BodyParts3D landmark fit|Tilpasset landemerker fra BodyParts3D
+Andreassen et al. · Female lower limb|Andreassen et al. · Kvinnens bein
+Derived shell · HuBMAP male lung|Beregnet hinne · lunge fra HuBMAP
+Right median nerve branches grouped by digit. Some paths were shifted slightly to fit the hand. Branch junctions are approximate.|Høyre grener av n. medianus, gruppert etter finger. Noen er flyttet litt for å passe til hånden. Forgreiningspunktene er omtrentlige.
+Estimated dome from adjacent female organs. The openings are approximate. Individual attachments, crura and the central tendon are not modeled.|Anslått kuppel ut fra organene rundt. Åpningene er omtrentlige. Fester og senesenter er ikke modellert.
+Reconstructed arches follow female rib and sternum landmarks. The cartilage was not directly segmented.|Rekonstruerte buer følger landemerker på ribbeina og brystbeinet. Brusken er ikke hentet direkte fra bildene.
+Estimated from the adjacent organ surface. The shell thickness is illustrative.|Anslått ut fra organets overflate. Tykkelsen på hinnen er illustrerende.
+SPARC M000 · fitted teaching route|SPARC M000 · tilpasset undervisningsforløp
+Mirrored left nerve · BodyParts3D 4.3|Speilvendt venstrenerve · BodyParts3D 4.3
+BoneHub VHF · mirrored left humerus|BoneHub VHF · speilvendt venstre overarmsbein
+BoneHub VHF · mirrored left radius|BoneHub VHF · speilvendt venstre spolebein
+BoneHub VHF · mirrored left ulna|BoneHub VHF · speilvendt venstre albuebein
+Aligned to the male atlas using shared skeletal landmarks. Source ID {id}. Adjacent nerves from other references may overlap or end separately.|Tilpasset mannsmodellen etter felles landemerker på skjelettet. Kilde-ID {id}. Nerver fra andre modeller kan overlappe eller slutte hver for seg.
+High-detail isolated mesh ({hd} triangles vs {base} whole-body)|Detaljert modell ({hd} trekanter mot {base} i helkroppen)
+Alavi and Asseln (2026), Visible Human Full-Skeleton 3D Bone Models, with source alignment by Andreassen et al. (2023). CC BY 4.0.|Alavi og Asseln (2026), Visible Human Full-Skeleton 3D Bone Models, med tilpasning av Andreassen et al. (2023). CC BY 4.0.
+3D Slicer BSD-style open-source sample dataset (unrestricted educational and visualization use)|Åpent eksempeldatasett fra 3D Slicer (BSD-lignende lisens, fri bruk til undervisning og visualisering)
+TotalSegmentator CT Lite male case s1045 (Wasserthal et al., University Hospital Basel; packaged by YongchengYAO)|TotalSegmentator CT Lite, mann, s1045 (Wasserthal et al., Universitetssykehuset i Basel, pakket av YongchengYAO)
+Creative Commons Attribution 4.0 International (CC BY 4.0)|Creative Commons Navngivelse 4.0 Internasjonal (CC BY 4.0)
+NLM Visible Human Project, female: color cryosections and CT|NLM Visible Human Project, kvinne: fargefotograferte frysesnitt og CT
+Anterosuperior|Forfra og ovenfra
+Anteroinferior|Forfra og nedenfra
+Anteromedial|Forfra og medialt
+Anterolateral|Forfra og lateralt
+Posterosuperior|Bakfra og ovenfra
+Posteroinferior|Bakfra og nedenfra
+Posteromedial|Bakfra og medialt
+Posterolateral|Bakfra og lateralt
+Superomedial|Ovenfra og medialt
+Superolateral|Ovenfra og lateralt
+Inferomedial|Nedenfra og medialt
+Inferolateral|Nedenfra og lateralt

@@ -1,6 +1,7 @@
 // Builds app/i18n/*-nb.ts from the plain-text translation files in this folder.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
+import { makeNamer } from './latin.mjs';
 const app = process.argv[2] + '/app/';
 const load = f => import(pathToFileURL(app + f).href);
 const read = f => readFileSync(new URL(f, import.meta.url), 'utf8').trim().split('\n').map(l => l.split('|'));
@@ -20,7 +21,7 @@ for (const [k, v] of ui) {
   for (const p of k.match(/\{\w+\}/g) ?? []) if (!v.includes(p)) throw new Error(`Missing ${p}: ${v}`);
 }
 
-const base = new Map(read('terms.txt').map(([k, ...v]) => [k, v]));
+const base = new Map([...read('names.txt'), ...read('terms.txt')].map(([k, ...v]) => [k, v]));
 // Paired structures take the indefinite form: "venstre hornhinne", not "venstre hornhinnen".
 const indefinite = { 'Hornhinnen': 'Hornhinne', 'Linsen': 'Linse', 'Regnbuehinnen': 'Regnbuehinne', 'Netthinnen': 'Netthinne', 'Netthinnens synsdel': 'Netthinne, synsdel', 'Senehinnen': 'Senehinne', 'Årehinnen': 'Årehinne', 'Pupillen': 'Pupill', 'Glasslegemet': 'Glasslegeme', 'Kammervannet': 'Kammervann', 'Den gule flekken': 'Gul flekk', 'Synsnervepapillen': 'Synsnervepapille', 'Strålelegemet': 'Strålelegeme', 'Armnervefletningen': 'Armnervefletning', 'Bakhodelappen': 'Bakhodelapp', 'Pannelappen': 'Pannelapp', 'Isselappen': 'Isselapp', 'Tinninglappen': 'Tinninglapp', 'Hjerteposen': 'Hjertepose', 'Hammeren': 'Hammer', 'Ambolten': 'Ambolt', 'Stigbøylen': 'Stigbøyle', 'Sneglehuset': 'Sneglehus', 'Lillehjernen': 'Lillehjerne', 'Skjoldbruskkjertelen': 'Skjoldbruskkjertel', 'Underkjeven': 'Underkjeve', 'Brisselen': 'Brissel', 'Mellomgulvet': 'Mellomgulv', 'Pannebeinet': 'Pannebein', 'Lapp av brisselen': 'Lapp av brisselen' };
 const n = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10, eleventh: 11, twelfth: 12 };
@@ -56,7 +57,8 @@ function pattern(s) {
 }
 const cap = s => s[0].toUpperCase() + s.slice(1);
 const low = s => /^[A-ZÆØÅ](?:[a-zæøå]|\. )/.test(s) ? s[0].toLowerCase() + s.slice(1) : s;
-const out = [];
+const latinName = makeNamer(s => (base.get(s) ?? pattern(s))?.[0]);
+const out = [], left = [];
 for (const key of Object.keys(allTerms)) {
   const s = key.toLowerCase();
   let v = base.get(s) ?? pattern(s);
@@ -68,19 +70,23 @@ for (const key of Object.keys(allTerms)) {
       if (b) v = b.map(x => `${side === 'left' ? 'Venstre' : 'Høyre'} ${low(indefinite[x] ?? x)}`);
     }
   }
+  if (!v) { const n = latinName(key); if (n) v = [n]; else left.push(key); }
+  // "Venstre melkegangene" reads wrong: definite words take the side in brackets instead.
+  if (v) v = v.map(x => x.replace(/^(Venstre|Høyre) ((?!\d)[^ ]+(?:ene|enes|ens|ets)\b.*)$/, (_, a, b) => `${b} (${a.toLowerCase()})`).replace(/^(Venstre|Høyre) ([AVNR][a-z]?\. )/, (_, a, b) => `${a} ${b.toLowerCase()}`));
   if (v) out.push([key, [...new Set(v.map(cap))]]);
 }
 emit('terms-nb.ts', 'export const terms: Record<string, string[]> =', out);
 
+if (process.env.SHOW_MISSING) writeFileSync(process.env.SHOW_MISSING, left.join('\n'));
 const sums = read('summaries.txt');
 for (const [k] of sums) if (!Object.hasOwn(PLAIN_SUMMARIES, k)) throw new Error('Unknown summary: ' + k);
 emit('summaries-nb.ts', 'export const summaries: Record<string, string> =', sums);
 
 const systems = new Map(SYSTEMS.map(s => [s.name, s.description]));
-emit('reference-nb.ts', 'export const reference: Record<string, string> =', read('systems.txt').map(([k, v]) => {
+emit('reference-nb.ts', 'export const reference: Record<string, string> =', [...read('descriptions.txt'), ...read('systems.txt').map(([k, v]) => {
   if (!systems.has(k)) throw new Error('Unknown system: ' + k);
   return [systems.get(k), v];
-}));
+})]);
 emit('course-nb.ts', 'export const course: Record<string, string> =', []);
 const done = new Map(ui);
 emit('messages-nb.ts', 'const translated: Record<string, string> =', ui);
