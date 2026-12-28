@@ -1,0 +1,139 @@
+heart|Pumper blod til lungene og resten av kroppen.
+right atrium|Tar imot blod fra kroppen og sender det til høyre hjertekammer.
+left atrium|Tar imot blod fra lungene og sender det til venstre hjertekammer.
+right ventricle|Pumper blod til lungene.
+left ventricle|Pumper blod til resten av kroppen.
+lungs|Fører oksygen inn i blodet og karbondioksid ut av det.
+lung|Fører oksygen inn i blodet og karbondioksid ut av det.
+trachea|Luftrøret fører luft mellom svelget og lungene.
+main bronchus|Fører luft mellom luftrøret og én lunge.
+larynx|Strupehodet lager lyd og hjelper til med å holde mat ute av luftveiene.
+epiglottis|En klaff som hjelper til med å holde mat ute av luftveiene når du svelger.
+thyroid cartilage|Den store brusken foran på strupehodet, som danner adamseplet.
+diaphragm|Den viktigste pustemuskelen, en kuppel mellom brysthulen og bukhulen.
+brain|Styrer tanker, bevegelse, sansing og mange automatiske funksjoner i kroppen.
+brainstem|Kobler hjernen til ryggmargen og hjelper til med å styre pust og hjerterytme.
+cerebellum|Hjelper til med å gjøre bevegelser jevne, nøyaktige og balanserte.
+spinal cord|Leder signaler mellom hjernen og det meste av kroppen.
+eye|Oppfatter lys og sender signaler til hjernen, slik at vi kan se.
+eyeball|Oppfatter lys og sender signaler til hjernen, slik at vi kan se.
+tongue|Hjelper til med å smake, tygge, svelge og snakke.
+pituitary gland|En liten kjertel under hjernen. Hormonene styrer flere andre kjertler.
+thyroid gland|Lager hormoner som er med på å bestemme hvor raskt kroppen bruker energi.
+thymus|Her modnes noen hvite blodceller som bekjemper infeksjoner, særlig i barndommen.
+adrenal gland|Ligger over nyren og lager hormoner, blant annet adrenalin og kortisol.
+skin|Dekker og beskytter kroppen, registrerer berøring og hjelper til med å regulere temperaturen.
+esophagus|Fører mat og drikke fra svelget til magesekken.
+stomach|Lagrer mat, blander den med syre og begynner å bryte ned proteiner.
+small intestine|Fullfører fordøyelsen og tar opp de fleste næringsstoffene.
+duodenum|Den første delen av tynntarmen. Her kommer galle og bukspytt inn.
+jejunum|Den midtre delen av tynntarmen, der mange næringsstoffer tas opp.
+ileum|Den siste delen av tynntarmen, som blant annet tar opp vitamin B12.
+large intestine|Tar opp vann fra matrester og danner avføring.
+cecum|Posen der tykktarmen begynner.
+appendix|Et smalt rør som er festet til starten av tykktarmen.
+ascending colon|Delen av tykktarmen som går oppover på høyre side.
+transverse colon|Delen av tykktarmen som går på tvers av buken.
+descending colon|Delen av tykktarmen som går nedover på venstre side.
+sigmoid colon|Den S-formede siste delen av tykktarmen, som går over i endetarmen.
+rectum|Holder på avføringen før den forlater kroppen.
+liver|Bearbeider næringsstoffer, lager galle og bryter ned mange legemidler og giftstoffer.
+gallbladder|Lagrer galle, væsken som hjelper til med å fordøye fett.
+pancreas|Lager fordøyelsesenzymer og hormoner som regulerer blodsukkeret.
+spleen|Filtrerer blodet, fjerner gamle røde blodceller og hjelper til mot infeksjoner.
+kidney|Filtrerer blodet og lager urin.
+ureter|Fører urin fra nyren til urinblæren.
+urinary bladder|Lagrer urin til du er klar til å tisse.
+urethra|Fører urin ut av kroppen, og hos menn også sæd.
+uterus|Livmoren, der fosteret utvikler seg i svangerskapet.
+ovary|Slipper egg og lager hormoner, blant annet østrogen og progesteron.
+ampulla of uterine tube|Den videste delen av egglederen. Her skjer befruktningen vanligvis.
+vagina|Gangen fra livmoren til utsiden av kroppen.
+prostate|Lager en del av væsken i sæden.
+testis|Lager sædceller og hormonet testosteron.
+mammary gland|Kjertelen i brystet som lager melk.
+skull|Knoklene i hodet. De beskytter hjernen og gir ansiktet form.
+mandible|Underkjeven, som beveger seg når du tygger og snakker.
+maxilla|Overkjeven, som holder tennene i overmunnen.
+frontal bone|Knokkelen i pannen.
+temporal bone|Knokkelen på siden av hodeskallen. Den inneholder det indre øret.
+occipital bone|Knokkelen bak og nederst på hodeskallen.
+vertebral column|Ryggraden, som støtter kroppen og beskytter ryggmargen.
+atlas|Den øverste halsvirvelen, som bærer hodeskallen.
+axis|Den andre halsvirvelen, en tapp som lar hodet dreie.
+cervical vertebra|En av de sju virvlene i halsen.
+thoracic vertebra|En av virvlene i ryggen som er festet til ribbeina.
+lumbar vertebra|En av de store virvlene nederst i ryggen, som bærer mye av vekten din.
+sacrum|Den trekantede knokkelen nederst i ryggraden, mellom hoftebeina.
+coccyx|Halebeinet, helt nederst i ryggraden.
+sternum|Brystbeinet, foran på brystkassen.
+rib|En buet knokkel som beskytter brysthulen og beveger seg når du puster.
+clavicle|Kragebeinet, som kobler skulderen til brystbeinet.
+scapula|Skulderbladet, som danner leddskålen i skulderleddet.
+humerus|Knokkelen i overarmen.
+radius|Knokkelen i underarmen på tommelsiden.
+ulna|Knokkelen i underarmen på lillefingersiden.
+hip bone|Danner den ene siden av bekkenet og har leddskålen for lårbeinet.
+femur|Lårbeinet, den lengste knokkelen i kroppen.
+patella|Kneskålen, som beskytter kneet og hjelper til med å strekke det.
+tibia|Skinnebeinet, som bærer mesteparten av vekten nedenfor kneet.
+fibula|Den tynne, ytre knokkelen i leggen, som hjelper til med å stabilisere ankelen.
+talus|Ankelknokkelen som fører vekten fra leggen til foten.
+calcaneus|Hælbeinet.
+sternocleidomastoid|En halsmuskel som dreier og bøyer hodet.
+trapezius|En bred muskel øverst i ryggen som beveger og stabiliserer skulderbladet.
+deltoid|Den runde skuldermuskelen som løfter armen ut til siden.
+pectoralis major|Den store brystmuskelen som trekker armen inn foran kroppen.
+serratus anterior|Holder skulderbladet inntil ribbeina og fører det fremover.
+biceps brachii|Bøyer albuen og vender håndflaten opp.
+brachialis|Bøyer albuen og ligger under biceps.
+triceps brachii|Strekker albuen.
+rectus abdominis|Den rette bukmuskelen, som bøyer overkroppen fremover.
+external oblique|En skrå bukmuskel som hjelper til med å bøye og vri overkroppen.
+psoas major|Løfter låret mot overkroppen.
+iliacus|Samarbeider med psoas major om å løfte låret mot overkroppen.
+gluteus maximus|Den største setemuskelen. Du bruker den når du reiser deg og går i trapper.
+gluteus medius|Holder bekkenet vannrett når du står på ett bein.
+rectus femoris|En muskel foran på låret som strekker kneet og hjelper til med å løfte låret.
+sartorius|En lang og tynn lårmuskel som hjelper til med å bøye hofte og kne.
+biceps femoris|En muskel bak på låret, på yttersiden, som bøyer kneet.
+semitendinosus|En muskel bak på låret, på innsiden, som bøyer kneet og fører låret bakover.
+gastrocnemius|Den store leggmuskelen som bøyer foten nedover.
+soleus|En dyp leggmuskel som bøyer foten nedover og hjelper deg å stå.
+tibialis anterior|Muskelen foran på leggen som løfter forfoten.
+calcaneal tendon|Akillessenen, som fester leggmusklene til hælen.
+aorta|Kroppens største arterie, som fører blod fra hjertet ut til kroppen.
+ascending aorta|Den første delen av aorta, som går oppover fra hjertet.
+aortic arch|Den buede delen av aorta, som forsyner hode, hals og armer.
+arch of aorta|Den buede delen av aorta, som forsyner hode, hals og armer.
+descending aorta|Delen av aorta som går nedover gjennom brysthulen og buken.
+abdominal aorta|Delen av aorta som forsyner buken, bekkenet og beina.
+coronary artery|Forsyner hjertemuskelen med blod.
+pulmonary trunk|Fører blod fra hjertet mot begge lungene.
+pulmonary artery|Fører blod fra hjertet til en lunge.
+pulmonary vein|Fører oksygenrikt blod fra en lunge tilbake til hjertet.
+superior vena cava|Fører blod fra hodet, armene og brystet tilbake til hjertet.
+inferior vena cava|Fører blod fra beina, bekkenet og buken tilbake til hjertet.
+common carotid artery|Fører blod opp gjennom halsen mot hodet og hjernen.
+internal carotid artery|Forsyner hjernen og øyet med blod.
+internal jugular vein|Fører blod bort fra hjernen, ansiktet og halsen.
+subclavian artery|Fører blod under kragebeinet mot armen.
+brachial artery|Hovedarterien i overarmen.
+radial artery|Underarmsarterien på tommelsiden, der du vanligvis kjenner pulsen ved håndleddet.
+femoral artery|Hovedarterien i låret.
+femoral vein|Den store dype venen i låret.
+great saphenous vein|En lang vene under huden på innsiden av beinet.
+hepatic portal vein|Fører blod fra tarmen og milten til leveren.
+optic nerve|Leder synssignaler fra øyet mot hjernen.
+trigeminal nerve|Leder følelse fra ansiktet og styrer tyggemusklene.
+facial nerve|Styrer mimikkmusklene i ansiktet.
+vagus nerve|Er med på å styre stemme, svelging, hjerterytme og fordøyelse.
+phrenic nerve|Styrer mellomgulvet, den viktigste pustemuskelen.
+brachial plexus|Nettverket av nerver som forsyner armen og hånden.
+median nerve|Er med på å bøye håndledd og fingre, og leder følelse fra tommelsiden av hånden.
+ulnar nerve|Styrer mange små håndmuskler og leder følelse fra lillefingeren.
+radial nerve|Styrer musklene som strekker albue, håndledd og fingre.
+sciatic nerve|Den tykkeste nerven i kroppen. Den går nedover på baksiden av låret.
+femoral nerve|Styrer musklene foran på låret som strekker kneet.
+tibial nerve|Styrer leggmusklene og leder følelse fra fotsålen.
+common fibular nerve|Grenene styrer musklene som løfter foten og vender den utover.
