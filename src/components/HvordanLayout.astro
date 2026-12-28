@@ -1,0 +1,23 @@
+---
+// Eget skall for «Hvordan virker det?». Deler bare tokens-filen med porteføljen.
+import '@fontsource-variable/gabarito';
+import '../styles/global.css';
+interface Props { tittel: string; beskrivelse: string; klasse?: string }
+const { tittel, beskrivelse, klasse = '' } = Astro.props;
+---
+<!doctype html>
+<html lang="nb" class="hv-rot">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tittel}</title>
+    <meta name="description" content={beskrivelse} />
+    <meta property="og:title" content={tittel} />
+    <meta property="og:description" content={beskrivelse} />
+    <meta property="og:locale" content="nb_NO" />
+    <link rel="icon" type="image/svg+xml" href="/hvordan/bilder/grunnstoffer.svg" />
+  </head>
+  <body class:list={['hv', klasse]}>
+    <slot />
+  </body>
+</html>

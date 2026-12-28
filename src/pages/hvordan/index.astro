@@ -1,0 +1,190 @@
+---
+import HvordanLayout from '../../components/HvordanLayout.astro';
+import { SALER, MODELLER, STIER, KILDER, finnModell, type KildeId } from '../../lib/modeller';
+
+const bilde = (fil: string) => `/hvordan/bilder/${fil}`;
+const antall = MODELLER.length;
+const samlet = [...MODELLER].sort((a, b) => a.navn.localeCompare(b.navn, 'nb'));
+const sok = (m: (typeof MODELLER)[number]) =>
+  `${m.sporsmal} ${m.navn.replace('\u00ad', '')} ${SALER.find((s) => s.id === m.sal)?.navn}`.toLowerCase();
+const kilder = Object.keys(KILDER) as KildeId[];
+---
+<HvordanLayout
+  tittel="Hvordan virker det?"
+  beskrivelse="Interaktive 3D-modeller for ungdomsskolen og videregående: kroppen, cellen, maskiner og jorda."
+>
+  <a class="hv-hopp" href="#finn">Hopp til modellene</a>
+  <header class="hv-topp">
+    <div class="hv-topptekst">
+      <nav aria-label="Hovedmeny">
+        <a href="#stier">Følg en sti</a>
+        <a href="#kreditering">Hvem har laget modellene?</a>
+        <a class="hv-knapp" href="#finn" data-samlet>Se alle {antall} samlet</a>
+      </nav>
+      <h1>Hvordan virker det?</h1>
+    </div>
+    <div class="hv-saler">
+      {SALER.map((s, i) => (
+        <a class:list={['hv-sal', `hv-${s.id}`, { 'er-stor': i === 0 }]} href={`#${s.id}`}>
+          <span class="hv-scene"><img src={bilde(s.bilde)} alt="" /></span>
+          <span class="hv-gulv"><span class="hv-salnavn">{s.navn}</span><span>{s.tekst}</span></span>
+        </a>
+      ))}
+    </div>
+  </header>
+
+  <section id="stier" class="hv-stier">
+    <div class="hv-bredde">
+      <div class="hv-stihode">
+        <h2>Følg en sti</h2>
+        <div role="group" aria-label="Velg sti" class="hv-stivalg">
+          {STIER.map((s, i) => <button type="button" data-sti={i} aria-pressed={i === 0 ? 'true' : 'false'}>{s.navn}</button>)}
+        </div>
+      </div>
+      {STIER.map((s, i) => (
+        <div class="hv-sti" data-stipanel={i} hidden={i !== 0}>
+          <p>{s.tekst}</p>
+          <ol>
+            {s.stopp.map((t) => (
+              <li>
+                <a class="hv-ting" href={`/hvordan/${t.slug}/`}>
+                  <span class="hv-scene2"><img src={bilde(finnModell(t.slug).bilde)} alt="" loading="lazy" style={`max-height:${t.hoyde}px`} /></span>
+                  <span class="hv-linje"></span>
+                  <span class="hv-stopptekst"><span class="hv-navn">{t.navn}</span><span>{t.hvorfor}</span></span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <main id="finn">
+    <div class="hv-sokefelt">
+      <div class="hv-bredde">
+        <h2>Alle modellene</h2>
+        <div role="group" aria-label="Visning" class="hv-visning">
+          <button type="button" data-visning="saler" aria-pressed="true">I saler</button>
+          <button type="button" data-visning="samlet" aria-pressed="false">Samlet</button>
+        </div>
+        <label class="hv-sok">
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10" cy="10" r="7"></circle><path d="M15.5 15.5L22 22"></path></svg>
+          <input type="search" data-sok aria-label="Søk i modellene" placeholder="Søk: hjerte, motor, DNA" />
+        </label>
+        <label class="hv-bare"><input type="checkbox" data-norsk /> Vis bare de som er på norsk</label>
+        <p aria-live="polite" data-antall>{antall} modeller</p>
+      </div>
+    </div>
+
+    <div class="hv-samlet" data-panel="samlet" hidden>
+      {samlet.map((m) => (
+        <a class:list={['hv-ting', `hv-${m.sal}`]} href={`/hvordan/${m.slug}/`} data-modell data-tekst={sok(m)} data-nb={m.norsk ? '1' : '0'}>
+          <span class="hv-scene3"><img src={bilde(m.bilde)} alt="" loading="lazy" /></span>
+          <span class="hv-rutetekst"><span class="hv-navn">{m.navn}</span>{!m.norsk && <span class="hv-en">På engelsk</span>}</span>
+        </a>
+      ))}
+    </div>
+
+    <div data-panel="saler">
+      {SALER.map((s) => (
+        <section class:list={['hv-rom', `hv-${s.id}`]} id={s.id}>
+          <h3>{s.navn}</h3>
+          <div class="hv-hylle">
+            {MODELLER.filter((m) => m.sal === s.id).map((m) => (
+              <a class="hv-ting" href={`/hvordan/${m.slug}/`} style={`flex-basis:${m.bredde}px`} data-modell data-tekst={sok(m)} data-nb={m.norsk ? '1' : '0'}>
+                <span class="hv-scene4"><img src={bilde(m.bilde)} alt="" loading="lazy" style={`max-height:${m.hoyde}px`} /></span>
+                <span class="hv-gulv"><span class="hv-navn">{m.sporsmal}</span>{!m.norsk && <span class="hv-en">På engelsk</span>}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+    <p class="hv-ingen" data-ingen hidden>Ingen modeller passer til søket. Prøv et annet ord, eller fjern haken for norsk.</p>
+  </main>
+
+  <footer id="kreditering" class="hv-bunn">
+    <div class="hv-bredde">
+      <div class="hv-bunnhode">
+        <h2>Hvem har laget modellene?</h2>
+        <p>Nesten alle modellene er laget av andre, som har delt dem åpent. Even R Brekne har samlet dem her, oversatt noen og laget vindturbinen.</p>
+        <p>Siden har ingen innlogging og ingen sporing.</p>
+        <p><a href="/">Til porteføljen</a></p>
+      </div>
+      <ul>
+        {kilder.map((id) => {
+          const k = KILDER[id];
+          const ting = MODELLER.filter((m) => m.kilde === id).map((m) => m.navn.replace('\u00ad', ''));
+          return (
+            <li>
+              <strong>{k.laget}</strong>
+              <span>{ting.length > 6 ? `${ting.length} modeller i Kroppen og Maskiner` : ting.join(', ')}</span>
+              <span class="hv-lenker"><a href={k.url}>{k.navn}</a><a href={k.lisensUrl}>Lisens: {k.lisens}</a></span>
+              {k.note && <span class="hv-note">{k.note}</span>}
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  </footer>
+</HvordanLayout>
+
+<script>
+  const alle = <T extends HTMLElement>(s: string) => Array.from(document.querySelectorAll<T>(s));
+  const en = <T extends HTMLElement>(s: string) => document.querySelector<T>(s);
+
+  // Salen du peker på, blir bredere
+  const saler = alle('.hv-sal');
+  saler.forEach((s) => {
+    const velg = () => saler.forEach((x) => x.classList.toggle('er-stor', x === s));
+    s.addEventListener('mouseenter', velg);
+    s.addEventListener('focus', velg);
+  });
+
+  // Stier
+  const stiknapper = alle('[data-sti]');
+  stiknapper.forEach((k) => k.addEventListener('click', () => {
+    stiknapper.forEach((x) => x.setAttribute('aria-pressed', String(x === k)));
+    alle('[data-stipanel]').forEach((p) => { p.hidden = p.dataset.stipanel !== k.dataset.sti; });
+  }));
+
+  // Søk, norskfilter og visning
+  const felt = en<HTMLInputElement>('[data-sok]');
+  const norsk = en<HTMLInputElement>('[data-norsk]');
+  const antall = en('[data-antall]');
+  const ingen = en('[data-ingen]');
+  const filtrer = () => {
+    const ord = (felt?.value ?? '').trim().toLowerCase();
+    let n = 0;
+    alle('[data-modell]').forEach((m) => {
+      const vis = (!norsk?.checked || m.dataset.nb === '1') && (m.dataset.tekst ?? '').includes(ord);
+      m.hidden = !vis;
+      if (vis && m.closest('[data-panel="samlet"]')) n += 1;
+    });
+    alle('.hv-rom').forEach((r) => { r.hidden = !r.querySelector('[data-modell]:not([hidden])'); });
+    if (antall) antall.textContent = n === 1 ? '1 modell' : `${n} modeller`;
+    if (ingen) ingen.hidden = n > 0;
+  };
+  const visning = (navn: string) => {
+    alle('[data-panel]').forEach((p) => { p.hidden = p.dataset.panel !== navn; });
+    alle('[data-visning]').forEach((k) => k.setAttribute('aria-pressed', String(k.dataset.visning === navn)));
+  };
+  felt?.addEventListener('input', filtrer);
+  norsk?.addEventListener('change', filtrer);
+  alle('[data-visning]').forEach((k) => k.addEventListener('click', () => visning(k.dataset.visning ?? 'saler')));
+  en('[data-samlet]')?.addEventListener('click', () => {
+    if (felt) felt.value = '';
+    if (norsk) norsk.checked = false;
+    visning('samlet');
+    filtrer();
+  });
+  // En lenke til en sal skal virke også når alt vises samlet eller er filtrert
+  saler.forEach((s) => s.addEventListener('click', () => {
+    if (felt) felt.value = '';
+    if (norsk) norsk.checked = false;
+    visning('saler');
+    filtrer();
+  }));
+  filtrer();
+</script>

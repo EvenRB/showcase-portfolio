@@ -1,0 +1,754 @@
+{
+ "format": "illustrate/1",
+ "starter": "open-blades",
+ "meta": {
+  "title": "Vindturbinen",
+  "language": "nb",
+  "english": "wind turbine",
+  "words": {
+   "cutaway": "Snitt",
+   "closed": "lukk",
+   "seeThrough": "se inn",
+   "open": "åpen",
+   "resetView": "Nullstill visning",
+   "backToPage": "Tilbake til siden",
+   "sources": "Kilder",
+   "steps": "Steg",
+   "previous": "Forrige steg",
+   "next": "Neste steg",
+   "play": "Spill av",
+   "pause": "Pause",
+   "didYouKnow": "Visste du at?",
+   "facts": "Fakta",
+   "turnPhone": "Snu telefonen på siden for å se større.",
+   "source": "Kilde: ",
+   "simplifies": "Dette er forenklet i tegningen",
+   "hintMouse": "Rull for å zoome. Klikk på en del.",
+   "turnMouse": "Dra for å snu, høyreklikk og dra for å flytte.",
+   "backMouse": "Klikk på den igjen, eller utenfor, for å se alt.",
+   "notToScale": "ikke i riktig størrelse",
+   "opening": "Trykk på spill av og se hvordan den virker, steg for steg.",
+   "offCaption": "Av: skyv spaken opp for å starte.",
+   "failed": "Siden kunne ikke tegnes."
+  },
+  "intro": "En vindturbin gjør vind om til strøm. Vinden får bladene til å gå rundt, tannhjul øker farten, og en generator lager strøm.",
+  "drawingLabel": "En vindturbin sett på skrå forfra. Huset bak bladene er åpnet, så du ser aksling, tannhjul og generator."
+ },
+ "cut": {
+  "layers": {
+   "case": [
+    -128,
+    38
+   ],
+   "core": [
+    -104,
+    14
+   ]
+  }
+ },
+ "axes": {
+  "main": {
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "toward": "along"
+  },
+  "gen": {
+   "at": [
+    1.8,
+    0,
+    -90
+   ],
+   "toward": "along"
+  }
+ },
+ "spools": {
+  "slow": {
+   "speed": "spin",
+   "max": 0.32,
+   "dir": 1,
+   "axis": "main"
+  },
+  "fast": {
+   "axis": "gen"
+  }
+ },
+ "links": {
+  "gir": {
+   "type": "gears",
+   "from": "slow",
+   "to": "fast",
+   "teeth": [
+    48,
+    12
+   ],
+   "module": 0.06
+  }
+ },
+ "cycle": {
+  "crank": "slow",
+  "kind": "turn"
+ },
+ "motion": {
+  "drive": {
+   "name": "Vind",
+   "idle": 0.25,
+   "start": 0.6,
+   "labels": [
+    "Stille",
+    "Bris",
+    "Kuling"
+   ]
+  },
+  "quantities": {
+   "target": {
+    "type": "table",
+    "of": "drive",
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      0.12,
+      0
+     ],
+     [
+      0.13,
+      0.3
+     ],
+     [
+      0.25,
+      0.4
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "spin": {
+    "type": "lag",
+    "target": "target",
+    "up": 1.2,
+    "down": 1.2,
+    "off": 1.2,
+    "coast": 3,
+    "snap": 0.002
+   },
+   "flow": {
+    "type": "pos",
+    "of": "spin"
+   }
+  },
+  "running": "flow",
+  "gauges": [
+   {
+    "name": "Strøm",
+    "of": "flow"
+   }
+  ]
+ },
+ "materials": {
+  "tarn": {
+   "role": "paint-white"
+  }
+ },
+ "parts": [
+  {
+   "id": "blades",
+   "name": "Blader",
+   "shapes": [
+    {
+     "type": "blades",
+     "name": "blade-row",
+     "at": 2.4,
+     "count": 3,
+     "open": true,
+     "chord": [
+      2.4,
+      0.8
+     ],
+     "stagger": [
+      -62,
+      -84
+     ],
+     "thickness": [
+      0.5,
+      0.12
+     ],
+     "camber": 0.12,
+     "foil": true,
+     "hub": 1.55,
+     "tip": 10.5,
+     "material": "plastic-white",
+     "spool": "slow"
+    }
+   ]
+  },
+  {
+   "id": "hub",
+   "name": "Nav",
+   "shapes": [
+    {
+     "type": "lathe",
+     "name": "nose",
+     "profile": [
+      [
+       0,
+       0
+      ],
+      [
+       0.7,
+       0.2
+      ],
+      [
+       1.3,
+       0.8
+      ],
+      [
+       1.65,
+       1.7
+      ],
+      [
+       1.7,
+       3.9
+      ],
+      [
+       0.3,
+       4
+      ]
+     ],
+     "material": "plastic-red",
+     "spool": "slow"
+    }
+   ]
+  },
+  {
+   "id": "shaft",
+   "name": "Hovedaksling",
+   "shapes": [
+    {
+     "type": "lathe",
+     "name": "main-shaft",
+     "profile": [
+      [
+       0,
+       3.8
+      ],
+      [
+       0.42,
+       3.8
+      ],
+      [
+       0.42,
+       11.4
+      ],
+      [
+       0,
+       11.5
+      ]
+     ],
+     "material": "shaft-light",
+     "spool": "slow"
+    },
+    {
+     "type": "revolve",
+     "name": "bearing",
+     "layer": "core",
+     "profile": [
+      [
+       0.46,
+       6.7
+      ],
+      [
+       1.25,
+       6.7
+      ],
+      [
+       1.25,
+       7.9
+      ],
+      [
+       0.46,
+       7.9
+      ]
+     ],
+     "material": "fitting-brass"
+    }
+   ]
+  },
+  {
+   "id": "gears",
+   "name": "Girkasse",
+   "shapes": [
+    {
+     "type": "gear",
+     "name": "big-gear",
+     "link": "gir",
+     "end": "from",
+     "s": 10,
+     "thickness": 0.9,
+     "inner": 0.4,
+     "material": "brass"
+    },
+    {
+     "type": "gear",
+     "name": "small-gear",
+     "link": "gir",
+     "end": "to",
+     "s": 10,
+     "thickness": 1.1,
+     "material": "polished"
+    }
+   ]
+  },
+  {
+   "id": "generator",
+   "name": "Generator",
+   "shapes": [
+    {
+     "type": "lathe",
+     "name": "fast-shaft",
+     "profile": [
+      [
+       0,
+       9.3
+      ],
+      [
+       0.2,
+       9.3
+      ],
+      [
+       0.2,
+       14.9
+      ],
+      [
+       0,
+       14.95
+      ]
+     ],
+     "spool": "fast",
+     "material": "shaft-dark-stripe"
+    },
+    {
+     "type": "lathe",
+     "name": "rotor",
+     "profile": [
+      [
+       0.2,
+       12.9
+      ],
+      [
+       0.72,
+       13
+      ],
+      [
+       0.72,
+       14.7
+      ],
+      [
+       0.2,
+       14.8
+      ]
+     ],
+     "spool": "fast",
+     "material": "drum-dark"
+    },
+    {
+     "type": "revolve",
+     "name": "coils",
+     "about": "gen",
+     "whole": true,
+     "clip": "case",
+     "profile": [
+      [
+       0.82,
+       12.7
+      ],
+      [
+       1.36,
+       12.7
+      ],
+      [
+       1.36,
+       15.2
+      ],
+      [
+       0.82,
+       15.2
+      ]
+     ],
+     "material": "copper"
+    }
+   ]
+  },
+  {
+   "id": "nacelle",
+   "name": "Maskinhus",
+   "shapes": [
+    {
+     "type": "housing",
+     "name": "house",
+     "outline": [
+      [
+       2.1,
+       4.4,
+       1
+      ],
+      [
+       3.3,
+       5.2,
+       1
+      ],
+      [
+       3.5,
+       8,
+       1
+      ],
+      [
+       3.5,
+       14.5,
+       1
+      ],
+      [
+       3,
+       16.6,
+       1
+      ],
+      [
+       2.3,
+       17
+      ]
+     ],
+     "thickness": 0.22,
+     "floorHole": 0.55,
+     "top": true,
+     "shelves": [
+      {
+       "s": 6.95,
+       "inner": 1.2,
+       "thick": 0.4
+      },
+      {
+       "s": 15,
+       "inner": 0.5,
+       "thick": 0.35
+      }
+     ],
+     "material": "paint-white",
+     "layer": "case"
+    }
+   ]
+  },
+  {
+   "id": "tower",
+   "name": "Tårn",
+   "shapes": [
+    {
+     "type": "port",
+     "name": "mast",
+     "on": "house",
+     "s": 9.6,
+     "phi": 90,
+     "radius": 1.7,
+     "reach": 10.4,
+     "material": "paint-white"
+    }
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "id": "vind",
+   "kind": "cold",
+   "rate": "flow",
+   "from": -4,
+   "to": 12,
+   "count": 150,
+   "inner": [
+    [
+     -4,
+     2.4
+    ],
+    [
+     2,
+     2.6
+    ],
+    [
+     5,
+     3.8
+    ],
+    [
+     12,
+     3.9
+    ]
+   ],
+   "outer": [
+    [
+     -4,
+     8.6
+    ],
+    [
+     2,
+     9.6
+    ],
+    [
+     12,
+     10.4
+    ]
+   ],
+   "speed": [
+    [
+     -4,
+     1.3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     0.7
+    ],
+    [
+     12,
+     0.6
+    ]
+   ],
+   "parts": [
+    {
+     "part": "blades"
+    }
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "part": "shaft",
+   "text": "Dreier sakte, men med stor kraft."
+  },
+  {
+   "part": "gears",
+   "text": "Et stort tannhjul får et lite til å gå mye fortere."
+  },
+  {
+   "part": "generator",
+   "text": "Magneter og kobberspoler gjør bevegelse om til strøm."
+  }
+ ],
+ "names": [
+  {
+   "part": "blades"
+  },
+  {
+   "part": "tower"
+  },
+  {
+   "part": "hub"
+  },
+  {
+   "part": "nacelle"
+  },
+  {
+   "part": "shaft",
+   "shape": "bearing",
+   "name": "Lager"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Vind",
+   "caption": "Vinden strømmer mot de tre bladene.",
+   "zone": [
+    "blades"
+   ],
+   "flows": [
+    {
+     "flow": "vind",
+     "from": -4,
+     "to": 2.4
+    }
+   ],
+   "mark": "in",
+   "lens": {
+    "caption": "Navet holder bladene",
+    "look": [
+     "hub"
+    ]
+   }
+  },
+  {
+   "name": "Rundt",
+   "caption": "Bladene er formet som flyvinger, så vinden drar dem rundt.",
+   "zone": [
+    "blades",
+    "hub"
+   ],
+   "flows": [
+    {
+     "flow": "vind",
+     "from": 0,
+     "to": 8
+    }
+   ],
+   "mark": "turn",
+   "lens": {
+    "caption": "Bladene sitter fast i navet",
+    "look": [
+     "blades",
+     "hub"
+    ]
+   }
+  },
+  {
+   "name": "Aksling",
+   "caption": "Navet dreier en tykk aksling inne i maskinhuset.",
+   "zone": [
+    "hub",
+    "shaft"
+   ],
+   "mark": "turn",
+   "lens": {
+    "caption": "Akslingen hviler i et lager",
+    "look": [
+     "shaft"
+    ]
+   }
+  },
+  {
+   "name": "Gir",
+   "caption": "Et stort tannhjul driver et lite, og farten øker.",
+   "zone": [
+    "shaft",
+    "gears"
+   ],
+   "mark": "turn",
+   "lens": {
+    "caption": "Tannhjulene i girkassen",
+    "look": [
+     "gears"
+    ]
+   }
+  },
+  {
+   "name": "Strøm",
+   "caption": "Den raske akslingen snurrer generatoren, som lager strøm.",
+   "zone": [
+    "gears",
+    "generator"
+   ],
+   "mark": "turn",
+   "lens": {
+    "caption": "Generatoren snurrer fort",
+    "look": [
+     "generator"
+    ]
+   }
+  }
+ ],
+ "lens": {
+  "opening": {
+   "step": 4,
+   "caption": "Tannhjulene i girkassen"
+  },
+  "off": {
+   "step": 4,
+   "caption": "Tannhjulene står stille"
+  }
+ },
+ "boxes": [
+  {
+   "title": "Uten girkasse",
+   "kind": "related object",
+   "captions": [
+    "Noen turbiner dropper tannhjulene.",
+    "En kjempestor ring av magneter følger bladene rundt og lager strøm."
+   ],
+   "bookPicture": {
+    "turn": -24,
+    "tilt": 12,
+    "items": [
+     {
+      "prop": "motor"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "U.S. Department of Energy, Explore a Wind Turbine",
+     "url": "https://www.energy.gov/cmei/systems/explore-wind-turbine-text-version",
+     "quote": "Direct-drive generators don't rely on a gearbox to generate electricity."
+    },
+    {
+     "name": "U.S. Department of Energy, Explore a Wind Turbine",
+     "url": "https://www.energy.gov/cmei/systems/explore-wind-turbine-text-version",
+     "quote": "They generate power using a giant ring of permanent magnets that spin with the rotor to produce electric current as they pass through stationary copper coils."
+    }
+   ]
+  },
+  {
+   "title": "Veien hjem til deg",
+   "kind": "row",
+   "toScale": false,
+   "bookPicture": {
+    "height": 98,
+    "turn": 24,
+    "tilt": 12,
+    "ground": "none"
+   },
+   "frames": [
+    {
+     "caption": "**Ut:** høy spenning gjør at mindre strøm går tapt underveis.",
+     "items": [
+      {
+       "prop": "windTurbine"
+      }
+     ]
+    },
+    {
+     "caption": "**Hjem:** spenningen senkes, så strømmen blir trygg å bruke.",
+     "items": [
+      {
+       "prop": "house",
+       "lit": true
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "U.S. Department of Energy, Explore a Wind Turbine",
+     "url": "https://www.energy.gov/cmei/systems/explore-wind-turbine-text-version",
+     "quote": "When electricity reaches a community, transformers reduce the voltage to make it safe and useable by buildings and homes in that community."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "text": "I 1887 brukte skotten James Blyth vinden til å få lys i feriehuset sitt.",
+   "bookPicture": {
+    "turn": -24,
+    "tilt": 12,
+    "items": [
+     {
+      "prop": "lamp"
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikipedia, Wind turbine",
+    "url": "https://en.wikipedia.org/wiki/Wind_turbine",
+    "quote": "In July 1887, Scottish academic James Blyth installed a battery-charging machine to light his holiday home in Marykirk, Scotland."
+   }
+  }
+ ],
+ "simplified": [
+  "Bladene og tårnet er tegnet mye kortere enn de er.",
+  "Ekte girkasser har flere tannhjul enn dette ene paret.",
+  "Bremsen og systemet som vrir turbinen mot vinden, er utelatt."
+ ]
+}

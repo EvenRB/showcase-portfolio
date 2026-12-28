@@ -6,12 +6,13 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build && bash anatomi/build.sh dist/anatomi",
+    "build": "astro build && bash anatomi/build.sh dist/anatomi && bash hvordan/build.sh dist/hvordan/modeller",
     "build:portfolio": "astro build",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
+    "@fontsource-variable/gabarito": "^5.3.1",
     "astro": "^4.16.0"
   },
   "devDependencies": {

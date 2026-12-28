@@ -1,0 +1,39 @@
+---
+import HvordanLayout from '../../components/HvordanLayout.astro';
+import { MODELLER, KILDER, type Modell } from '../../lib/modeller';
+
+export function getStaticPaths() {
+  return MODELLER.map((m) => ({ params: { slug: m.slug }, props: { m } }));
+}
+interface Props { m: Modell }
+const { m } = Astro.props;
+const k = KILDER[m.kilde];
+const navn = m.navn.replace('\u00ad', '');
+---
+<HvordanLayout tittel={`${m.sporsmal} Hvordan virker det?`} beskrivelse={`${navn} i 3D. Snu, zoom og utforsk.`} klasse="hv-visningsside">
+  <header class:list={['hv-stripe', `hv-${m.sal}`]}>
+    <a class="hv-tilbake" href={`/hvordan/#${m.sal}`}>Alle modellene</a>
+    <h1>{m.sporsmal}</h1>
+    {m.tips && <p>{m.tips}</p>}
+    {!m.norsk && <p>Modellen er på engelsk.</p>}
+    <details>
+      <summary>Hvem har laget denne?</summary>
+      <div>
+        <p><strong>{k.laget}</strong></p>
+        {k.note && <p>{k.note}</p>}
+        <p><a href={k.url}>{k.navn}</a></p>
+        <p><a href={k.lisensUrl}>Lisens: {k.lisens}</a></p>
+        <p><a href={m.src} target="_blank" rel="noopener">Åpne modellen i egen fane</a></p>
+      </div>
+    </details>
+  </header>
+  <p class="hv-ikke3d" data-ikke3d hidden>Denne nettleseren viser ikke 3D akkurat nå. Prøv Edge eller Chrome, og sjekk at «maskinvareakselerasjon» er slått på i innstillingene.</p>
+  <iframe src={m.src} title={m.sporsmal} allow="fullscreen" allowfullscreen></iframe>
+</HvordanLayout>
+
+<script>
+  const c = document.createElement('canvas');
+  const har3d = !!(c.getContext('webgl2') || c.getContext('webgl'));
+  const varsel = document.querySelector<HTMLElement>('[data-ikke3d]');
+  if (varsel) varsel.hidden = har3d;
+</script>
