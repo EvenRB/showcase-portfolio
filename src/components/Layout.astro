@@ -3,11 +3,13 @@ import '../styles/global.css';
 interface Props {
   title?: string;
   description?: string;
+  lang?: string;
+  plain?: boolean; // no animated background, for long reading pages
 }
-const { title = 'Even R Brekne — Portfolio', description = 'IT-Konsulent · projects, jobs, builds' } = Astro.props;
+const { title = 'Even R Brekne — Portfolio', description = 'IT-Konsulent · projects, jobs, builds', lang = 'en', plain = false } = Astro.props;
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -19,9 +21,10 @@ const { title = 'Even R Brekne — Portfolio', description = 'IT-Konsulent · pr
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
     <script is:inline>document.documentElement.dataset.mode = 'light';</script>
+    <slot name="head" />
   </head>
   <body>
-    <canvas id="blob-bg" aria-hidden="true"></canvas>
+    {!plain && <canvas id="blob-bg" aria-hidden="true"></canvas>}
     <div class="page theme-stone">
       <div class="page-inner">
         <slot />
@@ -30,6 +33,7 @@ const { title = 'Even R Brekne — Portfolio', description = 'IT-Konsulent · pr
     <script is:inline>
     (function () {
       var canvas = document.getElementById('blob-bg');
+      if (!canvas) return;
       var ctx = canvas.getContext('2d');
 
       function resize() {
