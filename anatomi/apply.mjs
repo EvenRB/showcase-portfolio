@@ -24,8 +24,13 @@ edit('app/i18n/editions.ts', ['export const editions = {', `export const edition
 // This edition opens in Norwegian. A link or a saved choice still wins.
 edit('app/i18n/language.ts', [`languageCode(url.get('lang')) ?? languageCode(saved) ?? languageCode(browser) ?? 'en'`, `languageCode(url.get('lang')) ?? languageCode(saved) ?? 'nb'`]);
 edit('app/i18n/language.ts', ['saved: unknown, browser: string)', 'saved: unknown, _browser: string)']);
-// The course is English in this edition, so both levels are available.
-edit('app/Library.tsx', [`{locale === 'en' && <div className="course-level">`, `{(locale === 'en' || locale === 'nb') && <div className="course-level">`]);
+// The beginner course is translated, so both levels are available. The medical labs say that they are in English.
+edit('app/Library.tsx', [`{locale === 'en' && <div className="course-level">`, `{(locale === 'en' || locale === 'nb') && <div className="course-level">`],
+  [`                : t('First-year medical school. You should know the basics.')}`, `                : t('First-year medical school. You should know the basics.')}
+              {locale === 'nb' && !beginner && ' Selve leksjonene er på engelsk.'}`]);
+// Typed names count in Norwegian too.
+edit('app/LabelPractice.tsx', [`const right = matchRecallAnswer(name, task.name, task.aliases);`, `const right = matchRecallAnswer(name, task.name, task.aliases)
+      || [task.name, ...(task.aliases ?? [])].some(n => course(n).toLowerCase() === name.trim().toLowerCase());`]);
 // The original project cannot open this edition's language code.
 edit('app/report-issue.ts', [`if (locale) params.set('lang', locale);`, `if (locale) params.set('lang', locale === 'nb' ? 'en' : locale);`]);
 edit('app/page.tsx',

@@ -13,6 +13,8 @@ const { messages } = await load('i18n/es.ts');
 const { terms: allTerms } = await load('i18n/terms-es.ts');
 const { PLAIN_SUMMARIES } = await load('plain-summaries.ts');
 const { SYSTEMS } = await load('anatomy.ts');
+const { chaptersFor } = await load('curriculum.ts');
+const { UNDERGRADUATE_READINGS: readings } = await load('lessons/undergraduate-readings.ts');
 
 const ui = read('messages.txt');
 const known = Object.keys(messages);
@@ -87,9 +89,27 @@ emit('reference-nb.ts', 'export const reference: Record<string, string> =', [...
   if (!systems.has(k)) throw new Error('Unknown system: ' + k);
   return [systems.get(k), v];
 })]);
-emit('course-nb.ts', 'export const course: Record<string, string> =', []);
-const done = new Map(ui);
-emit('messages-nb.ts', 'const translated: Record<string, string> =', ui);
+// Course text is stored per sentence, because the same sentences return in captions and in whole paragraphs.
+const said = new Map(read('course.txt'));
+const names = new Map(out.map(([k, v]) => [k.toLowerCase(), v[0]]));
+const sentence = s => said.get(s) ?? names.get(s.toLowerCase());
+const spoken = new Set(said.keys());
+const gather = v => {
+  if (typeof v === 'string') spoken.add(v);
+  else if (v && typeof v === 'object') Object.values(v).forEach(gather);
+};
+gather(chaptersFor('undergraduate')); gather(chaptersFor('preclinical')); gather(readings);
+const course = [];
+for (const text of spoken) {
+  const parts = said.has(text) ? [said.get(text)] : text.split(/(?<=[.?!])\s+(?=[A-Z“L])/).map(sentence);
+  // Single structure names already come from the terms list.
+  if (parts.every(Boolean) && (said.has(text) || parts.length > 1)) course.push([text, parts.join(' ')]);
+}
+emit('course-nb.ts', 'export const course: Record<string, string> =', course);
+// The labels on the model are looked up as interface text, so short course names are listed there as well.
+const listed = new Set(known);
+const labels = course.filter(([k]) => k.length <= 60 && !/[.?!]$/.test(k) && !listed.has(k));
+emit('messages-nb.ts', 'const translated: Record<string, string> =', [...ui, ...labels]);
 writeFileSync(app + 'i18n/messages-nb.ts', readFileSync(app + 'i18n/messages-nb.ts', 'utf8') + 'export default translated;\n');
 writeFileSync(app + 'i18n/nb.ts', `// Norwegian Bokmål. Untranslated interface text falls back to the English key.
 import type { Catalog } from './language.ts';
@@ -99,4 +119,4 @@ export { summaries } from './summaries-nb.ts';
 export const answers: Record<string, string[]> = {};
 export const messages = translated as Catalog['messages'];
 `);
-console.log(`nb: ${ui.length}/${known.length} messages, ${out.length}/${Object.keys(allTerms).length} names, ${sums.length}/${Object.keys(PLAIN_SUMMARIES).length} summaries`);
+console.log(`nb: ${ui.length}/${known.length} messages, ${out.length}/${Object.keys(allTerms).length} names, ${sums.length}/${Object.keys(PLAIN_SUMMARIES).length} summaries, ${course.length} course texts`);

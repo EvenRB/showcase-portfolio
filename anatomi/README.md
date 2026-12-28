@@ -13,7 +13,7 @@ Even R Brekne har bare lagt til norsk språk. 3D-modellene, CT-bildene og fotogr
 
 ## Hva er oversatt?
 
-Menyer, knapper, hjelp, quiz, vanlige anatomiske navn og korte forklaringer. Fagtekstene i kurset og detaljerte merknader er på engelsk. Oversettelsen er ikke kontrollert av fagfolk.
+Menyer, knapper, hjelp, quiz, anatomiske navn, beskrivelser og hele grunnkurset (Undergraduate). Selve leksjonene i kurset Medisin (Preclinical) og de detaljerte fagmerknadene er på engelsk. Kildetitler beholdes på originalspråket. Oversettelsen er ikke kontrollert av fagfolk.
 
 ## Slik virker det
 
@@ -26,6 +26,7 @@ Menyer, knapper, hjelp, quiz, vanlige anatomiske navn og korte forklaringer. Fag
 | `names.txt` | Flere anatomiske navn, samme format |
 | `latin.mjs` | Regler som setter sammen latinske og norske navn |
 | `descriptions.txt` | Beskrivelser av strukturer |
+| `course.txt` | Grunnkurset setning for setning, og titler i medisinkurset |
 | `summaries.txt` | Korte forklaringer |
 | `systems.txt` | Beskrivelser av kroppens systemer |
 | `generate.mjs` | Lager språkfilene |

@@ -687,8 +687,8 @@ Use the names|Bruk navnene
 What is the highlighted part called?|Hva heter den markerte delen?
 Not that one.|Ikke den.
 Preclinical|Medisin
-New to anatomy, or starting over. No background needed.|For deg som er ny i anatomi eller vil friske opp. Ingen forkunnskaper. Fagteksten er på engelsk.
-First-year medical school. You should know the basics.|Nivå som første år på medisinstudiet. Du bør kunne det grunnleggende. Fagteksten er på engelsk.
+New to anatomy, or starting over. No background needed.|For deg som er ny i anatomi eller vil friske opp. Ingen forkunnskaper.
+First-year medical school. You should know the basics.|Nivå som første år på medisinstudiet. Du bør kunne det grunnleggende.
 This is part 1 of 3.|Dette er del 1 av 3.
 Still to come: skull, brain regions, a tour of the gut, the hand and lower leg, the nerves of the limbs, the abdominal wall and the cranial nerves.|Kommer senere: hodeskalle, hjerneområder, fordøyelseskanalen, hånd og legg, nervene i armer og bein, bukveggen og hjernenervene.
 Back to course|Tilbake til kurset
@@ -771,7 +771,7 @@ Resume lab|Fortsett leksjonen
 Skip to quiz|Hopp til quizen
 All questions in a new order. You name the highlighted structures.|Alle spørsmålene i ny rekkefølge. Du skriver navnet på de markerte strukturene.
 Course map|Kursoversikt
-Not faculty-reviewed.|Ikke faglig kontrollert. Fagteksten er på engelsk.
+Not faculty-reviewed.|Ikke faglig kontrollert.
 Progress is saved in this browser only.|Fremgangen lagres bare i denne nettleseren.
 Back up progress|Sikkerhetskopier fremgangen
 Download study progress as JSON|Last ned fremgangen som JSON

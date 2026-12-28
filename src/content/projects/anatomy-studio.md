@@ -24,4 +24,4 @@ Jeg har bare lagt til norsk språk. Koden har MIT-lisens. 3D-modellene har egne 
 - Menyer, hjelp og quizknapper
 - Vanlige anatomiske navn, med norsk søk
 - 139 korte forklaringer
-- Fagtekstene i kurset er fortsatt på engelsk
+- Hele grunnkurset er på norsk. Leksjonene på medisinnivå og de mest detaljerte fagmerknadene er fortsatt på engelsk
