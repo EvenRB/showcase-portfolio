@@ -1,0 +1,294 @@
+heart|Hjerte
+lung|Lunge
+lungs|Lunger
+brain|Hjerne
+cerebrum|Storehjernen
+brainstem|Hjernestammen
+cerebellum|Lillehjernen
+spinal cord|Ryggmargen
+midbrain|Midthjernen
+pons|Hjernebroen (pons)|hjernebroen|pons
+medulla oblongata|Den forlengede marg|medulla oblongata
+thalamus|Thalamus
+hypothalamus|Hypothalamus
+hippocampus|Hippocampus
+corpus callosum|Hjernebjelken|corpus callosum
+occipital lobe|Bakhodelappen
+frontal lobe|Pannelappen
+parietal lobe|Isselappen
+temporal lobe|Tinninglappen
+lateral ventricle|Sideventrikkel
+third ventricle|Tredje hjerneventrikkel
+fourth ventricle|Fjerde hjerneventrikkel
+dura mater|Den harde hjernehinnen|dura mater
+pituitary gland|Hypofysen
+pineal body|Konglekjertelen
+pineal gland|Konglekjertelen
+thyroid gland|Skjoldbruskkjertelen
+adrenal gland|Binyre
+thymus|Brisselen|thymus
+lobe of thymus|Lapp av brisselen
+spleen|Milten
+liver|Leveren
+gallbladder|Galleblæren
+pancreas|Bukspyttkjertelen
+head of pancreas|Bukspyttkjertelens hode
+body of pancreas|Bukspyttkjertelens kropp
+tail of pancreas|Bukspyttkjertelens hale
+pancreatic duct|Bukspyttgangen
+common bile duct|Den felles gallegangen|gallegangen
+stomach|Magesekken
+esophagus|Spiserøret
+small intestine|Tynntarmen
+duodenum|Tolvfingertarmen
+jejunum|Jejunum
+ileum|Ileum
+large intestine|Tykktarmen
+colon|Tykktarmen (colon)|colon
+cecum|Blindtarmen (caecum)|caecum
+caecum|Blindtarmen (caecum)
+appendix|Blindtarmsvedhenget|appendiks
+vermiform appendix|Blindtarmsvedhenget|appendiks
+ascending colon|Oppadgående tykktarm
+transverse colon|Tverrgående tykktarm
+descending colon|Nedadgående tykktarm
+sigmoid colon|Sigmoideum
+rectum|Endetarmen
+external anal sphincter|Endetarmens ytre lukkemuskel
+greater omentum|Det store omentet|omentum majus
+lesser omentum|Det lille omentet|omentum minus
+kidney|Nyre
+ureter|Urinleder
+urinary bladder|Urinblæren
+urethra|Urinrøret
+uterus|Livmoren
+body of uterus|Livmorkroppen
+cervix|Livmorhalsen
+vagina|Skjeden|vagina
+ovary|Eggstokk
+uterine tube|Eggleder
+ampulla of uterine tube|Egglederens ampulle
+testis|Testikkel
+epididymis|Bitestikkel
+deferent duct|Sædleder
+seminal vesicle|Sædblære
+prostate|Prostata|blærehalskjertelen
+penis|Penis
+glans penis|Penishodet
+mammary gland|Brystkjertel
+nipple|Brystvorte
+placenta|Morkaken|placenta
+umbilical cord|Navlestrengen
+tongue|Tungen
+parotid gland|Ørespyttkjertel
+submandibular gland|Underkjevespyttkjertel
+sublingual gland|Undertungespyttkjertel
+palatine tonsil|Ganemandel
+hard palate|Den harde ganen
+soft palate|Den bløte ganen
+pharynx|Svelget
+larynx|Strupehodet
+epiglottis|Strupelokket
+epiglotic cartilage|Strupelokkets brusk
+trachea|Luftrøret
+main bronchus|Hovedbronkie
+thyroid cartilage|Skjoldbrusken
+cricoid cartilage|Ringbrusken
+arytenoid cartilage|Tutbrusk
+hyoid bone|Tungebeinet
+diaphragm|Mellomgulvet
+nose|Nesen
+eye|Øye
+eyeball|Øyeeple
+cornea|Hornhinnen
+lens|Linsen
+iris|Regnbuehinnen|iris
+retina|Netthinnen
+optic part of retina|Netthinnens synsdel
+sclera|Senehinnen
+choroid|Årehinnen
+pupil|Pupillen
+vitreous body|Glasslegemet
+vitreous humor|Glasslegemet
+aqueous humor|Kammervannet
+macula lutea|Den gule flekken|macula
+optic disc|Synsnervepapillen|blinde flekk
+ciliary body|Strålelegemet
+lacrimal gland|Tårekjertel
+lacrimal sac|Tåresekk
+external ear|Ytre øre
+skin|Huden
+eyebrow|Øyenbryn
+hair of head|Hodehår
+lip|Leppe
+skull|Hodeskallen
+cranium|Kraniet
+cranium and maxilla|Kranium og overkjeve
+frontal bone|Pannebeinet
+parietal bone|Issebein
+temporal bone|Tinningbein
+occipital bone|Bakhodebeinet
+sphenoid bone|Kilebeinet
+ethmoid|Silbeinet
+nasal bone|Nesebein
+lacrimal bone|Tårebein
+zygomatic bone|Kinnbein
+palatine bone|Ganebein
+vomer|Plogbeinet
+maxilla|Overkjeve
+mandible|Underkjeven
+vertebral column|Virvelsøylen|ryggraden
+atlas|Atlas (C1)|atlas|C1
+axis|Axis (C2)|axis|C2
+sacrum|Korsbeinet
+coccyx|Halebeinet
+sternum|Brystbeinet
+manubrium|Brystbeinets håndtak|manubrium
+body of sternum|Brystbeinets kropp
+xiphoid process|Sverdspissen
+costal cartilages|Ribbeinsbrusk
+clavicle|Kragebein
+scapula|Skulderblad
+humerus|Overarmsbein
+radius|Spolebein
+ulna|Albuebein
+scaphoid|Båtbein i hånden|scaphoideum
+lunate|Månebein|lunatum
+triquetral|Trekantbein|triquetrum
+triquetrum|Trekantbein
+pisiform|Ertebein|pisiforme
+trapezium|Trapezium
+trapezoid|Trapezoideum
+capitate|Hodebein|capitatum
+hamate|Hakebein|hamatum
+hip bone|Hoftebein
+ilium|Tarmbein
+ischium|Sittebein
+pubis|Skambein
+femur|Lårbein|lårben
+patella|Kneskål
+tibia|Skinnebein|skinneben
+fibula|Leggbein|leggben
+talus|Rullebein|talus
+calcaneus|Hælbein
+navicular bone of foot|Båtbein i foten|naviculare
+navicular|Båtbein i foten|naviculare
+cuboid bone|Terningbein|cuboideum
+cuboid|Terningbein|cuboideum
+medial cuneiform bone|Indre kileformede fotbein
+intermediate cuneiform bone|Midtre kileformede fotbein
+lateral cuneiform bone|Ytre kileformede fotbein
+calcaneal tendon|Akillessene
+inguinal ligament|Lyskebånd
+linea alba|Den hvite linjen|linea alba
+patellar ligament|Kneskålsene
+anterior cruciate ligament of knee|Fremre korsbånd
+posterior cruciate ligament of knee|Bakre korsbånd
+tibial collateral ligament|Indre sidebånd i kneet
+fibular collateral ligament|Ytre sidebånd i kneet
+meniscus|Menisk
+articular cartilage of knee|Leddbrusk i kneet
+vocal ligament|Stemmebånd
+parietal pleura|Ytre lungehinne (parietal pleura)|parietal pleura
+visceral pleura|Indre lungehinne (visceral pleura)|visceral pleura
+fibrous pericardium|Hjerteposen
+heart wall|Hjerteveggen
+right atrium|Høyre forkammer|høyre atrium
+left atrium|Venstre forkammer|venstre atrium
+right ventricle|Høyre hjertekammer|høyre ventrikkel
+left ventricle|Venstre hjertekammer|venstre ventrikkel
+interventricular septum|Skilleveggen mellom hjertekamrene
+mitral valve|Mitralklaffen
+tricuspid valve|Trikuspidalklaffen
+aortic valve|Aortaklaffen
+pulmonary valve|Pulmonalklaffen
+aorta|Aorta|hovedpulsåren
+ascending aorta|Oppadstigende aorta
+arch of aorta|Aortabuen
+aortic arch|Aortabuen
+descending aorta|Nedadstigende aorta
+descending thoracic aorta|Brystaorta
+abdominal aorta|Bukaorta
+pulmonary trunk|Lungearteriestammen
+pulmonary artery|Lungearterie
+superior vena cava|Øvre hulvene
+inferior vena cava|Nedre hulvene
+coronary artery|Kransarterie
+hepatic portal vein|Portvenen
+portal vein|Portvenen
+common carotid artery|Felles halsarterie|a. carotis communis
+internal carotid artery|Indre halsarterie|a. carotis interna
+external carotid artery|Ytre halsarterie|a. carotis externa
+internal jugular vein|Indre halsvene|v. jugularis interna
+subclavian artery|Kragebeinsarterie|a. subclavia
+subclavian vein|Kragebeinsvene|v. subclavia
+axillary artery|Armhulearterie|a. axillaris
+axillary vein|Armhulevene|v. axillaris
+brachial artery|Overarmsarterie|a. brachialis
+radial artery|Spolebeinsarterie|a. radialis
+ulnar artery|Albuebeinsarterie|a. ulnaris
+femoral artery|Lårarterie|a. femoralis
+femoral vein|Lårvene|v. femoralis
+popliteal artery|Knehasearterie|a. poplitea
+popliteal vein|Knehasevene|v. poplitea
+renal artery|Nyrearterie
+renal vein|Nyrevene
+hepatic vein|Levervene
+common hepatic artery|Felles leverarterie|a. hepatica communis
+splenic artery|Miltarterie
+splenic vein|Miltvene
+superior mesenteric artery|Øvre krøsarterie|a. mesenterica superior
+inferior mesenteric artery|Nedre krøsarterie|a. mesenterica inferior
+superior mesenteric vein|Øvre krøsvene
+inferior mesenteric vein|Nedre krøsvene
+common iliac artery|Felles bekkenarterie|a. iliaca communis
+external iliac artery|Ytre bekkenarterie|a. iliaca externa
+internal iliac artery|Indre bekkenarterie|a. iliaca interna
+common iliac vein|Felles bekkenvene|v. iliaca communis
+external iliac vein|Ytre bekkenvene|v. iliaca externa
+internal iliac vein|Indre bekkenvene|v. iliaca interna
+vertebral artery|Virvelarterie|a. vertebralis
+basilar artery|A. basilaris
+optic nerve|Synsnerve
+oculomotor nerve|N. oculomotorius
+trochlear nerve|N. trochlearis
+trigeminal nerve|N. trigeminus
+abducens nerve|N. abducens
+facial nerve|Ansiktsnerve|n. facialis
+vestibulocochlear nerve|Hørsels- og likevektsnerve|n. vestibulocochlearis
+glossopharyngeal nerve|N. glossopharyngeus
+vagus nerve|Vagusnerve|n. vagus
+accessory nerve|N. accessorius
+hypoglossal nerve|N. hypoglossus
+phrenic nerve|Mellomgulvsnerve|n. phrenicus
+brachial plexus|Armnervefletningen|plexus brachialis
+median nerve|N. medianus
+ulnar nerve|N. ulnaris
+radial nerve|N. radialis
+axillary nerve|N. axillaris
+musculocutaneous nerve|N. musculocutaneus
+femoral nerve|N. femoralis
+obturator nerve|N. obturatorius
+sciatic nerve|Isjiasnerve|n. ischiadicus
+tibial nerve|N. tibialis
+common fibular nerve|N. fibularis communis
+intercostal nerves|Ribbeinsnerver
+optic chiasm|Synsnervekrysningen
+intervertebral disk|Mellomvirvelskive
+external oblique|Ytre skrå bukmuskel|obliquus externus abdominis
+internal abdominal oblique|Indre skrå bukmuskel|obliquus internus abdominis
+external intercostal muscle|Ytre ribbeinsmuskel
+internal intercostal muscle|Indre ribbeinsmuskel
+tympanic membrane|Trommehinne
+malleus|Hammeren
+incus|Ambolten
+stapes|Stigbøylen
+cochlea|Sneglehuset
+abdomen|Buk
+thorax|Brysthule
+head|Hode
+neck|Hals
+upper limb|Arm
+lower limb|Bein
+hand|Hånd
+foot|Fot

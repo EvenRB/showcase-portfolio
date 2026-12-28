@@ -1,0 +1,1022 @@
+Muscle names come from software that labeled her CT, adjusted to the photograph. Bone names come from her CT skeleton. They are drafts, and most other tissue has no name yet.|Muskelnavnene kommer fra programvare som merket CT-bildene hennes, og er tilpasset fotografiet. Knokkelnavnene kommer fra CT-skjelettet hennes. Navnene er utkast, og det meste av annet vev mangler navn.
+Language|Språk
+Language unavailable. Check your connection and try again.|Språket kunne ikke lastes. Sjekk tilkoblingen og prøv igjen.
+Explore|Utforsk
+Course|Kurs
+Compare|Sammenlign
+Explorer panels|Deler av atlaset
+Return to Explore|Tilbake til Utforsk
+Search anatomy|Søk i anatomien
+Search anatomy (/)|Søk i anatomien (/)
+Copy lesson link|Kopier lenke til leksjonen
+Copied|Kopiert
+Copy link|Kopier lenke
+Copy the selected address to share this view.|Kopier den markerte adressen for å dele visningen.
+Share link|Del lenke
+More options|Flere valg
+Fit to view|Tilpass til skjermen
+Move the view|Flytt visningen
+Light mode|Lyst tema
+Dark mode|Mørkt tema
+Pause rotation|Stopp rotasjon
+Auto rotate|Roter automatisk
+On-screen hints|Tips på skjermen
+Exit full screen|Avslutt fullskjerm
+Full screen|Fullskjerm
+About|Om atlaset
+Contribute|Bidra
+Preparing comparison…|Gjør klar sammenligningen …
+Loading anatomy|Laster anatomien
+Preparing the anatomy|Gjør klar anatomien
+The model could not load. Check your connection and try again.|Modellen kunne ikke lastes. Sjekk tilkoblingen og prøv igjen.
+Viewer controls|Visningskontroller
+Views|Vinkel
+View orientation|Visningsretning
+Anatomical orientation|Anatomisk retning
+Anterior|Forfra
+Posterior|Bakfra
+Left lateral|Fra venstre side
+Right lateral|Fra høyre side
+Patient left|Pasientens venstre
+Patient right|Pasientens høyre
+Superior|Ovenfra
+Inferior|Nedenfra
+Medial|Medialt
+Lateral|Lateralt
+Three-quarter|Skrått forfra
+Zoom|Zoom
+Zoom in (+)|Zoom inn (+)
+Zoom out (-)|Zoom ut (-)
+Section|Snitt
+Cross section|Tverrsnitt
+Close the cross section (S)|Lukk tverrsnittet (S)
+Cut through the body (S)|Snitt gjennom kroppen (S)
+Reset|Nullstill
+Reset camera|Nullstill kameraet
+Reset the camera (R)|Nullstill kameraet (R)
+Reset view and layers|Nullstill visning og lag
+Reset view and layers (R)|Nullstill visning og lag (R)
+Bring everything back (R)|Hent alt tilbake (R)
+Guide|Hjelp
+Controls & guide (?)|Kontroller og hjelp (?)
+Controls and guide|Kontroller og hjelp
+Close guide|Lukk hjelpen
+Close|Lukk
+Done|Ferdig
+Work in progress.|Under arbeid.
+Models and alignments are still being updated.|Modellene og plasseringene oppdateres fortsatt.
+Dismiss preview notice|Lukk meldingen
+Dismiss|Lukk
+Part of the right elbow is missing from this scan.|En del av høyre albue mangler i denne skanningen.
+Controls|Kontroller
+Guide sections|Deler av hjelpen
+Four short hints show the basics.|Fire korte tips viser det viktigste.
+Show hints|Vis tips
+More controls and shortcuts|Flere kontroller og snarveier
+Keyboard shortcuts|Hurtigtaster
+Striped teal marks a selected structure behind other layers.|Stripet turkis viser en valgt struktur som ligger bak andre lag.
+Turn the body|Snu kroppen
+Drag|Dra
+Drag with one finger|Dra med én finger
+Scroll or pinch|Rull eller knip
+Pinch|Knip
+Read about a part|Les om en del
+Click it|Klikk på den
+Tap it|Trykk på den
+Find a part by name|Finn en del etter navn
+See one system alone|Se ett system alene
+Choose it in Layers|Velg det under Lag
+Separate the body|Skill kroppen fra hverandre
+Bring everything back|Hent alt tilbake
+Shift + drag or right-drag|Shift + dra, eller høyredra
+Drag with two fingers|Dra med to fingre
+Move one piece|Flytt én del
+Pull apart, then drag it|Skill fra hverandre, og dra delen
+Cut through the body|Snitt gjennom kroppen
+Section, then scroll the image|Snitt, og rull over bildet
+Section, then swipe the image|Snitt, og sveip over bildet
+Hide or show a system|Skjul eller vis et system
+The eye in Layers|Øyet under Lag
+Start again|Start på nytt
+Spread 100%|Spredning 100 %
+Move pieces on or off|Slå flytting av deler av og på
+Move system, organ or part|Flytt system, organ eller del
+Undo move, Redo move|Angre flytting, gjør om flytting
+Region layers|Lag i regionen
+Hint {n} of {total}.|Tips {n} av {total}.
+Drag to turn the body|Dra for å snu kroppen
+Press the arrow keys to turn the body|Bruk piltastene for å snu kroppen
+Select any part to read about it|Velg en del for å lese om den
+Press / to find a part by name|Trykk / for å finne en del etter navn
+To look inside, choose Heart under Systems|Velg Hjerte under Systemer for å se inni kroppen
+To look inside, open Layers, then Heart|Åpne Lag og velg Hjerte for å se inni kroppen
+Press L for Layers, then choose Heart|Trykk L for Lag, og velg Hjerte
+Choose Show all to bring the body back|Velg Vis alt for å hente kroppen tilbake
+Hide hints|Skjul tips
+Hide on-screen hint|Skjul tipset
+Drag a part to move it · Drag the background to turn|Dra en del for å flytte den · Dra i bakgrunnen for å snu
+Drag to turn · Use the slider to spread|Dra for å snu · Bruk glidebryteren for å spre
+Drag to turn · Select a part|Dra for å snu · Velg en del
+Male|Mann
+Female|Kvinne
+Anatomy model|Anatomisk modell
+Layers|Lag
+Systems|Systemer
+Regions|Regioner
+Parts|Deler
+Open parts (L)|Åpne deler (L)
+Open Parts|Åpne deler
+Open layers (L)|Åpne lag (L)
+Layers and model selection|Valg av lag og modell
+Close layers|Lukk lag
+Anatomical layers|Anatomiske lag
+Preset|Oppsett
+Layer preset|Oppsett for lag
+Standard view|Standardvisning
+Every system|Alle systemer
+Internal organs|Indre organer
+Blood vessels|Blodårer
+Native only|Bare originalkilden
+Custom layers|Egne lag
+3D diagram|3D-diagram
+Hide all|Skjul alt
+Show all|Vis alt
+Show all systems|Vis alle systemer
+Show all ({n} hidden)|Vis alt ({n} skjult)
+Show {name}|Vis {name}
+Hide {name}|Skjul {name}
+Show only {name} ({n} parts)|Vis bare {name} ({n} deler)
+Show only {name} (1 part)|Vis bare {name} (1 del)
+{name} only|Bare {name}
+Every system is hidden.|Alle systemer er skjult.
+Skull and teeth hidden.|Hodeskalle og tenner er skjult.
+No fitted jaws or gums.|Uten tilpassede kjever og tannkjøtt.
+Some systems are hidden.|Noen systemer er skjult.
+Choose a system to see it alone.|Velg et system for å se det alene.
+More layer options|Flere valg for lag
+Female data source|Datakilde for kvinnemodellen
+Full atlas|Hele atlaset
+CT skeleton|CT-skjelett
+3D diagrams|3D-diagrammer
+Anatomy diagrams and source comparisons|Anatomiske diagrammer og sammenligning av kilder
+Choose a topic|Velg et tema
+Middle and inner ear|Mellomøret og det indre øret
+Focused anatomy|Utvalgt anatomi
+BodyParts3D 4.3 comparisons|Sammenligninger med BodyParts3D 4.3
+Teaching diagrams|Undervisningsdiagrammer
+Skin|Hud
+Body surface opacity|Gjennomsiktighet for huden
+{n} parts visible|{n} deler er synlige
+1 part visible|1 del er synlig
+Return to whole body|Tilbake til hele kroppen
+Return to the whole body|Tilbake til hele kroppen
+Skeleton|Skjelett
+Muscles|Muskler
+Heart|Hjerte
+Sensory organs|Sanseorganer
+Arteries|Arterier
+Veins|Vener
+Nervous system|Nervesystem
+Brain regions|Hjerneområder
+Respiratory|Åndedrettssystem
+Digestive|Fordøyelsessystem
+Urinary|Urinveier
+Lymphatic|Lymfesystem
+Endocrine|Hormonsystem
+Reproductive|Kjønnsorganer
+Pregnancy reference|Graviditet (egen modell)
+Body surface|Kroppsoverflate
+Male-derived bones|Knokler fra mannsmodellen
+Leg muscles (donor)|Beinmuskler (donor)
+Connective tissue|Bindevev
+Skeletal regions|Deler av skjelettet
+Entire skeleton|Hele skjelettet
+143 structures · Incomplete elbows|143 strukturer · Ufullstendige albuer
+Whole body|Hele kroppen
+Pull apart|Skill fra hverandre
+Anatomy layout|Oppstilling
+Bring the whole body back (1)|Hent hele kroppen tilbake (1)
+Put the body back together (1)|Sett kroppen sammen igjen (1)
+Whole body (1)|Hele kroppen (1)
+Spread|Spredning
+Spread anatomy|Spre anatomien
+{n}% spread|{n} % spredning
+Undo last move|Angre siste flytting
+Dragging: {mode}|Dra for å: {mode}
+Rotate view|Snu visningen
+Move view|Flytt visningen
+Move a whole system|Flytt et helt system
+Move an organ|Flytt et organ
+Move a single part|Flytt én enkelt del
+Move system|Flytt system
+Move organ|Flytt organ
+Move part|Flytt del
+Undo move|Angre flytting
+Redo move|Gjør om flytting
+Put back|Sett tilbake
+Separate the visible structures|Skill de synlige strukturene
+Move each side away from the spine|Flytt hver side bort fra ryggraden
+Separate intact lungs from the central airways|Skill lungene fra de sentrale luftveiene
+Separate the intact organs|Skill organene fra hverandre
+Separate the systems|Skill systemene fra hverandre
+Drag to move the view|Dra for å flytte visningen
+No matches · Clear filters|Ingen treff · Fjern filtre
+Show the whole body|Vis hele kroppen
+Reload viewer|Last visningen på nytt
+Switch reference|Bytt modell
+Find anatomy|Finn anatomi
+Search saved structures|Søk i lagrede strukturer
+Try kneecap or ACL|Prøv kneskål eller lårben
+Search named anatomical structures|Søk etter anatomiske strukturer
+Clear|Tøm
+Close search|Lukk søket
+Filter by source|Filtrer etter kilde
+All sources|Alle kilder
+Native and mirrored|Originale og speilvendte
+Registered|Tilpassede
+Approximate|Omtrentlige
+Diagrams|Diagrammer
+Saved|Lagret
+Quiz saved ({n})|Quiz fra lagrede ({n})
+Copy spotter link|Kopier lenke til oppgaven
+Ear study|Øret i detalj
+Open ear study|Åpne øret i detalj
+Reconstructed · Approximate|Rekonstruert · Omtrentlig
+Source comparison|Sammenligning av kilder
+Illustrative 3D guide|Illustrerende 3D-hjelp
+Recent|Nylige
+Both heads|Begge hoder
+{n} parts|{n} deler
+Search all structures|Søk i alle strukturer
+No saved structures match.|Ingen lagrede strukturer passer.
+No matches in this source.|Ingen treff i denne kilden.
+No structures match your search.|Ingen strukturer passer med søket.
+Not in this atlas yet.|Finnes ikke i atlaset ennå.
+These are close:|Disse ligner:
+Check the spelling, or try another name.|Sjekk skrivemåten, eller prøv et annet navn.
+Not in this view. The ear study has it, on a separate male reference.|Ikke i denne visningen. Den finnes i Øret i detalj, på en egen mannsmodell.
+The CT skeleton has bones only. The full atlas has it.|CT-skjelettet har bare knokler. Den finnes i hele atlaset.
+Hidden in this view. Native only shows a single source.|Skjult i denne visningen. «Bare originalkilden» viser én kilde.
+Switch to full atlas|Bytt til hele atlaset
+Switch to {model}|Bytt til {model}
+Not on the {here} model. The {other} model has it.|Finnes ikke på modellen {here}, men på modellen {other}.
+Not on the {here} model. The {other} model could not be checked.|Finnes ikke på modellen {here}. Modellen {other} kunne ikke sjekkes.
+Checking the {other} model.|Sjekker modellen {other}.
+male|mann
+female|kvinne
+Navigate|Naviger
+Open|Åpne
+Selected structure|Valgt struktur
+Collapse details|Skjul detaljer
+Expand details|Vis detaljer
+Shown alone|Vises alene
+Rest faded|Resten er tonet ned
+Anatomy|Anatomi
+Previous structure (Alt+←)|Forrige struktur (Alt+←)
+Next structure (Alt+→)|Neste struktur (Alt+→)
+Save structure|Lagre struktur
+Remove bookmark|Fjern bokmerke
+More tools|Flere verktøy
+Clear selection|Fjern valget
+Pin label|Fest etikett
+Unpin label|Løsne etikett
+Remove label|Fjern etikett
+Remove label for {name}|Fjern etiketten for {name}
+Self-test|Test deg selv
+Turn off self-test|Slå av selvtest
+Copy as tab-separated text|Kopier som tabulatordelt tekst
+Copy Anki card|Kopier Anki-kort
+Report a problem|Meld fra om en feil
+Opens GitHub|Åpner GitHub
+Nearby structures|Strukturer i nærheten
+Included structures ({n})|Strukturer som inngår ({n})
+Try in 3D|Prøv i 3D
+Clinical notes|Kliniske notater
+Study in a lab|Øv i en leksjon
+See it alone|Se den alene
+Zoom to it|Zoom til
+Fade the rest|Ton ned resten
+Hide|Skjul
+Find in body|Finn i kroppen
+Bring the other structures back (I)|Hent de andre strukturene tilbake (I)
+Hide everything else (I)|Skjul alt annet (I)
+Center the view on this structure (F)|Sentrer visningen på denne strukturen (F)
+Show the other structures in full (G)|Vis de andre strukturene fullt ut (G)
+Fade surrounding anatomy (G)|Ton ned anatomien rundt (G)
+Hide this structure (H)|Skjul denne strukturen (H)
+Source: {name}|Kilde: {name}
+{n} sources|{n} kilder
+Sources and licenses|Kilder og lisenser
+Attachments|Fester
+Attachments and supply|Fester og forsyning
+Nerve and blood supply|Nerve- og blodforsyning
+Nerve supply|Nerveforsyning
+Blood supply|Blodforsyning
+What it does|Hva den gjør
+Description|Beskrivelse
+Source comparison · Overlaps|Sammenligning av kilder · Overlapper
+Teaching diagram · Not to scale|Undervisningsdiagram · Ikke i riktig målestokk
+Reconstruction · Approximate shape|Rekonstruksjon · Omtrentlig form
+Fitted anatomy · Approximate position|Tilpasset anatomi · Omtrentlig plassering
+Fitted mouth · Approximate position|Tilpasset munn · Omtrentlig plassering
+Fitted brain and cord|Tilpasset hjerne og ryggmarg
+Side corrected|Side rettet
+Atlas reference|Atlasreferanse
+Reveal details|Vis detaljer
+Anatomy reference|Anatomisk referanse
+Open focused teaching diagram|Åpne undervisningsdiagrammet
+Inspect diagram and landmarks|Se diagram og landemerker
+Return to diagram|Tilbake til diagrammet
+Practice without markers|Øv uten markører
+Landmark practice|Øv på landemerker
+Parts index|Oversikt over deler
+Back to layers|Tilbake til lag
+Collapse index|Skjul oversikten
+Find a visible part|Finn en synlig del
+Filter visible parts|Filtrer synlige deler
+Filter inventory by system|Filtrer oversikten etter system
+Visible systems ({n})|Synlige systemer ({n})
+List {start}–{end} of {n}|Viser {start}–{end} av {n}
+No matches|Ingen treff
+Restore {n}|Hent tilbake {n}
+Previous parts|Forrige deler
+Next parts|Neste deler
+Clear filters|Fjern filtre
+Individual sizes vary · Not to scale|Størrelser varierer mellom mennesker · Ikke i riktig målestokk
+Inspect moved structure|Se på den flyttede strukturen
+Close the cross section to see the hints.|Lukk tverrsnittet for å se tipsene.
+Choose Whole body to see the hints.|Velg Hele kroppen for å se tipsene.
+Close the details to see the hints.|Lukk detaljene for å se tipsene.
+Choose Done to see the hints.|Velg Ferdig for å se tipsene.
+This practical does not match the loaded reference. Please return to Explore.|Leksjonen passer ikke til modellen som er lastet. Gå tilbake til Utforsk.
+Opening structure…|Åpner strukturen …
+Opening lab…|Åpner leksjonen …
+Opening course…|Åpner kurset …
+Opening ear study…|Åpner øret i detalj …
+Thorax|Brysthule
+Heart, lungs, thoracic duct and other mediastinal structures.|Hjerte, lunger, brystlymfegangen og andre strukturer i mediastinum.
+Lungs and airways|Lunger og luftveier
+Fitted male lung surfaces with the original bronchi and vessels.|Tilpassede lungeoverflater med de opprinnelige bronkiene og blodårene.
+Stomach and pancreas|Magesekk og bukspyttkjertel
+Move the stomach to see the pancreas, duodenum and spleen.|Flytt magesekken for å se bukspyttkjertelen, tolvfingertarmen og milten.
+Thyroid and airway|Skjoldbruskkjertel og luftveier
+Compare the fitted thyroid gland with the laryngeal cartilages and trachea.|Sammenlign skjoldbruskkjertelen med strupehodets brusk og luftrøret.
+Heart chambers, valves and great vessels.|Hjertets kamre, klaffer og store blodårer.
+Brain|Hjerne
+Brain regions with the eyes as landmarks.|Hjerneområder med øynene som landemerker.
+Abdomen|Buk
+Stomach, liver, pancreas, bowel, kidneys and adrenal glands.|Magesekk, lever, bukspyttkjertel, tarm, nyrer og binyrer.
+Pelvis|Bekken
+Pelvic bones, bladder, rectum and prostate.|Bekkenknokler, urinblære, endetarm og prostata.
+Deep back and spine|Dype ryggmuskler og ryggrad
+Inspect the long muscles on each side of the spine.|Se på de lange musklene på hver side av ryggraden.
+Upper limb|Arm
+Bones of the right shoulder, arm, forearm and hand.|Knoklene i høyre skulder, overarm, underarm og hånd.
+Lower limb|Bein
+Bones from the right hip to the toes.|Knoklene fra høyre hofte til tærne.
+Cranial nerves III, VI and VIII|Hjernenerve III, VI og VIII
+Face and jaw nerves|Nerver i ansikt og kjeve
+Left cervical and shoulder nerves|Nerver i venstre side av hals og skulder
+Left forearm and hand nerves|Nerver i venstre underarm og hånd
+Right shoulder nerves|Nerver i høyre skulder
+Right forearm and hand nerves|Nerver i høyre underarm og hånd
+Heart, lungs, airways, esophagus, thymus and diaphragm.|Hjerte, lunger, luftveier, spiserør, brissel og mellomgulv.
+Move either lung as an organ or separate its segments with Part.|Flytt en lunge som organ, eller skill segmentene med Del.
+Pelvic bones, bladder, rectum, uterus and ovaries.|Bekkenknokler, urinblære, endetarm, livmor og eggstokker.
+Right hip to foot, including registered CT foot bones.|Høyre hofte til fot, med tilpassede CT-knokler i foten.
+Thoracic duct|Brystlymfegangen
+SA and AV nodes|Sinusknuten og AV-knuten
+Mammary gland locations|Plassering av brystkjertlene
+Superficial muscles|Overflatiske muskler
+Deep muscles|Dype muskler
+Neurovascular bundles|Nerver og blodårer
+Joints and ligaments|Ledd og leddbånd
+Superficial extrinsic|Overflatiske ryggmuskler
+Intermediate extrinsic|Midtre ryggmuskler
+Deep intrinsic and suboccipital|Dype ryggmuskler og nakkemuskler
+Vertebral column and ribs|Virvelsøyle og ribbein
+Superficial neck|Overflatiske halsstrukturer
+Strap muscles and thyroid|Tungebeinsmuskler og skjoldbruskkjertel
+Carotid sheath and nerves|Halspulsåre og nerver
+Larynx, trachea and pharynx|Strupehode, luftrør og svelg
+Prevertebral and cervical spine|Dype halsmuskler og halsvirvler
+Pelvic viscera and reproductive|Bekkenorganer og kjønnsorganer
+Pelvic floor and perineum|Bekkenbunn
+Iliac vessels, nerves and lymph|Blodårer, nerver og lymfeknuter i bekkenet
+Bony pelvis and sacrum|Bekken og korsbein
+Superficial wall|Overflatisk bukvegg
+Rectus and internal oblique|Rette og indre skrå bukmuskler
+Transversus abdominis|Tverrgående bukmuskel
+Omenta and mesocolon|Oment og mesocolon
+Intraperitoneal viscera|Organer i bukhulen
+Retroperitoneum|Bak bukhulen
+Ribs and sternum|Ribbein og brystbein
+Parietal pleura|Parietal pleura
+Visceral pleura|Visceral pleura
+Fibrous pericardium|Hjerteposen
+Heart and great vessels|Hjerte og store blodårer
+Posterior mediastinum|Bakre mediastinum
+Breast and chest wall|Bryst og brystvegg
+Thoracic layers|Lag i brysthulen
+Abdominal layers|Lag i buken
+Upper limb layers|Lag i armen
+Lower limb layers|Lag i beinet
+Neck layers|Lag i halsen
+Back layers|Lag i ryggen
+Pelvic layers|Lag i bekkenet
+Thoracic dissection depth|Dybde i brysthulen
+Abdominal dissection depth|Dybde i buken
+Upper limb dissection depth|Dybde i armen
+Lower limb dissection depth|Dybde i beinet
+Neck dissection depth|Dybde i halsen
+Back dissection depth|Dybde i ryggen
+Pelvic dissection depth|Dybde i bekkenet
+Default thorax view|Standardvisning av brysthulen
+Default abdomen view|Standardvisning av buken
+Default upper limb view|Standardvisning av armen
+Default lower limb view|Standardvisning av beinet
+Default neck view|Standardvisning av halsen
+Default back view|Standardvisning av ryggen
+Default pelvis view|Standardvisning av bekkenet
+{n} of {total}, {name}|{n} av {total}, {name}
+Back|Tilbake
+Start|Begynn
+Deeper|Dypere
+Restore|Hent tilbake
+Lung layers|Lag i lungen
+Surfaces|Overflater
+Branches|Forgreininger
+Both|Begge
+Inspect in thorax|Se på i brysthulen
+Choose a structure|Velg en struktur
+Reconstructed surfaces|Rekonstruerte overflater
+Illustrative overlays|Illustrerende lag
+{n} reconstructed topics and {m} diagram-only topics. Positions are approximate.|{n} rekonstruerte temaer og {m} temaer som bare er diagrammer. Plasseringene er omtrentlige.
+Native only · {n} source structures|Bare originalkilden · {n} strukturer
+Skull|Hodeskalle
+Spine|Ryggrad
+Upper limbs|Armer
+Lower limbs|Bein
+Right hand|Høyre hånd
+Left hand|Venstre hånd
+Right foot|Høyre fot
+Left foot|Venstre fot
+Shoulder girdle|Skulderbue
+Lumbar vertebrae|Lendevirvler
+Viscera|Indre organer
+Male vs. Female Anatomical Comparison|Sammenligning av anatomi hos mann og kvinne
+Comparison presets|Oppsett for sammenligning
+Synchronized views|Synkroniserte visninger
+Synchronized camera projection|Synkronisert kamera
+Reset both views|Nullstill begge visningene
+Orbit, pan and zoom together|Snu, flytt og zoom samtidig
+Align both views and synchronize movement|Rett inn begge visningene og synkroniser bevegelsen
+Sync|Synkroniser
+About these references|Om disse modellene
+Male reference|Mannsmodell
+Female reference|Kvinnemodell
+Clear male selection|Fjern valg på mannsmodellen
+Clear female selection|Fjern valg på kvinnemodellen
+Male · BodyParts3D 4.0|Mann · BodyParts3D 4.0
+Female · BoneHub CT|Kvinne · BoneHub CT
+Female · HRA v1.10|Kvinne · HRA v1.10
+Reload male|Last mannsmodellen på nytt
+Reload female|Last kvinnemodellen på nytt
+Loading male reference|Laster mannsmodellen
+Loading female reference|Laster kvinnemodellen
+Loading female CT skeleton|Laster CT-skjelettet
+Compare the pelvic inlet, subpubic angle and greater sciatic notch. These are two individual references, and pelvic shape varies.|Sammenlign bekkeninngangen, vinkelen under symfysen og det store hoftehakket. Dette er to enkeltpersoner, og bekkenets form varierer.
+Male BodyParts3D skeleton vs. Visible Human Female CT skeleton (BoneHub, separate scan pose, 6 lumbar vertebrae).|Skjelettet fra BodyParts3D (mann) og CT-skjelettet fra Visible Human Female (BoneHub, annen kroppsstilling, 6 lendevirvler).
+Male bladder, rectum, and prostate compared with female bladder, rectum, uterus, ovaries, and uterine tubes.|Urinblære, endetarm og prostata hos mannen, sammenlignet med urinblære, endetarm, livmor, eggstokker og eggledere hos kvinnen.
+Heart, lungs, airways, and diaphragm across male BodyParts3D and female HRA references.|Hjerte, lunger, luftveier og mellomgulv i modellene fra BodyParts3D (mann) og HRA (kvinne).
+Liver, stomach, pancreas, spleen, kidneys, and bowel across male and female references.|Lever, magesekk, bukspyttkjertel, milt, nyrer og tarm hos mannen og kvinnen.
+Source|Kilde
+Diagram|Diagram
+Provenance|Opphav
+Native|Original
+Mirrored|Speilvendt
+Source anatomy from the reference dataset|Anatomi slik den er i kildedataene
+Source-published mirror of contralateral mesh|Speilvending av strukturen på motsatt side, publisert av kilden
+Additional anatomy aligned to this reference|Ekstra anatomi som er tilpasset denne modellen
+Shape inferred from reference landmarks or adjacent surfaces|Formen er anslått ut fra landemerker eller overflater i nærheten
+Combines multiple provenance tiers across included parts|Delene som inngår, har ulikt opphav
+Muscle group|Muskelgruppe
+Combined heads|Samlede hoder
+Original mesh {id}|Opprinnelig modell {id}
+This lab is unavailable. Open Course to choose another.|Leksjonen er ikke tilgjengelig. Åpne Kurs for å velge en annen.
+The lab could not load. Reload the page to retry.|Leksjonen kunne ikke lastes. Last siden på nytt for å prøve igjen.
+This structure is unavailable in the selected reference.|Strukturen finnes ikke i den valgte modellen.
+This spotter includes unavailable structures. Check the shared link and model.|Oppgaven inneholder strukturer som ikke finnes. Sjekk lenken og modellen.
+This layer needs the composite model. Choose Standard view in More layer options to see it.|Dette laget krever den sammensatte modellen. Velg Standardvisning under Flere valg for lag.
+Structure link copied|Lenken til strukturen er kopiert
+Anki card copied (TSV)|Anki-kort kopiert (TSV)
+Copy failed. The browser blocked the clipboard.|Kunne ikke kopiere. Nettleseren blokkerte utklippstavlen.
+Skin · Estimated fit|Hud · Anslått tilpasning
+The skin was adjusted around the neck, chest, abdomen and legs. Some muscles and superficial veins may still protrude through the skin in this model.|Huden er justert rundt hals, bryst, buk og bein. Noen muskler og overflatiske vener kan likevel stikke gjennom huden i modellen.
+Right arm · Mirrored left bones|Høyre arm · Speilvendte venstreknokler
+The CT scan cuts off part of the right elbow. The fitted right humerus, radius and ulna use the same donor’s left bones, reflected and aligned to the shoulder and wrist. Open the CT skeleton to see the scan as captured.|CT-skanningen mangler en del av høyre albue. Høyre overarmsbein, spolebein og albuebein er derfor laget av donorens egne venstreknokler, speilvendt og tilpasset skulder og håndledd. Åpne CT-skjelettet for å se skanningen slik den er.
+Visible Human Female CT scan, original pose|CT av Visible Human Female, opprinnelig stilling
+Manubrium|Brystbeinets håndtak (manubrium)
+Brachiocephalic trunk|Truncus brachiocephalicus
+L4 vertebral body|L4, virvellegeme
+Right ilium|Høyre tarmbein
+lower neck|nedre del av halsen
+base of the neck|halsens nedre grense
+root of the neck|halsroten
+top of the lungs|toppen av lungene
+branches of the aortic arch|grenene fra aortabuen
+aortic arch|aortabuen
+where the windpipe divides|der luftrøret deler seg
+pulmonary arteries|lungearteriene
+upper heart|øvre del av hjertet
+hip joints and pelvic floor|hofteledd og bekkenbunn
+upper neck|øvre del av halsen
+lower jaw and throat|underkjeve og svelg
+lower jaw and tongue|underkjeve og tunge
+mouth and throat|munn og svelg
+base of the skull|skallebasis
+brain and skull|hjerne og hodeskalle
+middle of the heart|midt i hjertet
+lower heart|nedre del av hjertet
+dome of the liver|toppen av leveren
+liver and stomach|lever og magesekk
+liver and spleen|lever og milt
+pancreas and kidneys|bukspyttkjertel og nyrer
+kidneys|nyrene
+lower kidneys|nedre del av nyrene
+below the kidneys|nedenfor nyrene
+top of the pelvis|toppen av bekkenet
+upper kidneys|øvre del av nyrene
+bowel below the kidneys|tarm nedenfor nyrene
+sacrum and hip bones|korsbein og hoftebein
+middle of the pelvis|midt i bekkenet
+Up one step|Ett trinn opp
+Down one step|Ett trinn ned
+One step left|Ett trinn til venstre
+One step right|Ett trinn til høyre
+Position of the cut|Snittets plassering
+Building this view {n}%|Bygger visningen {n} %
+The images did not load.|Bildene ble ikke lastet.
+Try again|Prøv igjen
+Loading images|Laster bilder
+Coronal cut|Frontalsnitt
+Sagittal cut|Sagittalsnitt
+Midline|Midtlinjen
+Through the spine|Gjennom ryggraden
+{n} cm to the left of the midline|{n} cm til venstre for midtlinjen
+{n} cm to the right of the midline|{n} cm til høyre for midtlinjen
+{n} cm in front of the spine|{n} cm foran ryggraden
+{n} cm behind the spine|{n} cm bak ryggraden
+Structure|Struktur
+{n} structures|{n} strukturer
+below this cut|under dette snittet
+above this cut|over dette snittet
+not in this cut|ikke i dette snittet
+image {n} of {total}|bilde {n} av {total}
+This donor has six lumbar-type vertebrae. L6 lies immediately above the sacrum.|Donoren har seks virvler av lendetypen. L6 ligger rett over korsbeinet.
+Images pause while parts are apart.|Bildene er satt på pause mens delene er skilt fra hverandre.
+Put the parts back|Sett delene tilbake
+The cut is outside the scans.|Snittet er utenfor skanningene.
+The cut is above the scans.|Snittet er over skanningene.
+The cut is below the scans.|Snittet er under skanningene.
+Go to {level}|Gå til {level}
+The scans cover {top} to {bottom} only.|Skanningene dekker bare {top} til {bottom}.
+Go to the middle|Gå til midten
+Front|Forside
+Posterior side|Bakside
+Patient’s right|Pasientens høyre
+Patient’s left|Pasientens venstre
+Back to the cross section|Tilbake til tverrsnittet
+More about this cut|Mer om dette snittet
+More|Mer
+Large image|Stort bilde
+Smaller image|Mindre bilde
+Larger image|Større bilde
+Close cross section|Lukk tverrsnittet
+Close (S)|Lukk (S)
+Photograph|Fotografi
+Photo|Foto
+CT|CT
+Bone|Knokkel
+Lung|Lunge
+Image type|Bildetype
+You are facing the patient: their right is on your left.|Du ser pasienten forfra: høyre side er til venstre for deg.
+You are looking from the patient’s left: the front is on your left.|Du ser pasienten fra venstre side: forsiden er til venstre for deg.
+Donated body. Courtesy of the U.S. National Library of Medicine. Images may differ from NLM’s latest data.|Donert kropp. Gjengitt med velvilje fra U.S. National Library of Medicine. Bildene kan avvike fra NLMs nyeste data.
+Female donor, a different person|Kvinnelig donor, en annen person
+Keep the other half of the body|Behold den andre halvdelen av kroppen
+Flip side|Bytt side
+Direction of the cut|Snittretning
+Axial|Tverrsnitt
+Coronal|Frontal
+Sagittal|Sagittal
+Top to bottom|Topp til bunn
+Front to back|Foran til bak
+Side to side|Side til side
+Back to the male CT|Tilbake til CT av mannen
+See a photograph of this level (female donor)|Se et fotografi av dette nivået (kvinnelig donor)
+Go to the nearest labeled slice ({level})|Gå til nærmeste merkede snitt ({level})
+Cut through it|Snitt gjennom den
+Read about it|Les om den
+Diagrams and estimated structures have no box on the CT.|Diagrammer og anslåtte strukturer har ingen ramme på CT-bildet.
+Typical landmarks at this level|Typiske landemerker på dette nivået
+This skeleton has no matching images. The cut still works on the model.|Skjelettet har ingen tilhørende bilder. Snittet virker likevel på modellen.
+Photographs show a real body donated for science. Images are matched to the model by vertebral level. The pose differs from the model.|Fotografiene viser en virkelig kropp som er donert til vitenskapen. Bildene er koblet til modellen etter virvelnivå. Stillingen er en annen enn i modellen.
+The photograph and CT do not line up exactly, because the body shifted between the scan and freezing.|Fotografiet og CT-bildet passer ikke helt sammen, fordi kroppen flyttet seg mellom skanning og nedfrysing.
+Blue areas in the bowel and stomach are frozen medium filling gas spaces.|Blå områder i tarm og magesekk er frosset væske som fyller gasslommer.
+The CT was made without contrast.|CT-bildene er tatt uten kontrast.
+She has six lumbar vertebrae instead of the usual five.|Hun har seks lendevirvler i stedet for de vanlige fem.
+Two people were scanned, and neither is the person in the model. The scans are matched to the model by level. Boxes show the bounds of the selected model part, not an outline in the scan.|To personer ble skannet, og ingen av dem er personen i modellen. Skanningene er koblet til modellen etter nivå. Rammene viser ytterkanten av den valgte modelldelen, ikke et omriss i skanningen.
+Terms|Vilkår
+Color photograph|Fargefotografi
+CT in the soft tissue window|CT, bløtvevsvindu
+CT in the bone window|CT, beinvindu
+CT in the lung window|CT, lungevindu
+Color photograph and CT|Fargefotografi og CT
+{mode}, transverse section at {level}|{mode}, tverrsnitt ved {level}
+Cross section image, {level}. Up and down arrow keys change slice.|Tverrsnittbilde, {level}. Bruk pil opp og ned for å bytte snitt.
+Compare photograph and CT|Sammenlign fotografi og CT
+{name}, select in the model|{name}, velg i modellen
+This image did not load.|Bildet ble ikke lastet.
+No image at this level.|Ingen bilder på dette nivået.
+Draft labels|Foreløpige etiketter
+Stop comparing|Avslutt sammenligningen
+The line on this {level} image is your cut, seen from the feet.|Linjen på bildet ved {level} er snittet ditt, sett fra føttene.
+Seen from the feet, so the patient's right is on your left.|Sett fra føttene, så pasientens høyre er til venstre for deg.
+Draft labels, placed on the photograph and not yet reviewed by an anatomist.|Foreløpige etiketter, plassert på fotografiet og ikke kontrollert av en anatom.
+Draft labels, not yet reviewed by an anatomist.|Foreløpige etiketter, ikke kontrollert av en anatom.
+Select a dot to read a name that does not fit.|Velg en prikk for å lese et navn som ikke får plass.
+No labels on this slice.|Ingen etiketter på dette snittet.
+Foot|Fot
+Leg|Legg
+Knee|Kne
+Thigh|Lår
+Neck|Hals
+Head|Hode
+Foot and ankle|Fot og ankel
+Lower leg|Legg
+Hip and pelvis|Hofte og bekken
+Gross anatomy course|Kurs i anatomi
+Gross anatomy|Anatomi
+{blocks} blocks · {labs} labs · {questions} questions|{blocks} bolker · {labs} leksjoner · {questions} spørsmål
+{n} of {total} labs tested|{n} av {total} leksjoner testet
+Find a system or topic|Finn et system eller tema
+Search curriculum|Søk i kurset
+Course contents|Kursinnhold
+Lesson overview|Oversikt over leksjonen
+Block|Bolk
+Lab|Leksjon
+Practice|Øv
+Quiz|Quiz
+Results|Resultater
+Quiz results|Quizresultater
+Exit lab|Avslutt leksjonen
+Exit quiz|Avslutt quizen
+Filter|Filter
+Model|Modell
+{labs} labs · {questions} questions|{labs} leksjoner · {questions} spørsmål
+Level|Nivå
+Undergraduate|Grunnkurs
+{n} muscles · Unscored|{n} muskler · Uten poeng
+{n} structures · Unscored|{n} strukturer · Uten poeng
+Practice the names|Øv på navnene
+Drop a name here|Slipp et navn her
+Place it here|Plasser det her
+Type it|Skriv det
+Use the names|Bruk navnene
+What is the highlighted part called?|Hva heter den markerte delen?
+Not that one.|Ikke den.
+Preclinical|Medisin
+New to anatomy, or starting over. No background needed.|For deg som er ny i anatomi eller vil friske opp. Ingen forkunnskaper. Fagteksten er på engelsk.
+First-year medical school. You should know the basics.|Nivå som første år på medisinstudiet. Du bør kunne det grunnleggende. Fagteksten er på engelsk.
+This is part 1 of 3.|Dette er del 1 av 3.
+Still to come: skull, brain regions, a tour of the gut, the hand and lower leg, the nerves of the limbs, the abdominal wall and the cranial nerves.|Kommer senere: hodeskalle, hjerneområder, fordøyelseskanalen, hånd og legg, nervene i armer og bein, bukveggen og hjernenervene.
+Back to course|Tilbake til kurset
+Try it|Prøv
+Highlighted|Markert
+Next|Neste
+Tap it on the model.|Trykk på den i modellen.
+All labs|Alle leksjoner
+Male labs|Leksjoner med mannsmodellen
+Progress|Fremgang
+Not tested|Ikke testet
+Due for review|Klar for repetisjon
+Any progress|All fremgang
+Due|Klar
+Show|Vis
+{n} labs due for review|{n} leksjoner er klare for repetisjon
+1 lab due for review|1 leksjon er klar for repetisjon
+{n} labs shown|{n} leksjoner vises
+1 lab shown|1 leksjon vises
+Block matches search|Bolken passer med søket
+Quiz next|Quizen er neste
+Step {step} of {total}|Trinn {step} av {total}
+Question {step} of {total}|Spørsmål {step} av {total}
+No matching lessons.|Ingen leksjoner passer.
+Only missed course quiz questions remain.|Bare spørsmål du svarte feil på i kursquizen, gjenstår.
+No labs due for review.|Ingen leksjoner er klare for repetisjon.
+Every lab has been tested.|Alle leksjonene er testet.
+Clear search|Tøm søket
+Return to course|Tilbake til kurset
+Resume missed questions|Fortsett med spørsmål du svarte feil på
+Retry all missed|Prøv alle feil på nytt
+Start over|Start på nytt
+Start over: missed questions|Start på nytt: feilbesvarte spørsmål
+Start over: course quiz|Start på nytt: kursquiz
+Resume course quiz|Fortsett kursquizen
+Course quiz|Kursquiz
+Saved structures quiz|Quiz fra lagrede strukturer
+Missed questions|Feilbesvarte spørsmål
+One question per lab, scored|Ett spørsmål per leksjon, med poeng
+Last score {n} of {total} · New round|Siste resultat {n} av {total} · Ny runde
+{n} questions from lab quizzes|{n} spørsmål fra leksjonsquizene
+1 question from lab quizzes|1 spørsmål fra leksjonsquizene
+{n} questions, scored|{n} spørsmål, med poeng
+Quiz not finished|Quizen er ikke fullført
+Resume quiz, {place}|Fortsett quizen, {place}
+Your answers so far are kept.|Svarene dine så langt er lagret.
+Retry|Prøv igjen
+Retry {n} missed|Prøv {n} feil på nytt
+Retry 1 missed|Prøv 1 feil på nytt
+Last score {n} of {total}|Siste resultat {n} av {total}
+Review|Repeter
+Retake quiz|Ta quizen på nytt
+Lab done, quiz next|Leksjonen er ferdig, quizen er neste
+Take the quiz|Ta quizen
+Continue|Fortsett
+Next lab|Neste leksjon
+Next block|Neste bolk
+Start here|Start her
+Resume at step {n}|Fortsett på trinn {n}
+Start lab {n}|Start leksjon {n}
+{steps} guided steps in 3D, about {min} min, then a {n}-question quiz|{steps} trinn i 3D, cirka {min} min, og så en quiz med {n} spørsmål
+Practice {n} landmarks|Øv på {n} landemerker
+Practice 1 landmark|Øv på 1 landemerke
+{n} guided steps on the 3D model, about {min} min.|{n} trinn på 3D-modellen, cirka {min} min.
+Not scored. Find landmarks without the highlight.|Uten poeng. Finn landemerkene uten markering.
+{n} questions, scored. Missed questions come back for review.|{n} spørsmål, med poeng. Spørsmål du svarer feil på, kommer tilbake.
+Quiz by typing names|Quiz der du skriver navnene
+Steps|Trinn
+What you will learn|Dette lærer du
+Clinical question|Klinisk spørsmål
+min read|min lesing
+Labs in this block|Leksjoner i denne bolken
+Next reading|Neste tekst
+Practice is not scored. Find this block’s landmarks without the highlight.|Øvingen gir ikke poeng. Finn landemerkene i bolken uten markering.
+Your scores|Resultatene dine
+Last {last} of {total} · Best {best} of {total}|Sist {last} av {total} · Best {best} av {total}
+Restart lab|Start leksjonen på nytt
+Review lab|Repeter leksjonen
+Resume lab|Fortsett leksjonen
+Skip to quiz|Hopp til quizen
+All questions in a new order. You name the highlighted structures.|Alle spørsmålene i ny rekkefølge. Du skriver navnet på de markerte strukturene.
+Course map|Kursoversikt
+Not faculty-reviewed.|Ikke faglig kontrollert. Fagteksten er på engelsk.
+Progress is saved in this browser only.|Fremgangen lagres bare i denne nettleseren.
+Back up progress|Sikkerhetskopier fremgangen
+Download study progress as JSON|Last ned fremgangen som JSON
+Download|Last ned
+Restore matching labs from JSON and keep other local progress|Hent tilbake leksjoner fra JSON og behold annen lokal fremgang
+Further reading|Les mer
+Progress may only last in this tab. Download a backup before leaving.|Fremgangen varer kanskje bare i denne fanen. Last ned en sikkerhetskopi før du går.
+Restore not confirmed. Keep the original file.|Kunne ikke bekrefte gjenopprettingen. Ta vare på originalfilen.
+This quiz changed or is unavailable. Open Course to check your progress.|Quizen er endret eller utilgjengelig. Åpne Kurs for å se fremgangen din.
+Backup downloaded|Sikkerhetskopien er lastet ned
+Backup file exceeds 512 KB|Sikkerhetskopien er større enn 512 KB
+Invalid backup file|Ugyldig sikkerhetskopi
+Restored {n} records|Hentet tilbake {n} oppføringer
+Restored 1 record|Hentet tilbake 1 oppføring
+skipped {n}|hoppet over {n}
+Expand study panel|Utvid studiepanelet
+Collapse study panel|Skjul studiepanelet
+Display|Visning
+Lab stages|Deler av leksjonen
+{n} answered|{n} besvart
+Step {n}: {title}|Trinn {n}: {title}
+Display options|Visningsvalg
+Restore the starting view|Hent tilbake startvisningen
+Wider view|Bredere visning
+Body outline|Kroppsomriss
+Hide orientation outlines|Skjul omriss
+Show orientation outlines|Vis omriss
+Move parts in this step (M)|Flytt deler i dette trinnet (M)
+Move parts|Flytt deler
+Drag a structure or orbit on empty space|Dra en struktur, eller dra i bakgrunnen for å snu
+Reset this step|Nullstill trinnet
+You left this quiz at {place}.|Du forlot quizen på {place}.
+Resume|Fortsett
+{n} of {total} correct|{n} av {total} riktige
+Choose one answer.|Velg ett svar.
+Type the name of the highlighted structure.|Skriv navnet på den markerte strukturen.
+Select it on the 3D model. Rotate first if you need to: your first selection is your answer.|Velg den på 3D-modellen. Snu først hvis du trenger det: Det første valget er svaret ditt.
+Your task|Oppgaven din
+Found|Funnet
+Look for this|Se etter denne
+Your task · Optional|Oppgaven din · Valgfri
+Select one of the highlighted structures|Velg en av de markerte strukturene
+Select the highlighted structure|Velg den markerte strukturen
+Skip this task|Hopp over oppgaven
+Clinical:|Klinisk:
+Clinical|Klinisk
+Before the quiz|Før quizen
+Can you find these?|Finner du disse?
+Rotate the model. Locate and explain each item before you start the quiz.|Snu modellen. Finn og forklar hver av dem før du starter quizen.
+Practice this step|Øv på dette trinnet
+Not scored. Find the landmark without the highlight.|Uten poeng. Finn landemerket uten markering.
+Not scored. Find {n} landmarks without the highlight.|Uten poeng. Finn {n} landemerker uten markering.
+Structures in this view|Strukturer i denne visningen
+About this lab|Om leksjonen
+Report an inaccuracy|Meld fra om en feil
+Open a missed question to see why, then retry.|Åpne et spørsmål du svarte feil på for å se hvorfor, og prøv igjen.
+You answered every missed question correctly.|Du svarte riktig på alle spørsmålene du hadde feil på.
+You answered every question correctly.|Du svarte riktig på alle spørsmålene.
+Missed questions are also saved in Course.|Feilbesvarte spørsmål lagres også i Kurs.
+Course will show when this lab is due for review.|Kurs viser når leksjonen er klar for repetisjon.
+You asked for the answer.|Du ba om svaret.
+Your answer|Svaret ditt
+Correct answer|Riktig svar
+Go to this step in the lab|Gå til dette trinnet i leksjonen
+Structure name|Navn på strukturen
+Structure name and side|Navn på strukturen og side
+Check|Sjekk
+Select on the 3D model instead|Velg på 3D-modellen i stedet
+Type the name instead|Skriv navnet i stedet
+Correct|Riktig
+Incorrect|Feil
+Counted as missed|Regnes som feil
+Return to question|Tilbake til spørsmålet
+Review in 3D|Se svaret i 3D
+Step|Trinn
+Previous step|Forrige trinn
+Start the quiz|Start quizen
+Next step|Neste trinn
+See results|Se resultatene
+Next question|Neste spørsmål
+Show answer and count as missed|Vis svaret og regn det som feil
+Show answer|Vis svaret
+New course quiz|Ny kursquiz
+Related labs|Lignende leksjoner
+Scored quiz|Quiz med poeng
+HRA v1.10 · Female|HRA v1.10 · Kvinne
+BodyParts3D · Male|BodyParts3D · Mann
+Human Reference Atlas · Female|Human Reference Atlas · Kvinne
+Open lab|Åpne leksjonen
+Revisit lab|Gå gjennom leksjonen igjen
+Start the course quiz|Start kursquizen
+Sources|Kilder
+lab|leksjon
+labs|leksjoner
+{region} anatomy|Anatomi: {region}
+question {step} of {total}|spørsmål {step} av {total}
+{first} or {second}|{first} eller {second}
+{first}, {second}, and {n} more|{first}, {second} og {n} til
+Show the lab step that teaches this: {title}|Vis trinnet i leksjonen som forklarer dette: {title}
+. Now:|. Nå:
+{start}–{end} of {n}|{start}–{end} av {n}
+Read block|Les bolken
+{n} questions|{n} spørsmål
+Missed course quiz questions|Feilbesvarte spørsmål fra kursquizen
+Nothing due for review|Ingenting er klart for repetisjon
+No labs to show|Ingen leksjoner å vise
+Retry · Question {step} of {total}|Nytt forsøk · Spørsmål {step} av {total}
+highlighted structure|markert struktur
+Part of this step's anatomical view. Rotate or zoom to inspect its spatial relations.|En del av den anatomiske visningen i dette trinnet. Snu eller zoom for å se hvordan den ligger.
+Back to step|Tilbake til trinnet
+Outline|Omriss
+Reset view|Nullstill visningen
+Not scored|Uten poeng
+{n} of {total}|{n} av {total}
+Structure in this view|Struktur i denne visningen
+Select it on the 3D model, or choose its name below.|Velg den på 3D-modellen, eller velg navnet nedenfor.
+Answer|Svar
+You selected|Du valgte
+Try again.|Prøv igjen.
+Retry missed ({n})|Prøv feil på nytt ({n})
+Return to step|Tilbake til trinnet
+Next landmark|Neste landemerke
+2,449 displayed surfaces from 2,457 mesh records, including 59 registered BodyParts3D 4.3 nerves, HuBMAP lung surfaces and a CT-derived thyroid.|2449 overflater fra 2457 modellfiler, medregnet 59 nerver fra BodyParts3D 4.3, lungeoverflater fra HuBMAP og en skjoldbruskkjertel fra CT.
+A whole-body reference covering every modeled system, built from MRI and anatomical illustration. Its reproductive structures start hidden; switch that system on to show them.|En modell av hele kroppen med alle systemene, laget fra MR og anatomiske illustrasjoner. Kjønnsorganene er skjult fra start. Slå på systemet for å se dem.
+Coverage|Dekning
+Regions show selected structures. Return to Whole body and check the system eyes and hidden parts. Reproductive anatomy starts hidden on both models.|Regioner viser et utvalg strukturer. Gå tilbake til Hele kroppen og se på øyeikonene og skjulte deler. Kjønnsorganene er skjult fra start på begge modellene.
+Open separated|Åpne delt:
+lungs|lunger
+or|eller
+abdomen|buk
+Simplified for study. Not for diagnosis or surgical planning.|Forenklet for undervisning. Ikke for diagnostikk eller kirurgisk planlegging.
+Dataset|Datasett
+Credits and licenses|Kilder og lisenser
+Credits|Kilder
+Interactive human anatomy. Drag to orbit, Shift-drag to pan, pinch or scroll to zoom, and tap a structure to inspect it.|Interaktiv anatomi. Dra for å snu, Shift-dra for å flytte, knip eller rull for å zoome, og trykk på en struktur for å se på den.
+This browser could not start the 3D viewer. Please try a browser with WebGL enabled.|Nettleseren kunne ikke starte 3D-visningen. Prøv en nettleser med WebGL.
+The model did not finish loading. Reload to try again.|Modellen ble ikke ferdig lastet. Last siden på nytt.
+The 3D session was paused by your device. Reload to continue.|Enheten satte 3D-visningen på pause. Last siden på nytt for å fortsette.
+Close ear study|Lukk øret i detalj
+Ear side|Øre
+Left|Venstre
+Right|Høyre
+Isolate|Vis alene
+Refocus|Sentrer
+Loading ear…|Laster øret …
+Ear structures|Ørets strukturer
+Tympanic membrane|Trommehinnen
+Malleus|Hammeren
+Incus|Ambolten
+Stapes|Stigbøylen
+Cochlea|Sneglehuset
+Vestibule and semicircular canals|Vestibylen og buegangene
+Sound waves move the eardrum. Find where its medial surface meets the handle of the malleus.|Lydbølger får trommehinnen til å bevege seg. Finn stedet der innsiden møter hammerens skaft.
+The handle moves with the eardrum. Follow the head to its joint with the incus.|Skaftet følger trommehinnens bevegelser. Følg hodet til leddet mot ambolten.
+The incus links the malleus to the stapes. Follow its long limb toward the head of the stapes.|Ambolten binder hammeren til stigbøylen. Følg den lange utløperen mot stigbøylens hode.
+The footplate moves at the oval window. Its motion transfers vibration to fluid in the inner ear.|Fotplaten beveger seg i det ovale vinduet. Slik går vibrasjonene over i væsken i det indre øret.
+The spiral cochlea contains the sensory organ for hearing. Movement inside it bends hair-cell bundles and initiates a neural signal.|Det spiralformede sneglehuset inneholder sanseorganet for hørsel. Bevegelser bøyer hårcellene og starter et nervesignal.
+The vestibule contains organs that sense head tilt and linear acceleration. The semicircular ducts within the canals sense angular acceleration.|Vestibylen inneholder organer som registrerer hodets stilling og rettlinjet akselerasjon. Buegangene registrerer rotasjon.
+Isolated Z-Anatomy meshes · CC BY-SA 4.0. The reference skull omits the ear cavities.|Egne modeller fra Z-Anatomy · CC BY-SA 4.0. Hodeskallen i atlaset mangler ørets hulrom.
+Return to teaching diagram|Tilbake til undervisningsdiagrammet
+Compare BodyParts3D 4.3|Sammenlign med BodyParts3D 4.3
+Show in body|Vis i kroppen
+Show nearby landmarks|Vis landemerker i nærheten
+Find the landmarks|Finn landemerkene
+Select a structure on the model or in the list below. This practice is ungraded.|Velg en struktur på modellen eller i listen nedenfor. Øvingen gir ikke poeng.
+Correct. {text}|Riktig. {text}
+You selected {name}. Try another landmark.|Du valgte {name}. Prøv et annet landemerke.
+Return to {name}|Tilbake til {name}
+Part of {name}|Del av {name}
+{name} overview|Oversikt over {name}
+Attachments and blood supply|Fester og blodforsyning
+Attachments and nerve supply|Fester og nerveforsyning
+In the reference pose.|I modellens stilling.
+Estimated from sampled surfaces and bounds before moving or slicing. Proximity does not establish contact.|Anslått fra modellens overflater før flytting eller snitt. At noe ligger nær, betyr ikke at det er i kontakt.
+Estimated from model bounds before moving or slicing. Overlap does not establish contact.|Anslått fra modellens ytterkanter før flytting eller snitt. Overlapp betyr ikke kontakt.
+Specimen notes|Merknader om modellen
+Release anchor|Løsne
+Hold in place|Hold på plass
+Compare left and right|Sammenlign venstre og høyre
+Explore connections|Utforsk sammenhenger
+{n} views|{n} visninger
+Left and right|Venstre og høyre
+Anatomy view|Anatomisk visning
+Nerve|Nerve
+Flow|Blodstrøm
+Localize the lesion|Finn skadestedet
+Return to route|Tilbake til ruten
+Reveal muscle targets|Vis musklene nerven styrer
+Left tympanic membrane|Venstre trommehinne
+Right tympanic membrane|Høyre trommehinne
+{n} matching parts|{n} deler passer
+left|venstre
+right|høyre
+Attachments:|Fester:
+Innervation:|Nerveforsyning:
+Vascular:|Blodforsyning:
+Function:|Funksjon:
+Illustration · BodyParts3D landmarks|Illustrasjon · landemerker fra BodyParts3D
+BodyParts3D 4.3 geometry overlaps vessels and the airway. Do not use for measurements.|Geometrien fra BodyParts3D 4.3 overlapper blodårer og luftveier. Ikke bruk den til målinger.
+Positions and paths are illustrative and may overlap nearby structures. Do not use for measurements.|Plasseringer og ruter er illustrerende og kan overlappe andre strukturer. Ikke bruk dem til målinger.
+Estimated from adjacent anatomy. The shape and dimensions were not segmented from this specimen.|Anslått ut fra anatomien rundt. Form og mål er ikke hentet direkte fra denne personen.
+Attachments and nerve|Fester og nerve
+The viewer stopped responding.|3D-visningen sluttet å svare.
+Reload this view or open the male atlas with the default layers. Neither option clears saved study progress.|Last visningen på nytt, eller åpne mannsmodellen med standardlagene. Ingen av delene sletter fremgangen din.
+Reload this view|Last visningen på nytt
+Open the male atlas|Åpne mannsmodellen
+Finish moving|Fullfør flyttingen
+Model reference|Modellreferanse
+Mixed ({tiers})|Blandet ({tiers})
+native|original
+registered|tilpasset
+mirrored|speilvendt
+approximate|omtrentlig
+This text is unavailable in your language. Showing English.|Teksten finnes ikke på norsk. Viser engelsk.
+Some names and explanations are under review.|Noen navn og forklaringer er under kontroll.
+Relations|Plassering
+Relations:|Plassering:
+Relations and supply|Plassering og forsyning
+Relations and blood supply|Plassering og blodforsyning
+Relations and nerve supply|Plassering og nerveforsyning
+Left side|Venstre side
+Right side|Høyre side
+Name the muscle.|Hva heter muskelen?
+Name the highlighted structure.|Hva heter den markerte strukturen?
+Name the highlighted structure. Include the side.|Hva heter den markerte strukturen? Ta med siden.
+Identify the {name}.|Finn {name}.
+Search in your language or English.|Søk på norsk eller engelsk.
+Switch languages without losing your place.|Bytt språk uten å miste plassen din.
+Reload|Last på nytt
+Show all layers|Vis alle lag
+This reference labels six lumbar vertebrae. L6 lies between L5 and the sacrum.|Modellen har seks lendevirvler. L6 ligger mellom L5 og korsbeinet.
+Anatomical relations|Anatomisk plassering
+Anatomy with five lumbar vertebrae|Anatomi med fem lendevirvler
+Model details|Detaljer om modellen
+1 of 1 correct|1 av 1 riktig
+{n} of 1 correct|{n} av 1 riktig
+Sources in English|Kilder på engelsk
+Fitted to the model|Tilpasset modellen
+Approximate shape|Omtrentlig form
+Close-up|Nærbilde
+Photograph {photo} percent, CT {ct} percent|Fotografi {photo} prosent, CT {ct} prosent
+Guided|Veiledet
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.|BodyParts3D, © The Database Center for Life Science, lisensiert under Creative Commons Navngivelse 4.0 Internasjonal (CC BY 4.0).
+3D Reference Organ Set for Female v1.10 by Kristen Browne and Heidi Schlehlein, HuBMAP Human Reference Atlas, built on the Visible Human Dataset of the U.S. National Library of Medicine. Its leg muscles come from the Visible Human Female lower-extremity set of Andreassen and colleagues. Both are licensed under CC Attribution 4.0 International.|3D Reference Organ Set for Female v1.10 av Kristen Browne og Heidi Schlehlein, HuBMAP Human Reference Atlas, bygget på Visible Human-datasettet fra U.S. National Library of Medicine. Beinmusklene kommer fra settet til Andreassen og kolleger, også fra Visible Human Female. Begge er lisensiert under CC BY 4.0.
+Vertebrae follow the BoneHub labels for this specimen, counted down from C1. She has six lumbar-type vertebrae, so L6 lies above the sacrum.|Virvlene følger merkingen i BoneHub og er talt nedover fra C1. Hun har seks virvler av lendetypen, så L6 ligger over korsbeinet.
+Courtesy of the U.S. National Library of Medicine|Gjengitt med velvilje fra U.S. National Library of Medicine
+Shared surface · {name}|Delt overflate · {name}
+In this model, “{selected}” and “{part}” use the same 3D surface.|I denne modellen bruker «{selected}» og «{part}» samme 3D-overflate.

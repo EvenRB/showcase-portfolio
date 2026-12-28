@@ -1,0 +1,17 @@
+Skeleton|Knoklene er kroppens reisverk. De beskytter organer og er feste for musklene. Vevet inni lagrer mineraler og lager blodceller.
+Muscles|Skjelettmusklene skaper bevegelse ved å trekke i festene sine. Sammen med senene beveger de leddene, holder kroppen oppreist og lager varme.
+Heart|Hjertet er en muskelpumpe med fire kamre. Klaffene sørger for at blodet strømmer riktig vei gjennom lungekretsløpet og det store kretsløpet.
+Sensory organs|Disse strukturene bidrar til sansene, blant annet syn, hørsel og likevekt. Spesialisert vev fanger opp stimuli og samarbeider med nervesystemet.
+Arteries|Hjertet driver blodet gjennom kretsløpet. Arteriene fører blod bort fra hjertet, til vevene eller til lungene.
+Veins|Venene fører blodet tilbake mot hjertet. Overflatiske og dype nettverk samler blod fra vevene, og lungevenene fører oksygenrikt blod fra lungene.
+Nervous system|Hjernen, ryggmargen og nervene leder og behandler signaler. De styrer sansing, bevegelse, koordinasjon og automatiske funksjoner.
+Brain regions|Hjernen er her delt inn i områder som kan velges ett og ett. Ryggmargen og nervene utenfor hjernen ligger under nervesystemet.
+Respiratory|Luftveiene fører luft til lungene, der oksygen og karbondioksid utveksles mellom luft og blod. Pustemusklene skaper trykkforskjellene som driver pusten.
+Digestive|Fordøyelseskanalen bryter ned mat, tar opp næringsstoffer og vann og fører avfall videre. Andre organer bidrar med galle og enzymer.
+Urinary|Nyrene filtrerer blodet og regulerer væske, salter og syre-base-balansen. Urinen går gjennom urinlederne til urinblæren og ut gjennom urinrøret.
+Lymphatic|Lymfeårene fører overskudd av vevsvæske tilbake til blodet. Lymfeknuter og andre lymfeorganer er en del av immunforsvaret.
+Endocrine|Hormonkjertlene skiller ut hormoner til blodet. De samordner blant annet stoffskifte, vekst, stressreaksjoner og formering.
+Reproductive|Kjønnsorganene som vises her, lager kjønnsceller og kjønnshormoner, og har gangene som fører dem videre.
+Pregnancy reference|Morkaken, hinnene og navlestrengen hører til en egen graviditetsmodell og er ikke del av kroppen ellers. De er skjult til du slår dem på.
+Body surface|Kroppsoverflaten gir et ytre holdepunkt. Huden er en beskyttende barriere og bidrar til sansing og temperaturregulering.
+Connective tissue|Brusk, leddbånd og annet bindevev støtter, binder sammen og skiller strukturer. De stabiliserer blant annet leddene.
