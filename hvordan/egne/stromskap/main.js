@@ -1,5 +1,5 @@
 // Sikringsskapet. Laget av Even R Brekne med Claude.
-import { THREE, boks, syl, form, ror, lagScene, kjor } from '../felles.js';
+import { THREE, boks, syl, form, ror, lagScene, kjor, skilt } from '../felles.js';
 import { lagSkap, steg, slaPa, test, maling } from './logikk.js';
 
 const $ = (id) => document.getElementById(id);
@@ -23,10 +23,10 @@ if (s) {
     const hendel = new THREE.Group(); hendel.position.set(X[i] - 0.2, Y, 0.52);
     const h = boks(0.34, 0.2, 0.34, 0x14213d, { pos: [0, 0.02, 0.16], strek: false }); hendel.add(h);
     const knapp = boks(0.2, 0.2, 0.12, 0xffd23f, { pos: [X[i] + 0.27, Y + 0.02, 0.6] });
-    const lampe = boks(0.56, 0.12, 0.05, 0x17b26a, { pos: [X[i], Y - 0.42, 0.46], strek: false });
+    const I = skilt('I', 0.34), O = skilt('O', 0.34); I.position.set(X[i] - 0.2, Y - 0.44, 0.47); O.position.copy(I.position);
     const flate = new THREE.Mesh(new THREE.BoxGeometry(1.1, 1.4, 1), new THREE.MeshBasicMaterial({ visible: false })); flate.position.set(X[i], Y, 0.4); flate.userData = { klikk: () => { valgt = k; slaBryter(k); } };
-    treff.push(flate); s.legg(hendel, knapp, lampe, flate);
-    return { hendel, lampe };
+    treff.push(flate); s.legg(hendel, knapp, I, O, flate);
+    return { hendel, I, O };
   });
   // inntak og samleskinne
   const LED = 0x5b6785, prikk = new THREE.SphereGeometry(0.085, 12, 10);
@@ -80,7 +80,7 @@ if (s) {
     kurser.forEach((k, i) => {
       const I = maling(k); sum += I.ut;
       const b = br[i]; b.hendel.rotation.x += ((k.pa ? -0.55 : 0.75) - b.hendel.rotation.x) * Math.min(1, dt * 18);
-      b.lampe.material.color.setHex(k.pa ? 0x17b26a : 0xe4372b);
+      b.I.visible = k.pa; b.O.visible = !k.pa;
       kM[i].classList.toggle('varsel', !k.pa); kM[i].classList.toggle('paa', k === valgt && k.pa);
       if (k.hvorfor === 'kort' && k.ny) { gt = 0.6; k.ny = false; gnist.position.set(AX[i][0], 2.0, 0.35); }
     });
@@ -98,7 +98,7 @@ $('inni').innerHTML = `
   <g><text x="230" y="26" text-anchor="middle">Spole</text><rect id="kjerne" x="219" y="44" width="22" height="58" fill="#8b97ad" stroke="#14213d" stroke-width="3"/>
     ${[0, 1, 2, 3, 4].map((i) => `<ellipse class="vik" cx="230" cy="${76 + i * 13}" rx="30" ry="7" fill="none" stroke="#c8641e" stroke-width="6"/>`).join('')}<text class="t" x="230" y="164" text-anchor="middle">Magnet som rykker til</text><text x="230" y="188" text-anchor="middle">Kortslutning</text></g>
   <g><text x="382" y="26" text-anchor="middle">Ring</text><circle cx="382" cy="92" r="36" fill="none" stroke="#14213d" stroke-width="22"/><circle id="ring" cx="382" cy="92" r="36" fill="none" stroke="#8b97ad" stroke-width="15"/>
-    <path d="M372 44V142" stroke="#e4372b" stroke-width="6"/><path id="retur" d="M392 44V142" stroke="#2f78d6" stroke-width="6"/><text class="t" x="382" y="164" text-anchor="middle">Sammenligner ut og inn</text><text x="382" y="188" text-anchor="middle">Jordfeil</text></g>`;
+    <path d="M372 44V142" stroke="#9a5a1f" stroke-width="6"/><path id="retur" d="M392 44V142" stroke="#2f78d6" stroke-width="6"/><text class="t" x="382" y="164" text-anchor="middle">Sammenligner ut og inn</text><text x="382" y="188" text-anchor="middle">Jordfeil</text></g>`;
 const tall = (v, d = v > 0 && v < 1 ? 2 : 1) => v.toFixed(d).replace('.', ',');
 const lagKnapper = (el, liste, tekst, ved) => liste.map((x) => { const b = document.createElement('button'); b.textContent = tekst(x); b.onclick = () => { ved(x); panel(); }; el.append(b); return b; });
 const kKnapper = lagKnapper($('kurser'), kurser, (k) => k.navn, (k) => { valgt = k; });

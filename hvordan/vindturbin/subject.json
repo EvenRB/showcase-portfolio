@@ -664,8 +664,8 @@
    "title": "Uten girkasse",
    "kind": "related object",
    "captions": [
-    "Noen turbiner dropper tannhjulene.",
-    "En kjempestor ring av magneter følger bladene rundt og lager strøm."
+    "Noen turbiner har ikke tannhjul.",
+    "Da må generatoren virke selv om den går like sakte som bladene."
    ],
    "bookPicture": {
     "turn": -24,
@@ -678,51 +678,43 @@
    },
    "sources": [
     {
-     "name": "U.S. Department of Energy, Explore a Wind Turbine",
-     "url": "https://www.energy.gov/cmei/systems/explore-wind-turbine-text-version",
-     "quote": "Direct-drive generators don't rely on a gearbox to generate electricity."
+     "name": "Teknisk Ukeblad, Med vind i vingene",
+     "url": "https://www.tu.no/artikler/med-vind-i-vingene/322457",
+     "quote": "Det finnes vindturbiner med og uten gir, og de lærde strides om hva som er best."
     },
     {
-     "name": "U.S. Department of Energy, Explore a Wind Turbine",
-     "url": "https://www.energy.gov/cmei/systems/explore-wind-turbine-text-version",
-     "quote": "They generate power using a giant ring of permanent magnets that spin with the rotor to produce electric current as they pass through stationary copper coils."
+     "name": "Teknisk Ukeblad, Med vind i vingene",
+     "url": "https://www.tu.no/artikler/med-vind-i-vingene/322457",
+     "quote": "Giret monteres for å oppnå høyere turtall på generatoren enn det vindturbinen roterer med, men krever stort vedlikehold."
     }
    ]
   },
   {
-   "title": "Veien hjem til deg",
-   "kind": "row",
-   "toScale": false,
+   "title": "Passe mye vind",
+   "kind": "related object",
+   "captions": [
+    "**3 meter i sekundet:** turbinen begynner å lage strøm.",
+    "**Over 25 meter i sekundet:** den stoppes for å unngå skade."
+   ],
    "bookPicture": {
-    "height": 98,
     "turn": 24,
     "tilt": 12,
-    "ground": "none"
+    "items": [
+     {
+      "prop": "windTurbine"
+     }
+    ]
    },
-   "frames": [
-    {
-     "caption": "**Ut:** høy spenning gjør at mindre strøm går tapt underveis.",
-     "items": [
-      {
-       "prop": "windTurbine"
-      }
-     ]
-    },
-    {
-     "caption": "**Hjem:** spenningen senkes, så strømmen blir trygg å bruke.",
-     "items": [
-      {
-       "prop": "house",
-       "lit": true
-      }
-     ]
-    }
-   ],
    "sources": [
     {
-     "name": "U.S. Department of Energy, Explore a Wind Turbine",
-     "url": "https://www.energy.gov/cmei/systems/explore-wind-turbine-text-version",
-     "quote": "When electricity reaches a community, transformers reduce the voltage to make it safe and useable by buildings and homes in that community."
+     "name": "Statistisk sentralbyrå, Fakta om vindkraft",
+     "url": "https://www.ssb.no/energi-og-industri/faktaside/vindkraft",
+     "quote": "De fleste store vindturbiner begynner å generere elektrisitet ved vindhastigheter på omtrent 3 m/s og oppnår maksimal effekt rundt 13 m/s."
+    },
+    {
+     "name": "Statistisk sentralbyrå, Fakta om vindkraft",
+     "url": "https://www.ssb.no/energi-og-industri/faktaside/vindkraft",
+     "quote": "Ved vindhastigheter over 25 m/s må de fleste vindturbiner stoppes helt for å unngå skade."
     }
    ]
   }

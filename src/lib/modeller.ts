@@ -17,7 +17,7 @@ export const SALER: Sal[] = [
   { id: 'kroppen', navn: 'Kroppen', tekst: 'Slå, puste, se og bøye', bilde: 'heart.webp' },
   { id: 'cellen', navn: 'Cellen', tekst: 'Så smått at du trenger mikroskop', bilde: 'celle-plant-cell.webp' },
   { id: 'maskiner', navn: 'Maskiner', tekst: 'Motorer, låser og kjøkkenting', bilde: 'petrol-engine.webp' },
-  { id: 'elektro', navn: 'Elektro og prosess', tekst: 'Styring, strøm og vern', bilde: 'tank-pls.webp' },
+  { id: 'elektro', navn: 'Elektro og prosess', tekst: 'Motorer, styring og kjemi', bilde: 'tank-pls.webp' },
   { id: 'jorda', navn: 'Jorda', tekst: 'Vind, vann, planter og planeter', bilde: 'vindturbin.webp' },
 ];
 
@@ -89,12 +89,17 @@ export const MODELLER: Modell[] = [
   ]),
   { slug: 'tank-pls', sal: 'elektro', bilde: 'tank-pls.webp', navn: 'Tank med PLS', sporsmal: 'Hvordan styrer en PLS en tank?', bredde: 560, hoyde: 380, src: `${LOKAL}/tank-pls/index.html`, kilde: 'egen3', norsk: true, sokeord: 'styring automasjon ladder kjemi prosess nivå pumpe ventil' },
   { slug: 'sikringsskap', sal: 'elektro', bilde: 'stromskap.webp', navn: 'Sikringsskap', sporsmal: 'Hvorfor går sikringen?', bredde: 480, hoyde: 380, src: `${LOKAL}/stromskap/index.html`, kilde: 'egen3', norsk: true, sokeord: 'strømskap jordfeil kortslutning overlast vern elektro' },
+  { slug: 'elektromotor', sal: 'elektro', bilde: 'elektromotor.webp', navn: 'Elektromotor', sporsmal: 'Hvordan blir strøm til bevegelse?', bredde: 360, hoyde: 360, src: `${LOKAL}/elektromotor/index.html`, kilde: 'egen3', norsk: true, sokeord: 'asynkronmotor trefase magnetfelt fysikk' },
+  { slug: 'destillasjon', sal: 'elektro', bilde: 'destillasjon.webp', navn: 'Destillasjon', sporsmal: 'Hvordan skiller man to væsker?', bredde: 420, hoyde: 380, src: `${LOKAL}/destillasjon/index.html`, kilde: 'egen3', norsk: true, sokeord: 'kjemi kokepunkt aceton raffineri' },
+  { slug: 'pid-regulering', sal: 'elektro', bilde: 'pid.webp', navn: 'PID-regulering', sporsmal: 'Hvordan holder et anlegg riktig temperatur?', bredde: 500, hoyde: 330, src: `${LOKAL}/pid/index.html`, kilde: 'egen3', norsk: true, sokeord: 'automasjon regulator settpunkt prosess' },
   { slug: 'vindturbin', sal: 'jorda', bilde: 'vindturbin.webp', navn: 'Vindturbin', sporsmal: 'Hvordan blir vind til strøm?', bredde: 400, hoyde: 380, src: `${LOKAL}/vindturbin.html`, kilde: 'egen', norsk: true },
-  { slug: 'vannets-kretslop', sal: 'jorda', bilde: 'vannets-kretslop.webp', navn: 'Vannets kretsløp', sporsmal: 'Hvor blir det av vannet når det har regnet?', bredde: 540, hoyde: 300, src: `${LOKAL}/vannets-kretslop/index.html`, kilde: 'vann', norsk: false },
-  { slug: 'solsystemet', sal: 'jorda', bilde: 'solsystemet.webp', navn: 'Solsystemet', sporsmal: 'Hvordan beveger planetene seg?', bredde: 300, hoyde: 230, src: `${LOKAL}/solsystemet/index.html`, kilde: 'sol', norsk: false },
-  { slug: 'planten', sal: 'jorda', bilde: 'planten.webp', navn: 'Planten', sporsmal: 'Hva er inni en stengel, et blad og en rot?', bredde: 260, hoyde: 340, src: `${LOKAL}/planten/index.html`, kilde: 'morphix', norsk: false },
-  { slug: 'pollinering', sal: 'jorda', bilde: 'blomsten.webp', navn: 'Pollinering', sporsmal: 'Hvordan formerer en blomst seg?', bredde: 320, hoyde: 270, src: `${LOKAL}/blomsten/index.html`, kilde: 'hermes', norsk: false },
-  { slug: 'grunnstoffer', sal: 'jorda', bilde: 'grunnstoffer.svg', navn: 'Grunnstoffer', sporsmal: 'Hva er alt laget av?', bredde: 300, hoyde: 250, src: `${LOKAL}/grunnstoffer/index.html`, kilde: 'elementa', norsk: false },
+  { slug: 'fotosyntese', sal: 'jorda', bilde: 'fotosyntese.webp', navn: 'Fotosyntese', sporsmal: 'Hvordan lager planter sukker av lys?', bredde: 340, hoyde: 380, src: `${LOKAL}/fotosyntese/index.html`, kilde: 'egen3', norsk: true, sokeord: 'biologi naturfag plante co2 oksygen' },
+  { slug: 'jordskjelv', sal: 'jorda', bilde: 'plater.webp', navn: 'Jordskjelv', sporsmal: 'Hvorfor skjelver jorda?', bredde: 540, hoyde: 280, src: `${LOKAL}/plater/index.html`, kilde: 'egen3', norsk: true, sokeord: 'platetektonikk vulkan geofag fjell' },
+  { slug: 'vannets-kretslop', sal: 'jorda', bilde: 'vannets-kretslop.webp', navn: 'Vannets kretsløp', sporsmal: 'Hvor blir det av vannet når det har regnet?', bredde: 420, hoyde: 250, src: `${LOKAL}/vannets-kretslop/index.html`, kilde: 'vann', norsk: false },
+  { slug: 'solsystemet', sal: 'jorda', bilde: 'solsystemet.webp', navn: 'Solsystemet', sporsmal: 'Hvordan beveger planetene seg?', bredde: 230, hoyde: 230, src: `${LOKAL}/solsystemet/index.html`, kilde: 'sol', norsk: false },
+  { slug: 'planten', sal: 'jorda', bilde: 'planten.webp', navn: 'Planten', sporsmal: 'Hva er inni en stengel, et blad og en rot?', bredde: 240, hoyde: 280, src: `${LOKAL}/planten/index.html`, kilde: 'morphix', norsk: false },
+  { slug: 'pollinering', sal: 'jorda', bilde: 'blomsten.webp', navn: 'Pollinering', sporsmal: 'Hvordan formerer en blomst seg?', bredde: 230, hoyde: 270, src: `${LOKAL}/blomsten/index.html`, kilde: 'hermes', norsk: false },
+  { slug: 'grunnstoffer', sal: 'jorda', bilde: 'grunnstoffer.svg', navn: 'Grunnstoffer', sporsmal: 'Hva er alt laget av?', bredde: 230, hoyde: 250, src: `${LOKAL}/grunnstoffer/index.html`, kilde: 'elementa', norsk: false },
 ];
 
 export const STIER: Sti[] = [
@@ -104,6 +109,15 @@ export const STIER: Sti[] = [
     { slug: 'stovsuger', navn: 'Støvsuger', hvorfor: 'Viften suger luften inn', hoyde: 200 },
     { slug: 'jetmotor', navn: 'Jetmotor', hvorfor: 'Viften skyver flyet fram', hoyde: 200 },
     { slug: 'vindturbin', navn: 'Vindturbin', hvorfor: 'Vinden dreier bladene', hoyde: 235 },
+  ] },
+  { navn: 'Strøm og bevegelse', tekst: 'Vinden lager strøm, og strømmen lager bevegelse. Imellom ligger sikringen og passer på.', stopp: [
+    { slug: 'vindturbin', navn: 'Vindturbin', hvorfor: 'Bevegelse blir til strøm', hoyde: 235 },
+    { slug: 'sikringsskap', navn: 'Sikringsskap', hvorfor: 'Bryter hvis noe er galt', hoyde: 215 },
+    { slug: 'elektromotor', navn: 'Elektromotor', hvorfor: 'Strøm blir til bevegelse', hoyde: 220 },
+  ] },
+  { navn: 'Styrt av en maskin', tekst: 'To tanker som passer på seg selv. Den ene teller og slår av og på, den andre justerer hele tiden.', stopp: [
+    { slug: 'tank-pls', navn: 'Tank med PLS', hvorfor: 'Enten av eller på', hoyde: 215 },
+    { slug: 'pid-regulering', navn: 'PID-regulering', hvorfor: 'Litt mer eller litt mindre', hoyde: 205 },
   ] },
   { navn: 'Pumper', tekst: 'Hjertet er en pumpe. Sammenlign det med en pumpe som er bygd av metall.', stopp: [
     { slug: 'hjertet', navn: 'Hjertet', hvorfor: 'Klemmer blodet videre', hoyde: 245 },

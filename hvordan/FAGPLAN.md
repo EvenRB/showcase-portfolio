@@ -35,3 +35,16 @@ Vedtatt av Even, i rekkefølge:
 ## Avvist
 Foreslås ikke på nytt:
 - Kolibrimodellen i Phyto Hermes: uklar lisens
+
+## Standarder og kilder
+Bestemt av Even 29.12.2026: Alt skal bygge på norske og europeiske standarder. Ingen amerikanske.
+
+- **Enheter:** SI-enheter, °C, komma som desimaltegn, 24-timers klokke.
+- **Elektro:** 230/400 V og 50 Hz. NEK 400, NEK EN-normer og IEC-symboler. Faseledere svart, brun og grå, nøytral blå, jord gulgrønn. Ikke NEC, NFPA, UL, ANSI eller AWG.
+- **Styring:** ladder etter NEK EN 61131-3. Norske ord: settpunkt, måleverdi, pådrag, avvik.
+- **Kjemi:** merking etter CLP (EF) nr. 1272/2008, med norsk ordlyd på H-setningene.
+- **Maskin og bygg:** NS-EN og NS-EN ISO, Eurokoder, TEK. Ikke ASME, ASTM eller tommer.
+- **Geofag:** momentmagnitude (Mw), ikke Richter. Bruk eksempler fra Norge og Europa.
+- **Kilder:** først norske (snl.no, universiteter, NIBIO, NVE, SSB, NEK, DSB), så europeiske. Hver modell har punktet «Kilder og standarder» og et punkt om hva som er forenklet.
+- **Kan ikke bekreftes?** Da skrives det ikke. Normteksten selv er ofte betalt innhold, så si fra når noe bygger på en omtale av normen.
+- **Personvern:** ingen innlogging, sporing eller kall til andre nettsteder.

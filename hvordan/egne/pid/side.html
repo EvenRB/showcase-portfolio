@@ -1,0 +1,25 @@
+PID-regulering
+<main id="scene"><div id="kontroll"><button id="kaldt" class="sterk">Slipp inn kaldt vann</button><button id="nytt">Start på nytt</button></div></main>
+<aside id="panel">
+  <h2>PID-regulering</h2>
+  <p>Regulatoren skal holde vannet på riktig temperatur. Den måler, regner ut avviket og bestemmer hvor mye varme den skal gi. Pådraget er det den gir ut, fra 0 til 100 %.</p>
+  <p class="status" id="status" role="status"></p>
+  <svg class="graf" id="graf" role="img" aria-label="Temperatur og settpunkt de siste 100 sekundene"></svg>
+  <svg class="graf" id="graf2" role="img" aria-label="Pådrag de siste 100 sekundene"></svg>
+  <label class="skyver" id="sett" data-navn="Settpunkt (skal-verdi)" data-min="30" data-max="80" data-steg="5" data-enhet="°C"></label>
+  <h3>Still inn regulatoren</h3>
+  <div class="rad" id="forslag" role="group" aria-label="Ferdige innstillinger"><button data-i="P">Bare P</button><button data-i="PI">PI</button><button data-i="PID">PID</button><button data-i="HARD">For hard</button></div>
+  <label class="skyver" id="kp" data-navn="P: forsterkning Kp" data-min="0" data-max="30" data-steg="0.25" data-enhet="% per °C"></label>
+  <label class="skyver" id="ti" data-navn="I: integraltid Ti" data-min="0" data-max="60" data-steg="1"></label>
+  <label class="skyver" id="td" data-navn="D: derivattid Td" data-min="0" data-max="5" data-steg="0.1" data-enhet="s"></label>
+  <dl class="tall"><dt>P ser på avviket nå</dt><dd id="vP"></dd><dt>I husker avviket som har vært</dt><dd id="vI"></dd><dt>D ser hvor fort det endrer seg</dt><dd id="vD"></dd></dl>
+  <h3>Lag en feil</h3>
+  <div class="rad"><button id="los" aria-pressed="false">Føleren løsner</button></div>
+  <h3>Oppgaver</h3>
+  <details><summary>Velg «Bare P». Hvorfor blir vannet aldri varmt nok?</summary><p>P gir bare varme så lenge det er et avvik. For å holde vannet varmt må det alltid være litt avvik igjen. I-leddet fjerner det.</p></details>
+  <details><summary>Velg «For hard». Hvorfor begynner temperaturen å svinge?</summary><p>Det tar to sekunder før føleren merker en endring. Regulatoren reagerer så kraftig at den alltid kommer for sent, først med for mye varme og så med for lite.</p></details>
+  <details><summary>La føleren løsne. Hva redder tanken?</summary><p>Regulatoren tror vannet er kaldt og gir full varme. Et eget overtemperaturvern slår av strømmen ved 95 °C. Det må være uavhengig av regulatoren, for den kan ta feil.</p></details>
+  <details><summary>Hvor er tallene for PI hentet fra?</summary><p>Fra SIMC-reglene til Sigurd Skogestad ved NTNU. Prosessen har forsterkning 0,8 °C per %, tidskonstant 20 s og dødtid 2 s. Da blir Kp = 20 / (0,8 · 4) = 6,25 og Ti = 16 s.</p></details>
+  <details><summary>Hva er forenklet?</summary><p>En ekte tank er mye tregere. Målingen har ingen støy, og derfor virker D-leddet snillere her enn i virkeligheten.</p></details>
+  <details><summary>Kilder og standarder</summary><ul><li>Regulatoren er på standardform, med Kp, Ti og Td.</li><li><a href="https://skoge.folk.ntnu.no/prost/proceedings/PID-12/papers/0126.pdf">Grimholt og Skogestad, NTNU: SIMC-reglene</a></li><li><a href="https://www.tu.no/artikler/praktisk-reguleringsteknikk-praktisk-prosessregulering-4-8/218514">Teknisk Ukeblad: PID-regulator</a></li></ul></details>
+</aside>

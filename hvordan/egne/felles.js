@@ -73,17 +73,20 @@ export function lagScene({ kamera, mal, minAvstand = 5, maksAvstand = 18, bredde
   new ResizeObserver(tilpass).observe(el); tilpass();
   const v = new THREE.Vector3();
   return {
-    scene, cam, dom: renderer.domElement,
+    scene, cam, gulv, dom: renderer.domElement,
     legg: (...ting) => { scene.add(...ting); return ting[0]; },
+    klipp() { renderer.localClippingEnabled = true; },
+    flytt: (s) => { const p = merker.find((q) => q[0] === s)[1]; return (x, y, z) => p.set(x, y, z); },
     merke(tekst, pos, klasse = '') {
-      const s = document.createElement('span'); s.className = `merke ${klasse}`; s.textContent = tekst; el.append(s);
+      const s = document.createElement('span'); s.className = `merke ${klasse}`.trim(); s.textContent = tekst; el.append(s);
       merker.push([s, new THREE.Vector3(...pos)]); return s;
     },
     tegn() {
       c.update(); renderer.render(scene, cam);
       for (const [s, p] of merker) {
         v.copy(p).project(cam);
-        s.style.transform = `translate(-50%,-50%) translate(${((v.x + 1) / 2) * el.clientWidth}px,${((1 - v.y) / 2) * el.clientHeight}px)`;
+        const h = s.offsetWidth / 2 + 4, x = Math.min(el.clientWidth - h, Math.max(h, ((v.x + 1) / 2) * el.clientWidth)); // hold merket innenfor bildet
+        s.style.transform = `translate(-50%,-50%) translate(${x}px,${((1 - v.y) / 2) * el.clientHeight}px)`;
       }
     },
   };
@@ -98,4 +101,39 @@ export function kjor(steg, tegn) {
     tegn(dt); requestAnimationFrame(runde);
   };
   requestAnimationFrame(runde);
+}
+
+// Bokstav eller tegn som skilt i scenen
+export function skilt(tekst, h, farge = '#14213d', bunn = null) {
+  const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
+  if (bunn) { g.fillStyle = bunn; g.fillRect(0, 0, 128, 128); }
+  g.fillStyle = farge; g.font = `800 ${tekst.length > 1 ? 76 : 104}px Gabarito, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(tekst, 64, 70);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  return new THREE.Mesh(new THREE.PlaneGeometry(h, h), new THREE.MeshBasicMaterial({ map: t, transparent: !bunn }));
+}
+
+/* ---------- Panel ---------- */
+export const norsk = (v, d = 1) => (Math.abs(v) < 0.5 * 10 ** -d ? 0 : v).toFixed(d).replace('.', ',').replace('-', '\u2212');
+// <label class="skyver" id="x" data-navn data-min data-max data-steg data-enhet>: gir {verdi, sett}
+export function skyver(id, verdi, ved, vis = (v) => String(v).replace('.', ',')) {
+  const el = document.getElementById(id), { navn, min, max, steg = 1, enhet = '' } = el.dataset;
+  el.innerHTML = `<span>${navn}</span><output></output><input type="range" min="${min}" max="${max}" step="${steg}">`;
+  const i = el.querySelector('input'), o = el.querySelector('output');
+  const tekst = () => { o.textContent = `${vis(+i.value)} ${enhet}`.trim(); i.setAttribute('aria-valuetext', o.textContent); };
+  i.value = verdi; tekst(); i.addEventListener('input', () => { tekst(); ved(+i.value); });
+  return { sett(v) { i.value = v; tekst(); ved(+i.value); }, vis(v) { i.value = v; tekst(); } };
+}
+export function lagStatus() {
+  const el = document.getElementById('status'); let sist = '';
+  return ([t, feil]) => { if (t === sist) return; sist = t; el.textContent = t; el.classList.toggle('feil', !!feil); };
+}
+export const trykk = (el, pa) => el.setAttribute('aria-pressed', String(!!pa));
+// Akser og rutenett til en graf i SVG. Gir funksjoner fra verdi til piksel.
+export function graf(id, { x: [x0, x1, xs], y: [y0, y1, ys], xt, yt, b = 460, h = 230 }) {
+  const V = 46, N = 42, T = 26, X = (v) => V + ((v - x0) / (x1 - x0)) * (b - V - 10), Y = (v) => h - N - ((v - y0) / (y1 - y0)) * (h - N - T);
+  const svg = document.getElementById(id); svg.setAttribute('viewBox', `0 0 ${b} ${h}`); let s = '';
+  for (let v = y0; v <= y1 + 1e-9; v += ys) s += `<path class="rute" d="M${V} ${Y(v)}H${b - 10}"/><text x="${V - 7}" y="${Y(v) + 5}" text-anchor="end">${norsk(v, ys < 1 ? 1 : 0)}</text>`;
+  if (xs) for (let v = x0; v <= x1 + 1e-9; v += xs) s += `<text x="${X(v)}" y="${h - N + 18}" text-anchor="middle">${norsk(v, xs < 1 ? 1 : 0)}</text>`;
+  svg.innerHTML = `${s}<text class="akse" x="${b - 10}" y="${h - 5}" text-anchor="end">${xt}</text><text class="akse" x="2" y="15">${yt}</text><g></g>`;
+  return { X, Y, lag: svg.querySelector('g'), sti: (p) => p.map(([a, c], i) => `${i ? 'L' : 'M'}${X(a).toFixed(1)} ${Y(c).toFixed(1)}`).join('') };
 }

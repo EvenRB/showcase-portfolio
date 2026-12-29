@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { lagMotor, steg, synkront, sakking, faser, MERKE } from './logikk.js';
+const kjor = (m, s) => { for (let t = 0; t < s; t += 0.01) steg(m, 0.01); return m; };
+test('50 Hz gir 3000 o/min synkront', () => assert.equal(synkront(50), 3000));
+test('ved full last går motoren nær 2880 o/min', () => { const m = kjor({ ...lagMotor(), pa: true }, 10); assert.ok(Math.abs(m.n - MERKE) < 20, m.n); assert.ok(sakking(m) > 0.03 && sakking(m) < 0.05); });
+test('når aldri synkront turtall', () => { const m = kjor({ ...lagMotor(), pa: true, last: 0 }, 20); assert.ok(m.n < 3000 && m.n > 2980); });
+test('to byttede faser snur motoren', () => { const m = kjor({ ...lagMotor(), pa: true, retning: -1 }, 10); assert.ok(m.n < -2800); });
+test('for stor last stanser den', () => { const m = kjor({ ...lagMotor(), pa: true }, 8); m.last = 3; kjor(m, 10); assert.equal(m.n, 0); });
+test('starter ikke uten en fase, men kan gå videre', () => { assert.equal(kjor({ ...lagMotor(), pa: true, faseUt: true, last: 0.3 }, 5).n, 0); const m = kjor({ ...lagMotor(), pa: true, last: 0.3 }, 8); m.faseUt = true; kjor(m, 10); assert.ok(m.n > 2500, m.n); });
+test('strømmene i tre faser er alltid null til sammen', () => { const m = { ...lagMotor(), pa: true }; for (let i = 0; i < 50; i++) { steg(m, 0.05); assert.ok(Math.abs(faser(m).reduce((a, b) => a + b)) < 1e-9); } });

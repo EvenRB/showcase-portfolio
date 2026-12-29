@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { lagSloyfe, steg, INNST, SIMC } from './logikk.js';
+const kjor = (o, t) => { const s = Object.assign(lagSloyfe(), o), T = []; for (let i = 0; i < t * 50; i++) { steg(s, 0.02); T.push(s.T); } return { s, T }; };
+const slutt = (T) => T.slice(-1000);
+test('SIMC gir Kp 6,25 og Ti 16 s', () => assert.deepEqual([SIMC.Kp, SIMC.Ti], [6.25, 16]));
+test('bare P gir varig avvik', () => { const { s } = kjor(INNST.P, 200); assert.ok(60 - s.T > 5, s.T); });
+test('PI treffer settpunktet', () => { const { T } = kjor(INNST.PI, 120); assert.ok(slutt(T).every((x) => Math.abs(x - 60) < 0.5)); });
+test('PID svinger ikke', () => { const { T } = kjor(INNST.PID, 120); assert.ok(slutt(T).every((x) => Math.abs(x - 60) < 0.5)); });
+test('for høy forsterkning svinger', () => { const { T } = kjor(INNST.HARD, 200); assert.ok(Math.max(...slutt(T)) - Math.min(...slutt(T)) > 4); });
+test('løs føler utløser vernet', () => { const s = lagSloyfe(); for (let i = 0; i < 4000; i++) steg(s, 0.02); s.losFoler = true; s.sett = 80; let maks = 0; for (let i = 0; i < 20000; i++) { steg(s, 0.02); maks = Math.max(maks, s.T); } assert.ok(s.vern && maks < 98, maks); });
+test('kaldt vann blir rettet opp', () => { const s = kjor(INNST.PI, 100).s; s.kaldt = 20; let min = 99; for (let i = 0; i < 6000; i++) { steg(s, 0.02); min = Math.min(min, s.T); } assert.ok(min < 58.5 && Math.abs(s.T - 60) < 0.5, `${min}`); });

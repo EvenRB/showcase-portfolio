@@ -1,6 +1,4 @@
-<!doctype html>
-<html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tank med PLS-styring</title><link rel="stylesheet" href="felles.css">
+Tank med PLS-styring
 <style>
 #stige { display: block; width: 100%; height: auto; }
 #stige text { font: 700 14px Gabarito, sans-serif; fill: var(--ink); }
@@ -9,7 +7,7 @@
 #stige .paa { stroke: var(--paa); stroke-width: 5; }
 #stige rect.felt, #stige circle.felt { fill: var(--hvit); }
 #stige .felt.paa { fill: var(--paa-bg); }
-</style></head><body>
+</style>
 <main id="scene"><div id="kontroll">
   <button class="sterk" id="start">Start</button><button id="stopp">Stopp</button><button id="nullstill">Nullstill</button>
 </div></main>
@@ -34,5 +32,5 @@
   <details><summary>Hvorfor gir stoppknappen strøm når ingen trykker på den?</summary><p>Da stopper anlegget også hvis ledningen ryker. Prøv feil D. Med en vanlig, sluttende stoppknapp ville ingen merket feilen før de trengte å stoppe.</p></details>
   <details><summary>Hva ville du lagt til for å hindre at tanken renner over?</summary><p>For eksempel en egen overfyllingsføler som stenger ventilen uavhengig av HØY, og en alarm hvis fyllingen tar for lang tid.</p></details>
   <details><summary>Hva er forenklet?</summary><p>Ekte anlegg har nødstopp i en egen sikkerhetskrets, tilbakemelding fra ventil og pumpe, og alarmer. Nivået endrer seg også mye saktere.</p></details>
+  <details><summary>Kilder og standarder</summary><ul><li>Programmet er skrevet i ladder, ett av språkene i den europeiske normen for PLS, NEK EN 61131-3.</li><li>Stoppknappen bryter kretsen når den trykkes, slik NEK EN 60204-1 krever for maskiner.</li></ul></details>
 </aside>
-<script type="module" src="main.js"></script></body></html>

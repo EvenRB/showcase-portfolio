@@ -1,0 +1,22 @@
+Fotosyntese
+<main id="scene"><div id="kontroll"></div></main>
+<aside id="panel">
+  <h2>Fotosyntese</h2>
+  <p>Bladene bruker lys til å bygge sukker av vann og karbondioksid. Oksygen blir til overs. Gi tomatplanten det den trenger, og finn ut hva som bremser den.</p>
+  <p class="status" id="status" role="status"></p>
+  <div class="rad" id="sted" role="group" aria-label="Velg sted"><button data-s="0">Skyggefull skog</button><button data-s="1">Sommerdag ute</button><button data-s="2">Veksthus om vinteren</button><button data-s="3">Natt</button></div>
+  <label class="skyver" id="lys" data-navn="Lys" data-min="0" data-max="1500" data-steg="25" data-enhet="µmol/m²s"></label>
+  <label class="skyver" id="co2" data-navn="Karbondioksid (CO₂)" data-min="50" data-max="1500" data-steg="10" data-enhet="ppm"></label>
+  <label class="skyver" id="temp" data-navn="Temperatur" data-min="0" data-max="45" data-steg="1" data-enhet="°C"></label>
+  <h3>Hvor mye CO₂ tar bladet opp?</h3>
+  <div class="rad" id="akse" role="group" aria-label="Vis grafen mot"><button data-a="L">Mot lys</button><button data-a="C">Mot CO₂</button><button data-a="T">Mot temperatur</button></div>
+  <svg class="graf" id="graf" role="img" aria-label="Netto fotosyntese"></svg>
+  <p><strong>6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂</strong><br>Karbondioksid og vann blir til glukose og oksygen, med energi fra lyset.</p>
+  <h3>Oppgaver</h3>
+  <details><summary>Velg «Sommerdag ute» og gi mer lys. Hvorfor hjelper det nesten ikke?</summary><p>Planten har allerede mer lys enn den klarer å bruke. Nå er det CO₂ den mangler. Den faktoren det er minst av, bestemmer farten. Den kalles begrensende faktor.</p></details>
+  <details><summary>Hvorfor slipper gartnere CO₂ inn i veksthuset?</summary><p>Med rundt 1000 ppm og nok lys kan plantene lage mye mer sukker enn i vanlig luft. NIBIO har målt større tomatavlinger på Særheim i Rogaland.</p></details>
+  <details><summary>Hva gjør planten om natten?</summary><p>Uten lys stopper fotosyntesen. Celleåndingen går hele døgnet, så da bruker planten oksygen og slipper ut CO₂.</p></details>
+  <details><summary>Hvor kommer oksygenet fra?</summary><p>Fra vannet, ikke fra karbondioksidet.</p></details>
+  <details><summary>Hva er forenklet?</summary><p>Kurvene er en enkel modell av ett tomatblad med nok vann og næring. Molekylene er tegnet mye større enn de er. Glukose og oksygen lages i mange trinn, ikke i ett.</p></details>
+  <details><summary>Kilder og standarder</summary><ul><li>Lys er målt i µmol fotoner per m² og sekund, som i norsk veksthusnæring.</li><li><a href="https://snl.no/fotosyntese">Store norske leksikon: fotosyntese</a></li><li><a href="https://www.mn.uio.no/ibv/tjenester/kunnskap/plantefys/leksikon/l/lyskompensasjon.html">UiO: begrensende faktor og lyskompensasjon</a></li><li><a href="https://www.tu.no/klima/storre-avlinger-i-drivhus-med-co-fangst/1613179">Teknisk Ukeblad: NIBIOs forsøk med CO₂ i veksthus</a></li><li><a href="https://doaj.org/article/18fd2caf31a74aa791f7e0a9c6944eac">Plants (2021): 51 % mer fotosyntese fra 400 til 1000 ppm</a></li></ul></details>
+</aside>

@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { lagForsok, steg, volum, andel, koker, damp } from './logikk.js';
+const kjor = (f, ml) => { for (let i = 0; i < 60000 && volum(f.samlet[0]) < ml && !f.tom; i++) steg(f, 0.02); return f; };
+test('rene stoffer koker ved 56 og 100 °C', () => { assert.equal(koker(0), 100); assert.ok(Math.abs(koker(1) - 56) < 0.3); });
+test('dampen er alltid rikere på aceton enn væsken', () => { for (let x = 0.01; x < 1; x += 0.01) assert.ok(damp(x) > x); });
+test('kolonne og rolig varme gir renere aceton', () => { const e = kjor({ ...lagForsok(), effekt: 120 }, 80), k = kjor({ ...lagForsok(), effekt: 120, kolonne: true }, 80); assert.ok(andel(k.samlet[0]) > andel(e.samlet[0]) + 0.02, `${andel(e.samlet[0])} ${andel(k.samlet[0])}`); assert.ok(andel(k.samlet[0]) > 0.95); });
+test('hard varme gir dårligere skille i kolonnen', () => { const r = kjor({ ...lagForsok(), effekt: 120, kolonne: true }, 80), h = kjor({ ...lagForsok(), effekt: 300, kolonne: true }, 80); assert.ok(andel(h.samlet[0]) < andel(r.samlet[0])); });
+test('ingenting blir borte', () => { const f = kjor({ ...lagForsok(), effekt: 200 }, 90); assert.ok(Math.abs(volum(f.kolbe) + volum(f.samlet[0]) - 200) < 1e-6); });
+test('uten kjølevann slipper dampen ut', () => { const f = { ...lagForsok(), effekt: 200, vann: false }; for (let i = 0; i < 3000; i++) steg(f, 0.02); assert.ok(f.sloppet > 5 && volum(f.samlet[0]) === 0); });

@@ -2256,7 +2256,7 @@ html.hv-rot { background: var(--hv-ink); scroll-behavior: smooth; }
 .hv-scene4 { padding: 56px 28px 0; display: flex; align-items: flex-end; justify-content: center; margin-bottom: -26px; position: relative; z-index: 1; }
 .hv-scene4 img { max-width: 100%; object-fit: contain; }
 .hv-hylle .hv-gulv { min-height: 158px; padding: 42px 28px 22px; display: flex; flex-direction: column; gap: 6px; }
-.hv-kroppen .hv-hylle .hv-gulv { min-height: 184px; }
+:is(.hv-kroppen, .hv-jorda) .hv-hylle .hv-gulv { min-height: 188px; }
 .hv-hylle .hv-navn { font-size: 23px; line-height: 1.15; font-weight: 700; text-wrap: balance; }
 .hv-ingen { margin: 0; background: var(--hv-hvit); padding: 0 28px 96px; font-size: 24px; }
 
@@ -2303,7 +2303,7 @@ html.hv-rot { background: var(--hv-ink); scroll-behavior: smooth; }
   .hv-hylle a { flex-basis: 46% !important; }
   .hv-scene4 { padding: 32px 14px 0; }
   .hv-scene4 img { max-height: 170px !important; }
-  .hv-hylle .hv-gulv, .hv-kroppen .hv-hylle .hv-gulv { min-height: 196px; padding: 40px 16px 18px; }
+  .hv-hylle .hv-gulv, :is(.hv-kroppen, .hv-jorda) .hv-hylle .hv-gulv { min-height: 196px; padding: 40px 16px 18px; }
   .hv-hylle .hv-navn { font-size: 19px; overflow-wrap: anywhere; }
   .hv-sti li { flex-basis: 46%; }
   .hv-scene2 { height: 160px; }

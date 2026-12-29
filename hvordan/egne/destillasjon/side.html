@@ -1,0 +1,21 @@
+Destillasjon
+<main id="scene"><div id="kontroll"><button id="nytt">Start på nytt</button></div></main>
+<aside id="panel">
+  <h2>Destillasjon</h2>
+  <p>I kolben er det 100 ml aceton og 100 ml vann. Aceton koker lettest. Klarer du å få det ut igjen, så rent som mulig?</p>
+  <p class="status" id="status" role="status"></p>
+  <label class="skyver" id="effekt" data-navn="Varme" data-min="0" data-max="300" data-steg="10" data-enhet="W"></label>
+  <div class="rad"><button id="kolonne" aria-pressed="false">Sett på kolonne</button><button id="vann" aria-pressed="true">Kjølevann</button></div>
+  <div class="rad"><button id="bytt">Bytt til glass 2</button></div>
+  <dl class="tall"><dt>Temperatur i toppen</dt><dd id="topp"></dd><dt>Glass 1</dt><dd id="g0"></dd><dt>Glass 2</dt><dd id="g1"></dd><dt>Igjen i kolben</dt><dd id="kolbe"></dd></dl>
+  <h3>Temperaturen avslører hva som kommer over</h3>
+  <svg class="graf" id="graf" role="img" aria-label="Temperatur i toppen mot samlet volum"></svg>
+  <h3>Oppgaver</h3>
+  <details><summary>Prøv med og uten kolonne. Hva er forskjellen?</summary><p>I kolonnen fortettes dampen og fordamper flere ganger på vei opp. For hver gang blir den rikere på aceton. Det kalles fraksjonert destillasjon.</p></details>
+  <details><summary>Hvorfor er det dumt å varme så hardt du kan?</summary><p>Da farer dampen rett gjennom kolonnen, og vannet blir med. Det går fortere, men blir mindre rent.</p></details>
+  <details><summary>Når bør du bytte glass?</summary><p>Når temperaturen i toppen stiger raskt fra litt under 60 °C. Da er det meste av acetonen over, og vannet begynner å komme.</p></details>
+  <details><summary>Hvor brukes dette i industrien?</summary><p>Et oljeraffineri skiller råolje på samme måte, i kolonner som er høye som blokker. De tunge stoffene tas ut nederst og de lette øverst.</p></details>
+  <details><summary>Hva er forenklet?</summary><p>Tiden går 10 ganger fortere. Kolonnen er beskrevet med noen få trinn, og litt væske som ellers henger igjen i utstyret, er ikke med. Volumene er lagt rett sammen, selv om de krymper litt når stoffene blandes.</p></details>
+  <details><summary>Kilder og standarder</summary><ul><li>Merkingen følger CLP-forordningen (EF) nr. 1272/2008, som gjelder i Norge og EU.</li><li>Kokepunkt for aceton, 56 °C, og faresetningene er fra norske sikkerhetsdatablad.</li><li>Kokedataene er regnet ut ved 101,3 kPa med modifisert UNIFAC (Dortmund).</li><li><a href="https://snl.no/destillasjon">Store norske leksikon: destillasjon</a></li></ul></details>
+  <p class="advarsel"><strong>Aceton. Fare.</strong> H225 Meget brannfarlig væske og damp. H319 Gir alvorlig øyeirritasjon. H336 Kan forårsake døsighet eller svimmelhet. Gjør bare forsøket i avtrekk, med elektrisk varme uten åpen flamme, vernebriller og en lærer til stede.</p>
+</aside>
