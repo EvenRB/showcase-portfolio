@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tank med PLS-styring</title><link rel="stylesheet" href="felles.css">
+<style>
+#stige { display: block; width: 100%; height: auto; }
+#stige text { font: 700 14px Gabarito, sans-serif; fill: var(--ink); }
+#stige .t { font-weight: 400; font-size: 14px; }
+#stige path, #stige rect, #stige circle { fill: none; stroke: #6b7590; stroke-width: 2.5; }
+#stige .paa { stroke: var(--paa); stroke-width: 5; }
+#stige rect.felt, #stige circle.felt { fill: var(--hvit); }
+#stige .felt.paa { fill: var(--paa-bg); }
+</style></head><body>
+<main id="scene"><div id="kontroll">
+  <button class="sterk" id="start">Start</button><button id="stopp">Stopp</button><button id="nullstill">Nullstill</button>
+</div></main>
+<aside id="panel">
+  <h2>Tank med PLS-styring</h2>
+  <p>En PLS er en liten datamaskin som styrer maskiner. Den leser følerne, kjører programmet og slår ting av og på, mange ganger i sekundet.</p>
+  <p class="status" id="status" role="status"></p>
+  <h3>Programmet i PLS-en</h3>
+  <p>Hver linje leses fra venstre. Når det er grønt helt fram, slås det til høyre på.</p>
+  <svg id="stige" viewBox="0 0 460 560" role="img" aria-label="Ladderdiagram med seks linjer"></svg>
+  <h3>Finn feilen</h3>
+  <p>Velg en feil, trykk Start og følg med. Hva gjør PLS-en, og hvorfor?</p>
+  <fieldset class="valg" id="feil"><legend hidden>Feil</legend>
+    <label><input type="radio" name="f" value="ingen" checked> Ingen feil</label>
+    <label><input type="radio" name="f" value="hoy"> Feil A: føleren HØY er død</label>
+    <label><input type="radio" name="f" value="lav"> Feil B: føleren LAV henger på</label>
+    <label><input type="radio" name="f" value="pumpe"> Feil C: pumpa er ødelagt</label>
+    <label><input type="radio" name="f" value="kabel"> Feil D: ledningen til stoppknappen er røket</label>
+  </fieldset>
+  <h3>Oppgaver</h3>
+  <details><summary>Hvorfor går anlegget videre når du slipper startknappen?</summary><p>I linje 1 ligger DRIFT også som kontakt, ved siden av START. Når DRIFT er på, holder den seg selv på til STOPP bryter linjen. Det kalles holdekontakt.</p></details>
+  <details><summary>Hvorfor gir stoppknappen strøm når ingen trykker på den?</summary><p>Da stopper anlegget også hvis ledningen ryker. Prøv feil D. Med en vanlig, sluttende stoppknapp ville ingen merket feilen før de trengte å stoppe.</p></details>
+  <details><summary>Hva ville du lagt til for å hindre at tanken renner over?</summary><p>For eksempel en egen overfyllingsføler som stenger ventilen uavhengig av HØY, og en alarm hvis fyllingen tar for lang tid.</p></details>
+  <details><summary>Hva er forenklet?</summary><p>Ekte anlegg har nødstopp i en egen sikkerhetskrets, tilbakemelding fra ventil og pumpe, og alarmer. Nivået endrer seg også mye saktere.</p></details>
+</aside>
+<script type="module" src="main.js"></script></body></html>

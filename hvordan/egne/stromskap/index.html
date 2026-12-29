@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sikringsskapet</title><link rel="stylesheet" href="felles.css">
+<style>
+.rad { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+#inni { display: block; width: 100%; height: auto; background: var(--lys); border-radius: 6px; }
+#inni text { font: 700 15px Gabarito, sans-serif; fill: var(--ink); }
+#inni .t { font-weight: 400; font-size: 14px; }
+dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; margin: 14px 0 0; font-size: 18px; }
+dt, dd { margin: 0; } dd { font-weight: 800; font-variant-numeric: tabular-nums; text-align: right; }
+.advarsel { border: 3px solid var(--ink); border-radius: 6px; padding: 12px 14px; margin-top: 24px; }
+</style></head><body>
+<main id="scene"><div id="kontroll"></div></main>
+<aside id="panel">
+  <h2>Sikringsskapet</h2>
+  <p>Hver kurs har sitt eget vern. Det slår ut av tre ulike grunner, og har en egen del for hver av dem.</p>
+  <p class="status" id="status" role="status"></p>
+  <div class="rad" id="kurser" role="group" aria-label="Velg kurs"></div>
+  <h3 id="tittel"></h3>
+  <div class="rad" id="ting" role="group" aria-label="Slå apparater av og på"></div>
+  <div class="rad"><button id="pa" class="sterk"></button><button id="test">Test</button></div>
+  <h3>Inni vernet</h3>
+  <svg id="inni" viewBox="0 0 460 210" role="img" aria-label="Tre deler: bimetall mot overlast, spole mot kortslutning og ring mot jordfeil"></svg>
+  <p id="nar" style="margin:14px 0 -8px;font-weight:700"></p>
+  <dl><dt>Strøm ut på kursen</dt><dd id="ut"></dd><dt>Strøm tilbake</dt><dd id="tilbake"></dd><dt>Forskjellen</dt><dd id="diff"></dd></dl>
+  <h3>Lag en feil</h3>
+  <p>Feilen havner på kursen du har valgt.</p>
+  <div class="rad" id="feil"><button data-f="kort" aria-pressed="false">Kortslutning</button><button data-f="jord" aria-pressed="false">Jordfeil</button></div>
+  <h3>Oppgaver</h3>
+  <details><summary>Slå på alt på kjøkkenet. Hvorfor går det litt tid før vernet slår ut?</summary><p>Ved overlast må et bimetall bli varmt og bøye seg. En litt for stor strøm bruker lang tid på det. Ledningene tåler det en stund, men ikke for alltid.</p></details>
+  <details><summary>Regn ut: Hvor mange watt tåler en kurs på 16 A?</summary><p>P = U · I = 230 V · 16 A = 3680 W. Vannkoker, kokeplate og brødrister trekker 5200 W til sammen.</p></details>
+  <details><summary>Hvorfor slår jordfeil ut når strømmen er så liten?</summary><p>Vernet sammenligner strømmen ut med strømmen tilbake. Mangler det 30 mA, går strømmen en annen vei, kanskje gjennom et menneske. Derfor må den brytes raskt.</p></details>
+  <details><summary>Hva er forenklet?</summary><p>Bimetallet går mye fortere her. I virkeligheten kan en liten overlast ta fra minutter til over en time. Hovedsikring og overspenningsvern reagerer ikke i denne modellen, og kortslutningsstrømmen på 400 A er bare et eksempel.</p></details>
+  <p class="advarsel"><strong>Modellen viser hvordan det virker, ikke hvordan man kobler.</strong> Bare registrerte elektrovirksomheter kan gjøre arbeid i sikringsskapet. Slår vernet ut igjen med en gang, skal du la det stå av og ringe elektriker.</p>
+</aside>
+<script type="module" src="main.js"></script></body></html>

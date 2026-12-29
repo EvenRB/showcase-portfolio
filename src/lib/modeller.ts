@@ -1,12 +1,12 @@
 // Data til «Hvordan virker det?» (/hvordan/). Én linje per modell.
-export type SalId = 'kroppen' | 'cellen' | 'maskiner' | 'jorda';
-export type KildeId = 'illustrate' | 'egen' | 'celle' | 'kropp' | 'elementa' | 'vann' | 'sol' | 'hermes' | 'morphix';
+export type SalId = 'kroppen' | 'cellen' | 'maskiner' | 'elektro' | 'jorda';
+export type KildeId = 'illustrate' | 'egen' | 'egen3' | 'celle' | 'kropp' | 'elementa' | 'vann' | 'sol' | 'hermes' | 'morphix';
 
 export interface Sal { id: SalId; navn: string; tekst: string; bilde: string }
 export interface Kilde { laget: string; navn: string; url: string; lisens: string; lisensUrl?: string; note?: string }
 export interface Modell {
   slug: string; sal: SalId; bilde: string; navn: string; sporsmal: string;
-  bredde: number; hoyde: number; src: string; kilde: KildeId; norsk: boolean; tips?: string;
+  bredde: number; hoyde: number; src: string; kilde: KildeId; norsk: boolean; tips?: string; sokeord?: string;
 }
 export interface Stopp { slug: string; navn: string; hvorfor: string; hoyde: number }
 export interface Sti { navn: string; tekst: string; stopp: Stopp[] }
@@ -17,12 +17,14 @@ export const SALER: Sal[] = [
   { id: 'kroppen', navn: 'Kroppen', tekst: 'Slå, puste, se og bøye', bilde: 'heart.webp' },
   { id: 'cellen', navn: 'Cellen', tekst: 'Så smått at du trenger mikroskop', bilde: 'celle-plant-cell.webp' },
   { id: 'maskiner', navn: 'Maskiner', tekst: 'Motorer, låser og kjøkkenting', bilde: 'petrol-engine.webp' },
+  { id: 'elektro', navn: 'Elektro og prosess', tekst: 'Styring, strøm og vern', bilde: 'tank-pls.webp' },
   { id: 'jorda', navn: 'Jorda', tekst: 'Vind, vann, planter og planeter', bilde: 'vindturbin.webp' },
 ];
 
 export const KILDER: Record<KildeId, Kilde> = {
   illustrate: { laget: 'Bora (boraiks)', navn: 'illustrate', url: 'https://github.com/boraiks/illustrate', lisens: 'MIT', lisensUrl: `${LOKAL}/illustrate/LICENSE` },
   egen: { laget: 'Even R Brekne med Claude', navn: 'illustrate av Bora (boraiks)', url: 'https://github.com/boraiks/illustrate', lisens: 'MIT', lisensUrl: `${LOKAL}/illustrate/LICENSE`, note: 'Bygget med verktøyet illustrate.' },
+  egen3: { laget: 'Even R Brekne med Claude', navn: 'Kildekoden', url: 'https://github.com/EvenRB/showcase-portfolio/tree/main/hvordan/egne', lisens: 'three.js er MIT', lisensUrl: 'https://github.com/mrdoob/three.js/blob/dev/LICENSE', note: 'Bygget med three.js.' },
   celle: { laget: 'GordenSun og flere', navn: 'LearningCell', url: 'https://github.com/GordenSun/LearningCell', lisens: 'kilder og vilkår', lisensUrl: 'https://github.com/EvenRB/celle-lab/blob/main/CREDITS.md', note: 'Oversatt og utvidet av Even R Brekne. Noen modeller er fra NIH 3D.' },
   kropp: { laget: 'anaba5is og bidragsyterne', navn: 'Anatomy Studio', url: 'https://github.com/anaba5is/anatomy-studio', lisens: 'MIT, modellene CC BY og CC BY-SA', lisensUrl: '/anatomi/ATTRIBUTION.md', note: 'Oversatt av Even R Brekne. Bygger på Human Atlas av slorksmo.' },
   elementa: { laget: 'ecyrbe', navn: 'Elementa', url: 'https://github.com/ecyrbe/periodic-table', lisens: 'MIT', lisensUrl: `${LOKAL}/grunnstoffer/LICENSE`, note: 'Tekstene om grunnstoffene er fra Wikipedia (CC BY-SA 4.0). Bildene og flaggene er tatt ut.' },
@@ -85,6 +87,8 @@ export const MODELLER: Modell[] = [
     ['vannpumpe', 'water-pump', 'Vannpumpe', 'Hvordan flytter en pumpe vann?', 360, 230],
     ['kanalvifte', 'ducted-fan', 'Kanalvifte', 'Hvordan virker en kanalvifte?', 300, 220],
   ]),
+  { slug: 'tank-pls', sal: 'elektro', bilde: 'tank-pls.webp', navn: 'Tank med PLS', sporsmal: 'Hvordan styrer en PLS en tank?', bredde: 560, hoyde: 380, src: `${LOKAL}/tank-pls/index.html`, kilde: 'egen3', norsk: true, sokeord: 'styring automasjon ladder kjemi prosess nivå pumpe ventil' },
+  { slug: 'sikringsskap', sal: 'elektro', bilde: 'stromskap.webp', navn: 'Sikringsskap', sporsmal: 'Hvorfor går sikringen?', bredde: 480, hoyde: 380, src: `${LOKAL}/stromskap/index.html`, kilde: 'egen3', norsk: true, sokeord: 'strømskap jordfeil kortslutning overlast vern elektro' },
   { slug: 'vindturbin', sal: 'jorda', bilde: 'vindturbin.webp', navn: 'Vindturbin', sporsmal: 'Hvordan blir vind til strøm?', bredde: 400, hoyde: 380, src: `${LOKAL}/vindturbin.html`, kilde: 'egen', norsk: true },
   { slug: 'vannets-kretslop', sal: 'jorda', bilde: 'vannets-kretslop.webp', navn: 'Vannets kretsløp', sporsmal: 'Hvor blir det av vannet når det har regnet?', bredde: 540, hoyde: 300, src: `${LOKAL}/vannets-kretslop/index.html`, kilde: 'vann', norsk: false },
   { slug: 'solsystemet', sal: 'jorda', bilde: 'solsystemet.webp', navn: 'Solsystemet', sporsmal: 'Hvordan beveger planetene seg?', bredde: 300, hoyde: 230, src: `${LOKAL}/solsystemet/index.html`, kilde: 'sol', norsk: false },

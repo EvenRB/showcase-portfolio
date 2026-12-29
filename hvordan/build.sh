@@ -23,6 +23,9 @@ cp "$work"/illustrate/examples/*.html "$work/illustrate/LICENSE" "$out/illustrat
 # Egen modell, bygget med illustrate
 cp "$here/vindturbin/vindturbin.html" "$out/vindturbin.html"
 
+# Egne modeller i three.js (tank med PLS, sikringsskap)
+bash "$here/egne/build.sh" "$out"
+
 # 3D Water Cycle (MIT, Grups666)
 hent vann Grups666/3D-water-cycle aaf4930e55c1e63e068ddc59ba819b630bf68be8
 mkdir -p "$out/vannets-kretslop"

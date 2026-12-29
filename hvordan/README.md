@@ -6,6 +6,8 @@ Siden ligger på <https://evenrb.vercel.app/hvordan/>.
 - `src/pages/hvordan/`: forsiden og én side per modell
 - `build.sh`: henter andres prosjekter i låste versjoner og bygger dem
 - `patch.mjs`: endringene våre i dem
+- `FAGPLAN.md`: hva vi har, hva som mangler, og kø
+- `egne/`: egne modeller i three.js. Test logikken med `cd egne && npm test`
 - `vindturbin/`: egen modell, bygget med [illustrate](https://github.com/boraiks/illustrate) (MIT)
 
 ## Ny modell

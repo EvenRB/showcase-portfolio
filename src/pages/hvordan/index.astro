@@ -6,12 +6,12 @@ const bilde = (fil: string) => `/hvordan/bilder/${fil}`;
 const antall = MODELLER.length;
 const samlet = [...MODELLER].sort((a, b) => a.navn.localeCompare(b.navn, 'nb'));
 const sok = (m: (typeof MODELLER)[number]) =>
-  `${m.sporsmal} ${m.navn.replace('\u00ad', '')} ${SALER.find((s) => s.id === m.sal)?.navn}`.toLowerCase();
+  `${m.sporsmal} ${m.navn.replace('\u00ad', '')} ${SALER.find((s) => s.id === m.sal)?.navn} ${m.sokeord ?? ''}`.toLowerCase();
 const kilder = Object.keys(KILDER) as KildeId[];
 ---
 <HvordanLayout
   tittel="Hvordan virker det?"
-  beskrivelse="Interaktive 3D-modeller for ungdomsskolen og videregående: kroppen, cellen, maskiner og jorda."
+  beskrivelse="Interaktive 3D-modeller for ungdomsskolen og videregående: kroppen, cellen, maskiner, elektro og jorda."
 >
   <a class="hv-hopp" href="#finn">Hopp til modellene</a>
   <header class="hv-topp">
@@ -108,7 +108,7 @@ const kilder = Object.keys(KILDER) as KildeId[];
     <div class="hv-bredde">
       <div class="hv-bunnhode">
         <h2>Hvem har laget modellene?</h2>
-        <p>Nesten alle modellene er laget av andre, som har delt dem åpent. Even R Brekne har samlet dem her, oversatt noen og laget vindturbinen.</p>
+        <p>Nesten alle modellene er laget av andre, som har delt dem åpent. Even R Brekne har samlet dem her, oversatt noen og laget tre av dem med Claude.</p>
         <p>Siden har ingen innlogging og ingen sporing.</p>
         <p><a href="/">Til porteføljen</a></p>
       </div>
