@@ -119,7 +119,7 @@ const kilder = Object.keys(KILDER) as KildeId[];
           return (
             <li>
               <strong>{k.laget}</strong>
-              <span>{ting.length > 6 ? `${ting.length} modeller i Kroppen og Maskiner` : ting.join(', ')}</span>
+              <span>{ting.length > 7 ? `${ting.length} modeller i Kroppen og Maskiner` : ting.join(', ')}</span>
               <span class="hv-lenker"><a href={k.url}>{k.navn}</a><a href={k.lisensUrl}>Lisens: {k.lisens}</a></span>
               {k.note && <span class="hv-note">{k.note}</span>}
             </li>
