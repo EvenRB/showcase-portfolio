@@ -9,5 +9,5 @@ for m in "$@"; do
   mkdir -p "$ut/$m"
   npx esbuild "$m/main.js" --bundle --minify --format=esm --target=es2020 --legal-comments=eof --outfile="$ut/$m/main.js" --log-level=warning
   node side.mjs "$m/side.html" "$ut/$m/index.html"
-  cp felles.css node_modules/@fontsource-variable/gabarito/files/gabarito-latin-wght-normal.woff2 "$ut/$m/"
+  cp LICENSE-illustrate.txt felles.css node_modules/@fontsource-variable/gabarito/files/gabarito-latin-wght-normal.woff2 "$ut/$m/"
 done

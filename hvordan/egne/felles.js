@@ -39,7 +39,7 @@ export function ror(punkter, r, farge, { strek = true, mat, rund = 0.25 } = {}) 
   return m;
 }
 
-export function lagScene({ kamera, mal, minAvstand = 5, maksAvstand = 18, bredde = 9, hoyde = 6 }) {
+export function lagScene({ kamera, mal, minAvstand = 5, maksAvstand = 18, bredde = 9, hoyde = 6, stil }) {
   const el = document.getElementById('scene');
   let renderer;
   try { renderer = new THREE.WebGLRenderer({ antialias: true }); } catch {
@@ -48,19 +48,20 @@ export function lagScene({ kamera, mal, minAvstand = 5, maksAvstand = 18, bredde
   }
   el.prepend(renderer.domElement);
   renderer.domElement.setAttribute('aria-hidden', 'true');
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setPixelRatio(stil ? Math.min(2, Math.max(1.5, devicePixelRatio)) : Math.min(devicePixelRatio, 2));
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0xcdbdff);
   scene.add(new THREE.HemisphereLight(0xffffff, 0xcfc4ff, 1.9));
   const sol = new THREE.DirectionalLight(0xffffff, 2.2); sol.position.set(-4, 8, 7); scene.add(sol);
   const gulv = new THREE.Mesh(new THREE.PlaneGeometry(80, 30), new THREE.MeshBasicMaterial({ color: 0xa892f2 }));
   gulv.rotation.x = -Math.PI / 2; gulv.position.z = 11.5; scene.add(gulv);
+  if (stil) { scene.background.set(0xffffff); scene.remove(gulv); }
   const cam = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
   const c = new OrbitControls(cam, renderer.domElement);
   c.target.set(...mal); c.enablePan = false; c.enableDamping = true;
   c.minDistance = minAvstand; c.maxPolarAngle = 1.6; c.minPolarAngle = 0.7; c.minAzimuthAngle = -1.15; c.maxAzimuthAngle = 1.15;
   const retning = new THREE.Vector3(...kamera).sub(c.target).normalize();
-  const merker = [];
+  const merker = [], tegnScene = stil ? stil(renderer) : (a, b) => renderer.render(a, b);
   let rort = false; c.addEventListener('start', () => { rort = true; });
   const tilpass = () => {
     const w = el.clientWidth, h = el.clientHeight;
@@ -82,7 +83,7 @@ export function lagScene({ kamera, mal, minAvstand = 5, maksAvstand = 18, bredde
       merker.push([s, new THREE.Vector3(...pos)]); return s;
     },
     tegn() {
-      c.update(); renderer.render(scene, cam);
+      c.update(); tegnScene(scene, cam);
       for (const [s, p] of merker) {
         v.copy(p).project(cam);
         const h = s.offsetWidth / 2 + 4, x = Math.min(el.clientWidth - h, Math.max(h, ((v.x + 1) / 2) * el.clientWidth)); // hold merket innenfor bildet
