@@ -1,5 +1,7 @@
 // Tank med PLS-styring. Laget av Even R Brekne med Claude.
-import { THREE, boks, syl, form, ror, lagScene, kjor } from '../felles.js';
+import { THREE, lagScene, kjor } from '../felles.js';
+import { malt, klart, glass, lagBlekk, snittY, skygge } from '../stil.js';
+import { nett, gruppe, rund, syl, slange, ror, kopier, flens, ventil, girmotor, pumpe, nivabryter, tank, vann, skap, skinne, strom } from '../deler.js';
 import { lagAnlegg, steg, LAV, HOY, RORETID } from './logikk.js';
 
 const $ = (id) => document.getElementById(id);
@@ -61,88 +63,65 @@ const oppdater = []; // funksjoner som farger diagrammet
 }
 
 /* ---------- 3D ---------- */
-const VANN = 0x2f9be0, STAL = 0xd5dbe6, RAD = 1.35, BUNN = 1.25, H = 2.9;
-const s = lagScene({ kamera: [2.5, 4.6, 14], mal: [0, 2.75, 0], bredde: 10.4, hoyde: 7.4 });
+const RAD = 1.35, BUNN = 1.55, H = 2.75;
+const s = lagScene({ kamera: [2.6, 6.0, 14], mal: [0.1, 3.15, 0], bredde: 10.8, hoyde: 7.4, stil: (r) => lagBlekk(r, 4.5) });
 let tegn3d = () => {};
 if (s) {
-  const glass = new THREE.MeshPhongMaterial({ color: 0xffffff, transparent: true, opacity: 0.2, shininess: 120, depthWrite: false, side: THREE.DoubleSide });
-  const kar = boks(4.4, 0.3, 3.4, 0x6f7f9c, { pos: [0, 0.15, 0] });
-  const sol = new THREE.Mesh(new THREE.CircleGeometry(1.95, 48), new THREE.MeshBasicMaterial({ color: VANN, transparent: true, opacity: 0.85 }));
-  sol.rotation.x = -Math.PI / 2; sol.position.y = 0.32;
-  s.legg(kar, sol);
-  for (const [x, z] of [[-1, -0.8], [1, -0.8], [-1, 0.8], [1, 0.8]]) s.legg(syl(0.09, 0.09, 1, 0x8b97ad, { pos: [x, 0.75, z] }));
-  s.legg(syl(RAD + 0.1, RAD + 0.1, 0.16, STAL, { pos: [0, BUNN - 0.04, 0] }), syl(RAD + 0.1, RAD + 0.1, 0.16, STAL, { pos: [0, BUNN + H + 0.12, 0] }));
-  const vann = new THREE.Mesh(new THREE.CylinderGeometry(RAD - 0.05, RAD - 0.05, 1, 48), new THREE.MeshLambertMaterial({ color: VANN, transparent: true, opacity: 0.72, depthWrite: false }));
-  const flate = new THREE.Mesh(new THREE.CircleGeometry(RAD - 0.05, 48), new THREE.MeshBasicMaterial({ color: 0x8fd0f7, transparent: true, opacity: 0.9 }));
-  flate.rotation.x = -Math.PI / 2; vann.renderOrder = 1; flate.renderOrder = 2;
-  const vegg = new THREE.Mesh(new THREE.CylinderGeometry(RAD, RAD, H, 48, 1, true), glass); vegg.position.y = BUNN + H / 2 + 0.04; vegg.renderOrder = 3;
-  s.legg(vann, flate, vegg);
-  // rørverk
-  const rorverk = new THREE.Group();
-  rorverk.add(syl(0.06, 0.06, 2.6, 0x8b97ad, { pos: [0, BUNN + 1.85, 0] }));
-  for (const r of [0, 1, 2]) { const b = boks(0.75, 0.26, 0.05, 0xf0a63a, { pos: [Math.cos(r * 2.094) * 0.42, BUNN + 0.65, -Math.sin(r * 2.094) * 0.42], rot: [0.5, r * 2.094, 0, 'YXZ'] }); b.rotation.order = 'YXZ'; rorverk.add(b); }
-  s.legg(rorverk, syl(0.36, 0.36, 0.7, 0xf0a63a, { pos: [0, BUNN + H + 0.55, 0] }), syl(0.44, 0.44, 0.12, 0x8b97ad, { pos: [0, BUNN + H + 0.24, 0] }));
-  // rør med synlig vann
-  const klar = new THREE.MeshPhongMaterial({ color: 0xffffff, transparent: true, opacity: 0.35, depthWrite: false });
-  const stripe = () => { const c = document.createElement('canvas'); c.width = 64; c.height = 4; const g = c.getContext('2d'); g.fillStyle = '#2f9be0'; g.fillRect(0, 0, 64, 4); g.fillStyle = '#a9dcfb'; g.fillRect(0, 0, 20, 4); const t = new THREE.CanvasTexture(c); t.wrapS = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; return t; };
-  const lagRor = (p, rep) => {
-    const t = stripe(); t.repeat.x = rep;
-    const inni = ror(p, 0.1, 0, { strek: false, mat: new THREE.MeshBasicMaterial({ map: t }) });
-    s.legg(inni, ror(p, 0.16, 0, { mat: klar, strek: false })); return { inni, t };
-  };
-  const inn = lagRor([[-4.6, 4.95, 0], [-0.85, 4.95, 0], [-0.85, 4.2, 0]], 10);
-  const stral = syl(0.1, 0.1, 1, 0, { strek: false, mat: new THREE.MeshBasicMaterial({ color: 0x8fd0f7 }) }); stral.position.x = -0.85; s.legg(stral);
-  const utr = lagRor([[0, 1.2, 0], [0, 0.72, 0], [2.95, 0.72, 0]], 8), ut2 = lagRor([[3.15, 0.9, 0], [3.15, 2.1, 0], [4.7, 2.1, 0]], 7);
-  for (const [x, y, r] of [[-3.2, 4.95, 1], [-2.2, 4.95, 1], [-0.85, 4.32, 0]]) s.legg(syl(0.22, 0.22, 0.1, STAL, { pos: [x, y, 0], rot: [0, 0, r * Math.PI / 2] }));
-  // ventil
-  const vHode = boks(0.62, 0.5, 0.55, 0xe4372b, { pos: [-2.7, 5.75, 0] });
-  s.legg(form(new THREE.SphereGeometry(0.34, 32, 20), STAL, { pos: [-2.7, 4.95, 0] }), syl(0.07, 0.07, 0.6, 0x8b97ad, { pos: [-2.7, 5.35, 0] }), vHode);
-  const spak = boks(0.5, 0.09, 0.12, 0x14213d, { pos: [-2.7, 6.06, 0], strek: false }); s.legg(spak);
-  // pumpe
-  const pHus = syl(0.5, 0.5, 0.42, 0x3f7fd6, { pos: [3.1, 0.72, 0], rot: [Math.PI / 2, 0, 0] });
-  const hjul = new THREE.Group(); hjul.position.set(3.1, 0.72, 0.23);
-  for (const r of [0, 1, 2]) hjul.add(boks(0.7, 0.1, 0.05, 0xffffff, { rot: [0, 0, r * Math.PI / 3], strek: false }));
-  s.legg(pHus, hjul, syl(0.3, 0.3, 0.75, 0x3f7fd6, { pos: [3.1, 0.72, -0.6], rot: [Math.PI / 2, 0, 0] }), boks(0.9, 0.2, 1.4, 0x6f7f9c, { pos: [3.1, 0.1, -0.2] }));
+  const S = s.scene, kutt = snittY(-62, 58);
+  tank(S, { r: RAD, bunn: BUNN, h: H, snitt: kutt });
+  const v = vann(S, RAD - 0.02, BUNN);
+  for (const a of [2.2, 3.6, 5.0]) nett(rund(0.05, H - 0.5, 0.2, 0.01), 'stal', S, [Math.sin(a) * (RAD - 0.12), BUNN + H / 2, Math.cos(a) * (RAD - 0.12)], [0, a, 0]);
+  // røreverk
+  const TOPP = BUNN + H + 0.11; girmotor(S, [0.15, TOPP, 0], 0.95);
+  const rv = gruppe(S, [0.15, 0, 0]); nett(syl(0.055, 0.055, H + 0.1), 'krom', rv, [0, BUNN + H / 2 + 0.25, 0]);
+  for (const [y, k] of [[BUNN + 0.45, 1], [BUNN + 1.35, 0.8]]) { nett(syl(0.12, 0.12, 0.2), 'krom', rv, [0, y, 0]); for (let i = 0; i < 3; i++) { const b = gruppe(rv, [0, y, 0], [0, (i * 2 * Math.PI) / 3, 0]); nett(rund(0.62 * k, 0.24, 0.035, 0.015), 'krom', b, [0.4 * k, 0, 0], [0.75, 0, 0]); } }
+  // innløp: rør, ventil og stråle
+  const YI = TOPP + 0.95, stalror = malt('stal'), siktglass = glass(), blaavann = klart('#5fb2ea', 0.75, 0);
+  ror([[-5, YI, 0], [-3.35, YI, 0]], 0.17, stalror, S); const inn = ventil(S, [-2.9, YI, 0]); const innRor = ror([[-2.4, YI, 0], [-0.85, YI, 0], [-0.85, TOPP - 0.25, 0]], 0.17, siktglass, S, 0.35); flens(S, [-0.85, TOPP + 0.12, 0], null, 0.32); flens(S, [-5, YI, 0], [0, 0, Math.PI / 2], 0.33);
+  const innVann = nett(new THREE.TubeGeometry(innRor.userData.sti, 60, 0.12, 14), blaavann, S), stral = nett(syl(0.12, 0.09, 1, 20), blaavann, S), boblerInn = strom(S, innRor.userData.sti, 7, 0.035, klart('#ffffff', 0.95, 0));
+  // utløp: fra bunnen til pumpa og opp
+  const PX = 3.05, PZ = 0.15; ror([[0, BUNN - 0.3, 0], [0, 0.62, 0], [1.9, 0.62, 0.05]], 0.16, stalror, S, 0.4); flens(S, [0, BUNN - 0.5, 0], null, 0.3); ror([[1.9, 0.62, 0.05], [2.45, 0.62, 0.05]], 0.16, siktglass, S); flens(S, [1.85, 0.62, 0.05], [0, 0, Math.PI / 2], 0.31);
+  const p = pumpe(S, [PX, 0.84, PZ]), ut = ror([[PX + 0.42, 1.15, PZ], [PX + 0.42, 2.75, PZ], [4.9, 2.75, PZ]], 0.16, siktglass, S, 0.35), utVann = nett(new THREE.TubeGeometry(ut.userData.sti, 60, 0.115, 14), blaavann, S), boblerUt = strom(S, ut.userData.sti, 7, 0.035, klart('#ffffff', 0.95, 0)); flens(S, [PX + 0.42, 1.42, PZ], null, 0.31); flens(S, [4.75, 2.75, PZ], [0, 0, Math.PI / 2], 0.31);
+  nett(syl(0.16, 0.16, 0.4), blaavann, S, [2.18, 0.62, 0.05], [0, 0, Math.PI / 2]);
+  // oppsamlingskar
+  for (const [x, z, b, d] of [[0, 1.75, 3.9, 0.12], [0, -1.75, 3.9, 0.12], [-1.9, 0, 0.12, 3.6], [1.9, 0, 0.12, 3.6]]) nett(rund(b, 0.34, d, 0.03), 'graa', S, [x, 0.17, z]); nett(rund(3.8, 0.04, 3.5, 0.01), 'graa', S, [0, 0.02, 0]);
+  const sol = nett(rund(3.66, 1, 3.38, 0.01), klart('#5fb2ea', 0.7, 0), S), rennes = [-0.9, 0.2, 1.05].map((a) => nett(syl(0.05, 0.035, H - 0.1, 12), blaavann, S, [Math.sin(a) * (RAD + 0.12), BUNN + H / 2, Math.cos(a) * (RAD + 0.12)]));
   // følere
-  const foler = (y) => {
-    const l = form(new THREE.SphereGeometry(0.1, 20, 14), 0x9aa3b5, { pos: [2.06, y, 0.17] });
-    s.legg(syl(0.12, 0.12, 0.5, STAL, { pos: [1.45, y, 0], rot: [0, 0, Math.PI / 2] }), boks(0.5, 0.36, 0.36, 0x14213d, { pos: [1.9, y, 0], strek: false }), l);
-    return l;
-  };
-  const yN = (n) => BUNN + 0.05 + n * H * 0.97;
-  const fH = foler(yN(HOY)), fL = foler(yN(LAV));
-  // PLS med ledninger
-  s.legg(boks(1.75, 1.35, 0.5, 0xf3f5fa, { pos: [-3.7, 2.1, 0] }), boks(1.75, 0.3, 0.54, 0x14213d, { pos: [-3.7, 2.65, 0], strek: false }), boks(0.2, 1.5, 0.2, 0x8b97ad, { pos: [-3.7, 0.72, -0.05] }));
-  const lys = (rad, i) => { const m = new THREE.Mesh(new THREE.CircleGeometry(0.07, 20), new THREE.MeshBasicMaterial()); m.position.set(-4.35 + i * 0.32, rad ? 1.72 : 2.24, 0.26); s.legg(m); return m; };
-  const innLys = [0, 1, 2, 3].map((i) => lys(0, i)), utLys = [0, 1, 2].map((i) => lys(1, i));
-  const kabel = (p) => { const m = ror(p, 0.035, 0, { strek: false, mat: new THREE.MeshBasicMaterial({ color: 0x14213d }) }); s.legg(m); return m; };
+  const yN = (n) => BUNN + n * (H - 0.12), lH = nivabryter(S, [RAD + 0.32, yN(HOY), 0.35]), lL = nivabryter(S, [RAD + 0.32, yN(LAV), 0.35]);
+  // styreskap med PLS på skinne
+  const SX = -3.75, SY = 2.35, K = skap(S, [SX, SY, 0.2], 2.1, 2.5, 0.75); nett(rund(1.9, 2.3, 0.03, 0.01), 'aluminium', K, [0, 0, -0.3]); skinne(K, 0.45, 1.85, -0.25); skinne(K, -0.62, 1.85, -0.25);
+  const led = (x, y, z = 0.215) => { const q = malt('graa'); nett(syl(0.034, 0.034, 0.03, 16), q, K, [x, y, z], [Math.PI / 2, 0, 0]); return q; };
+  nett(rund(0.62, 1.05, 0.42, 0.04), 'graa', K, [-0.55, 0.45, 0]); nett(rund(0.52, 0.3, 0.03, 0.01), 'svart', K, [-0.55, 0.7, 0.21]); nett(rund(0.42, 0.1, 0.03, 0.01), 'groenn', K, [-0.55, 0.32, 0.21]); nett(rund(0.24, 0.16, 0.04, 0.01), 'svart', K, [-0.55, 0.1, 0.21]);
+  for (const x of [0.02, 0.5]) { nett(rund(0.42, 1.05, 0.42, 0.04), 'graa', K, [x, 0.45, 0]); kopier(rund(0.07, 0.09, 0.05, 0.01), 'svart', 8, (o, i) => o.position.set(x - 0.09 + (i % 2) * 0.18, 0.06 + Math.floor(i / 2) * 0.11, 0.21), K); }
+  const innLys = [0, 1, 2, 3].map((i) => led(0.02, 0.88 - i * 0.1)), utLys = [0, 1, 2].map((i) => led(0.5, 0.88 - i * 0.1));
+  kopier(rund(0.09, 0.42, 0.3, 0.015), 'graa', 12, (o, i) => o.position.set(-0.6 + i * 0.105, -0.62, -0.05), K); kopier(syl(0.026, 0.026, 0.02, 10), 'messing', 24, (o, i) => { o.position.set(-0.6 + (i % 12) * 0.105, -0.52 - Math.floor(i / 12) * 0.2, 0.108); o.rotation.x = Math.PI / 2; }, K);
+  nett(rund(1.8, 0.14, 0.2, 0.02), 'graa', K, [0, -0.2, -0.16]); for (const x of [-0.75, 0.75]) nett(rund(0.16, 1.15, 0.16, 0.03), 'graa', S, [SX + x, 0.58, 0]); nett(rund(2, 0.08, 0.7, 0.02), 'graa', S, [SX, 0.04, 0]);
+  const knapp = (x, r) => { nett(syl(0.13, 0.13, 0.06), 'krom', K, [x, -1.03, 0.36], [Math.PI / 2, 0, 0]); return nett(syl(0.095, 0.095, 0.09), r, K, [x, -1.03, 0.4], [Math.PI / 2, 0, 0]); }; nett(rund(1.96, 0.36, 0.06, 0.02), 'hvit', K, [0, -1.03, 0.33]); const kStart = knapp(-0.35, 'hvit'), kStopp = knapp(0.35, 'svart');
+  // kabler
+  const kabel = (pk) => { const q = malt('gummi'); slange(pk, 0.045, q, S, 90); return q; }, xs = SX + 1.05;
   const kab = {
-    VENTIL: kabel([[-3.4, 2.75, -0.1], [-3.4, 5.75, -0.1], [-2.9, 5.75, -0.1]]),
-    RORVERK: kabel([[-3.1, 2.75, -0.2], [-3.1, 4.45, -0.5], [-1.6, 4.55, -0.5], [-0.3, 4.75, -0.3]]),
-    PUMPE: kabel([[-3, 1.6, -0.2], [-2.5, 1.6, -0.6], [-2.5, 0.42, -1.9], [3.1, 0.42, -1.9], [3.1, 0.6, -0.8]]),
-    HOY: kabel([[-2.9, 2.35, -0.2], [-2.3, 2.35, -1.7], [2.35, 3.2, -1.7], [2.35, yN(HOY), 0], [2.1, yN(HOY), 0]]),
-    LAV: kabel([[-2.9, 2.1, -0.2], [-2.2, 2.1, -1.7], [2.45, 1.9, -1.7], [2.45, yN(LAV), 0], [2.1, yN(LAV), 0]]),
+    VENTIL: kabel([[SX + 0.5, SY + 1.25, 0.1], [SX + 0.55, SY + 2, 0], [-3.1, YI + 0.55, -0.5], [-2.55, YI + 0.95, -0.15], [-2.5, YI + 0.9, 0]]),
+    RORVERK: kabel([[SX + 0.3, SY + 1.25, 0], [SX + 0.6, SY + 1.7, -0.7], [-1.7, TOPP + 0.35, -1], [-0.3, TOPP + 0.9, -0.55], [0.1, TOPP + 0.95, -0.3]]),
+    PUMPE: kabel([[xs, SY - 0.9, 0], [xs + 0.4, 0.5, -0.8], [-1.6, 0.08, -2.15], [1.6, 0.08, -2.2], [2.8, 0.5, -1.8], [PX, 1.35, -0.95]]),
+    HOY: kabel([[xs, SY + 0.3, -0.1], [-2.2, SY + 0.5, -1.4], [0, yN(HOY) - 0.6, -1.95], [1.9, yN(HOY) - 0.2, -1.3], [2.5, yN(HOY), 0.1], [RAD + 0.88, yN(HOY), 0.35]]),
+    LAV: kabel([[xs, SY, -0.1], [-2.2, SY - 0.1, -1.4], [0, yN(LAV) + 0.1, -1.95], [1.9, yN(LAV) + 0.15, -1.3], [2.5, yN(LAV) + 0.02, 0.1], [RAD + 0.88, yN(LAV), 0.35]]),
   };
-  const M = { VENTIL: s.merke('Ventil', [-2.0, 5.9, 0]), RORVERK: s.merke('Rørverk', [0.95, 4.95, 0]), PUMPE: s.merke('Pumpe', [3.1, 1.45, 0.4]), HOY: s.merke('HØY', [2.75, yN(HOY) + 0.02, 0]), LAV: s.merke('LAV', [2.8, yN(LAV) + 0.2, 0]) };
-  s.merke('PLS', [-3.7, 2.66, 0.35]);
-  const pa = new THREE.Color(0x17b26a), av = new THREE.Color(0xb9c0cf), rod = new THREE.Color(0xe4372b), ink = new THREE.Color(0x14213d);
-  let spakV = 0;
+  S.add(skygge(13.5, 7)); S.children.at(-1).position.set(0, 0.004, -0.2);
+  const M = { VENTIL: s.merke('Ventil', [-2.9, YI + 1.75, 0]), RORVERK: s.merke('Rørverk', [1.05, TOPP + 1.15, 0]), PUMPE: s.merke('Pumpe', [PX, 0.02, 0.75]), HOY: s.merke('HØY', [2.75, yN(HOY) + 0.28, 0.35]), LAV: s.merke('LAV', [2.75, yN(LAV) + 0.28, 0.35]) };
+  s.merke('PLS', [SX, SY + 1.5, 0.4]);
+  const GR = '#35d07f'; let aapen = 0, tid = 0;
   tegn3d = (dt) => {
-    const { m } = a, pumper = m.PUMPE && a.feil !== 'pumpe' && a.niva > 0;
-    const h = Math.max(0.001, a.niva * H * 0.97);
-    vann.scale.y = h; vann.position.y = BUNN + 0.05 + h / 2; flate.position.y = BUNN + 0.06 + h; vann.visible = flate.visible = a.niva > 0.003;
-    flate.rotation.z += dt;
-    sol.visible = a.sol > 0.01; sol.scale.setScalar(Math.sqrt(a.sol) * 0.85 + 0.05);
-    inn.inni.visible = stral.visible = m.VENTIL; inn.t.offset.x -= dt * 1.6;
-    const topp = 4.25, bunn = flate.position.y; stral.scale.y = Math.max(0.01, topp - bunn); stral.position.y = (topp + bunn) / 2;
-    utr.inni.visible = a.niva > 0.003; if (pumper) { utr.t.offset.x -= dt * 1.6; ut2.t.offset.x -= dt * 1.6; } ut2.inni.visible = pumper;
-    if (m.RORVERK) rorverk.rotation.y += dt * 7;
-    if (m.PUMPE && a.feil !== 'pumpe') hjul.rotation.z -= dt * 11;
-    spakV += ((m.VENTIL ? 0 : Math.PI / 2) - spakV) * Math.min(1, dt * 9); spak.rotation.y = spakV;
-    fH.material.color.copy(m.HOY ? pa : a.feil === 'hoy' ? rod : av); fL.material.color.copy(m.LAV ? pa : av);
-    ['START', 'STOPP', 'LAV', 'HOY'].forEach((n, i) => innLys[i].material.color.copy(m[n] ? pa : av));
-    ['VENTIL', 'RORVERK', 'PUMPE'].forEach((n, i) => utLys[i].material.color.copy(m[n] ? pa : av));
-    for (const n in kab) { kab[n].material.color.copy(m[n] ? pa : ink); M[n].classList.toggle('paa', m[n]); }
+    const { m } = a, pumper = m.PUMPE && a.feil !== 'pumpe' && a.niva > 0; tid += dt;
+    const h = a.niva * (H - 0.12); v.sett(h, dt * (m.RORVERK ? 4 : 1));
+    sol.visible = a.sol > 0.01; sol.scale.y = Math.max(0.01, a.sol * 0.26); sol.position.y = 0.04 + sol.scale.y / 2; rennes.forEach((q) => { q.visible = a.niva >= 1 && m.VENTIL; });
+    innVann.visible = stral.visible = m.VENTIL; boblerInn(m.VENTIL, 0.5, dt); const t0 = TOPP - 0.3, t1 = BUNN + h; stral.scale.y = Math.max(0.01, t0 - t1); stral.position.set(-0.85, (t0 + t1) / 2, 0); if (t0 - t1 < 0.02) stral.visible = false;
+    utVann.visible = pumper; boblerUt(pumper, 0.5, dt); p.vann.visible = a.niva > 0.003;
+    if (m.RORVERK) rv.rotation.y += dt * 7; if (m.PUMPE && a.feil !== 'pumpe') p.hjul.rotation.z -= dt * 11;
+    aapen += ((m.VENTIL ? 1 : 0) - aapen) * Math.min(1, dt * 8); inn.sett(aapen);
+    lH.glo(m.HOY || a.feil === 'hoy' ? 1 : 0, a.feil === 'hoy' ? '#ff5a45' : GR); lL.glo(m.LAV ? 1 : 0, GR);
+    ['START', 'STOPP', 'LAV', 'HOY'].forEach((n, i) => innLys[i].glo(m[n] ? 1 : 0, GR)); ['VENTIL', 'RORVERK', 'PUMPE'].forEach((n, i) => utLys[i].glo(m[n] ? 1 : 0, GR));
+    kStart.position.z = a.start ? 0.36 : 0.4; kStopp.position.z = a.stopp ? 0.36 : 0.4;
+    for (const n in kab) { kab[n].glo(m[n] ? 0.9 : 0, GR); M[n].classList.toggle('paa', m[n]); }
     M.HOY.classList.toggle('varsel', a.feil === 'hoy'); M.PUMPE.classList.toggle('varsel', a.feil === 'pumpe' && m.PUMPE);
     s.tegn();
   };

@@ -1,44 +1,55 @@
 // PID-regulering av temperaturen i en tank. Laget av Even R Brekne med Claude.
-import { THREE, boks, syl, form, ror, lagScene, kjor, skyver, lagStatus, norsk, trykk, graf, skilt } from '../felles.js';
+import { THREE, lagScene, kjor, skyver, lagStatus, norsk, trykk, graf } from '../felles.js';
+import { malt, klart, lagBlekk, snittY, skygge } from '../stil.js';
+import { nett, gruppe, rund, syl, kule, dreid, slange, ror, kopier, flens, ventil, girmotor, tank, vann, skap, tavle } from '../deler.js';
 import { lagSloyfe, steg, INNST } from './logikk.js';
 
 const $ = (id) => document.getElementById(id);
 let r = lagSloyfe(), logg = [];
-const s = lagScene({ kamera: [2, 4.4, 14], mal: [0.1, 2.35, 0], bredde: 9.4, hoyde: 6.2 });
+const s = lagScene({ kamera: [2.6, 5.6, 14], mal: [0.1, 2.75, 0], bredde: 10.4, hoyde: 6.9, stil: (q) => lagBlekk(q, 4.5) });
 let tegn3d = () => {};
 if (s) {
-  const R = 1.45, B = 0.9, H = 2.7, X = 0.4, STAL = 0xd5dbe6;
-  s.legg(syl(R + 0.12, R + 0.12, 0.18, STAL, { pos: [X, B - 0.08, 0] }));
-  for (const a of [0.6, 2.2, 4, 5.4]) s.legg(syl(0.09, 0.09, 0.85, 0x8b97ad, { pos: [X + Math.cos(a) * 1.15, 0.42, Math.sin(a) * 1.15] }));
-  const vann = new THREE.Mesh(new THREE.CylinderGeometry(R - 0.05, R - 0.05, H * 0.86, 48), new THREE.MeshLambertMaterial({ transparent: true, opacity: 0.72, depthWrite: false })); vann.position.set(X, B + H * 0.43, 0); vann.renderOrder = 1;
-  const flate = new THREE.Mesh(new THREE.CircleGeometry(R - 0.05, 48), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.9 })); flate.rotation.x = -Math.PI / 2; flate.position.set(X, B + H * 0.86 + 0.01, 0); flate.renderOrder = 2;
-  const vegg = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H, 48, 1, true), new THREE.MeshPhongMaterial({ color: 0xffffff, transparent: true, opacity: 0.2, side: THREE.DoubleSide, depthWrite: false })); vegg.position.set(X, B + H / 2, 0); vegg.renderOrder = 3;
-  s.legg(vann, flate, vegg, form(new THREE.TorusGeometry(R, 0.06, 12, 60), STAL, { pos: [X, B + H, 0], rot: [Math.PI / 2, 0, 0] }));
-  // varmeelement
-  const el = ror([[X - R - 0.45, B + 0.5, 0.25], [X + 0.7, B + 0.5, 0.25], [X + 0.7, B + 0.5, -0.35], [X - R - 0.45, B + 0.5, -0.35]], 0.09, 0, { strek: false, mat: new THREE.MeshBasicMaterial() }); s.legg(el, boks(0.4, 0.6, 1, 0x14213d, { pos: [X - R - 0.35, B + 0.5, -0.05], strek: false }));
-  // røreverk
-  const rv = new THREE.Group(); rv.position.x = X; rv.add(syl(0.05, 0.05, 2.2, 0x8b97ad, { pos: [0, B + 2.2, 0] })); for (const v of [0, 1, 2]) rv.add(boks(0.62, 0.2, 0.05, 0xf0a63a, { pos: [Math.cos(v * 2.094) * 0.34, B + 1.2, -Math.sin(v * 2.094) * 0.34], rot: [0.4, v * 2.094, 0] })); s.legg(rv, syl(0.3, 0.3, 0.55, 0xf0a63a, { pos: [X, B + 3.4, 0] }), boks(3.3, 0.12, 0.3, 0x8b97ad, { pos: [X, B + 3.06, 0] }));
-  // føler
-  const foler = new THREE.Group(); foler.add(syl(0.06, 0.06, 1.5, 0xf6f7fb), form(new THREE.SphereGeometry(0.11, 20, 14), 0xe4372b, { pos: [0, -0.75, 0] }), boks(0.32, 0.3, 0.32, 0x14213d, { pos: [0, 0.85, 0], strek: false })); s.legg(foler);
-  // kaldt vann
-  const inn = [ror([[X + 3.9, 4.3, 0], [X + 0.95, 4.3, 0], [X + 0.95, 3.75, 0]], 0.14, 0x3f7fd6)]; s.legg(...inn, form(new THREE.SphereGeometry(0.28, 24, 16), STAL, { pos: [X + 2.4, 4.3, 0] }));
-  const spak = boks(0.6, 0.1, 0.16, 0x3f7fd6, { pos: [X + 2.4, 4.68, 0] }), stral = syl(0.1, 0.1, 0.55, 0x9ed8f7, { pos: [X + 0.95, 3.48, 0], strek: false }); s.legg(spak, stral);
-  // regulatorskap med søyle for pådrag
-  s.legg(boks(1.7, 1.9, 0.45, 0xf3f5fa, { pos: [-3.5, 2.1, 0] }), boks(0.2, 1.3, 0.2, 0x8b97ad, { pos: [-3.5, 0.6, -0.05] }), boks(0.34, 1.3, 0.06, 0xc9d0dd, { pos: [-4.0, 2.05, 0.24], strek: false }));
-  const soyle = boks(0.3, 1, 0.06, 0xe4372b, { pos: [-4.0, 2, 0.28], strek: false }); s.legg(soyle);
-  const leds = [0x3f7fd6, 0xf0a63a, 0x17b26a].map((f, i) => { const b = boks(1, 0.16, 0.06, f, { pos: [-3.3, 2.55 - i * 0.45, 0.28], strek: false }); s.legg(b); const t = skilt(['P', 'I', 'D'][i], 0.3); t.position.set(-3.6, 2.72 - i * 0.45, 0.3); s.legg(t); return b; });
-  const kabel = (p, f) => { const m = ror(p, 0.04, 0, { strek: false, mat: new THREE.MeshBasicMaterial({ color: f }) }); s.legg(m); };
-  kabel([[-2.7, 1.6, 0], [-2.1, 1.6, 0], [-2.1, B + 0.5, 0], [X - R - 0.5, B + 0.5, 0]], 0xe4372b); kabel([[-3.5, 3.05, 0], [-3.5, 4.9, 0], [X - 0.75, 4.9, 0.6], [X - 0.75, 4.35, 0.6]], 0x14213d);
-  const mT = s.merke('', [X - 0.75, 0, 0.6]); s.merke('Regulator', [-3.5, 3.3, 0.3]); s.merke('Varmeelement', [X - R - 0.5, B - 0.1, 0.8], 'bred'); s.merke('Kaldt vann', [X + 3.1, 3.85, 0]); const mV = s.merke('Overtemperaturvern', [-3.5, 0.85, 0.4]);
-  const c = new THREE.Color(), kald = new THREE.Color(0x3f8fe0), varm = new THREE.Color(0xf0563a), graa = new THREE.Color(0x596175), gul = new THREE.Color(0xffb03a); let fy = 0;
+  const S = s.scene, R = 1.45, B = 1.35, H = 2.75, X = 0.55;
+  const T = gruppe(S, [X, 0, 0]); tank(T, { r: R, bunn: B, h: H, snitt: snittY(-62, 58, X) }); const v = vann(T, R - 0.02, B); v.sett(H * 0.84);
+  // isolasjon rundt den bakre delen
+  dreid([[R + 0.09, B + 0.12], [R + 0.27, B + 0.12], [R + 0.27, B + H - 0.2], [R + 0.09, B + H - 0.2]], malt('gul', { snitt: snittY(-78, 74, X), kutt: '#f3d991' }), T); dreid([[R + 0.27, B + 0.08], [R + 0.3, B + 0.08], [R + 0.3, B + H - 0.16], [R + 0.27, B + H - 0.16]], malt('aluminium', { snitt: snittY(-78, 74, X) }), T);
+  const TOPP = B + H + 0.11; girmotor(S, [X + 0.25, TOPP, 0], 0.9); const rv = gruppe(S, [X + 0.25, 0, 0]); nett(syl(0.055, 0.055, H - 0.2), 'krom', rv, [0, B + H / 2 + 0.35, 0]); nett(syl(0.12, 0.12, 0.2), 'krom', rv, [0, B + 1.35, 0]);
+  for (let i = 0; i < 3; i++) nett(rund(0.56, 0.24, 0.035, 0.015), 'krom', gruppe(rv, [0, B + 1.35, 0], [0, (i * 2 * Math.PI) / 3, 0]), [0.37, 0, 0], [0.75, 0, 0]);
+  // varmeelement: tre bøyde rør på en flens, med koblingshode
+  const glo = malt('krom'); for (let i = 0; i < 3; i++) { const y = B + 0.36 + i * 0.17, z = 0.18; ror([[X - R - 0.2, y, z], [X + 0.85, y, z], [X + 0.85, y, -z], [X - R - 0.2, y, -z]], 0.05, glo, S, 0.17); }
+  flens(S, [X - R - 0.22, B + 0.53, 0], [0, 0, Math.PI / 2], 0.5); nett(syl(0.34, 0.34, 0.5), 'graa', S, [X - R - 0.52, B + 0.53, 0], [0, 0, Math.PI / 2]); nett(syl(0.37, 0.37, 0.07), 'svart', S, [X - R - 0.8, B + 0.53, 0], [0, 0, Math.PI / 2]);
+  // temperaturføler i lomme, med hode
+  const foler = gruppe(S, [X - 0.75, 0, 0.45]); nett(syl(0.05, 0.05, 1.7), 'krom', foler, [0, -0.45, 0]); nett(kule(0.05), 'krom', foler, [0, -1.3, 0]); nett(syl(0.12, 0.12, 0.1, 6), 'messing', foler, [0, 0.42, 0]); nett(syl(0.07, 0.07, 0.3), 'krom', foler, [0, 0.58, 0]); nett(syl(0.21, 0.19, 0.24), 'blaa', foler, [0, 0.82, 0]); dreid([[0, 0.94], [0.23, 0.94], [0.23, 1.0], [0.16, 1.08], [0, 1.1]], 'blaa', foler); const spiss = malt('krom'); nett(syl(0.055, 0.055, 0.28), spiss, foler, [0, -1.16, 0]);
+  // kaldt vann: rør, ventil og stråle
+  const YI = TOPP + 0.75; ror([[4.75, YI, 0], [4.0, YI, 0]], 0.17, 'blaa', S); const kv = ventil(S, [3.5, YI, 0]); ror([[3.05, YI, 0], [X + 1.05, YI, 0], [X + 1.05, TOPP - 0.2, 0]], 0.17, 'blaa', S, 0.35); flens(S, [X + 1.05, TOPP + 0.12, 0], null, 0.31); flens(S, [4.72, YI, 0], [0, 0, Math.PI / 2], 0.33);
+  const stral = nett(syl(0.1, 0.07, 0.42, 20), klart('#5fb2ea', 0.75, 0), S, [X + 1.05, B + H * 0.84 + 0.2, 0]);
+  // regulatorskap
+  const SX = -3.7, SY = 2.35, K = skap(S, [SX, SY, 0.1], 2.1, 2.5, 0.75); nett(rund(1.96, 2.36, 0.06, 0.03), 'hvit', K, [0, 0, 0.33]);
+  nett(rund(1.3, 1.3, 0.08, 0.06), 'svart', K, [0, 0.38, 0.38]); nett(rund(1.12, 0.42, 0.03, 0.02), 'groenn', K, [0, 0.72, 0.42]);
+  const vis1 = tavle(0.52, 0.2), vis2 = tavle(0.52, 0.2); vis1.m.position.set(K.position.x - 0.27, SY + 0.72, 0.1 + 0.445); vis2.m.position.set(K.position.x + 0.27, SY + 0.72, 0.1 + 0.445); S.add(vis1.m, vis2.m);
+  const farger = ['#4f8df0', '#ffb52e', '#35d07f'], soyler = farger.map((c, i) => { const y = 0.36 - i * 0.2; nett(rund(0.72, 0.11, 0.03, 0.01), 'graa', K, [0.16, y, 0.425]); const q = malt('hvit'); q.glo(1, c); const b = nett(rund(1, 0.08, 0.03, 0.01), q, K, [0.16, y, 0.445]); const t = tavle(0.16, 0.16, ['P', 'I', 'D'][i], '#ffffff'); t.m.position.set(SX - 0.4, SY + y, 0.1 + 0.44); S.add(t.m); return b; });
+  // pådragsmåler og vern
+  nett(syl(0.32, 0.32, 0.08), 'krom', K, [-0.45, -0.72, 0.38], [Math.PI / 2, 0, 0]); nett(syl(0.28, 0.28, 0.03), 'keramikk', K, [-0.45, -0.72, 0.425], [Math.PI / 2, 0, 0]); kopier(rund(0.015, 0.06, 0.01, 0.002), 'svart', 11, (o, i) => { const q = 2.3 - (i / 10) * 4.6; o.position.set(-0.45 - Math.sin(q) * 0.22, -0.72 + Math.cos(q) * 0.22, 0.445); o.rotation.z = q; }, K); const viser = gruppe(K, [-0.45, -0.72, 0.455]); nett(rund(0.025, 0.2, 0.012, 0.003), 'roed', viser, [0, 0.08, 0]); nett(syl(0.035, 0.035, 0.03), 'svart', viser, null, [Math.PI / 2, 0, 0]);
+  nett(rund(0.5, 0.5, 0.12, 0.04), 'gul', K, [0.5, -0.72, 0.38]); const vernlys = malt('roed'); nett(syl(0.1, 0.1, 0.08), vernlys, K, [0.5, -0.64, 0.46], [Math.PI / 2, 0, 0]); nett(rund(0.22, 0.07, 0.05, 0.02), 'svart', K, [0.5, -0.86, 0.45]);
+  for (const x of [-0.75, 0.75]) nett(rund(0.16, 1.15, 0.16, 0.03), 'graa', S, [SX + x, 0.58, 0]); nett(rund(2, 0.08, 0.7, 0.02), 'graa', S, [SX, 0.04, 0]);
+  const kraft = malt('gummi'), signal = malt('gummi');
+  slange([[X - 0.95, TOPP + 0.35, 0.45], [X - 1.5, TOPP + 0.75, 0.3], [-2.2, TOPP + 0.55, 0], [SX + 0.3, SY + 1.7, 0], [SX + 0.2, SY + 1.22, 0]], 0.045, signal, S, 90);
+  slange([[SX + 1.05, SY - 0.8, 0.1], [SX + 1.35, SY - 1.1, 0.1], [X - R - 1.35, B + 0.2, 0], [X - R - 0.8, B + 0.5, 0]], 0.075, kraft, S);
+  S.add(skygge(13, 6.6)); S.children.at(-1).position.set(0.2, 0.004, -0.1);
+  // varme bobler ved elementet
+  const boble = Array.from({ length: 14 }, () => nett(kule(0.035), klart('#ffffff', 0.9, 0), S));
+  const mT = s.merke('', [0, 0, 0]); s.merke('Regulator', [SX, SY + 1.5, 0.4]); s.merke('Varmeelement', [X - R - 0.55, B - 0.12, 0.6], 'bred'); s.merke('Kaldt vann', [4.1, YI - 0.55, 0]); const mV = s.merke('Overtemperaturvern', [SX + 0.35, SY - 1.5, 0.5]);
+  const c = new THREE.Color(), kald = new THREE.Color('#4aa3ee'), lun = new THREE.Color('#e9a0c0'), varm = new THREE.Color('#ff5b3d'); let fy = 0, aapen = 0, t = 0;
   tegn3d = (dt) => {
-    const v = Math.min(1, Math.max(0, (r.T - 15) / 75)); vann.material.color.copy(c.copy(kald).lerp(varm, v)); flate.material.color.copy(c).lerp(new THREE.Color(0xffffff), 0.35);
-    const u = r.vern ? 0 : r.u; el.material.color.copy(c.copy(graa).lerp(varm, Math.min(1, u / 50)).lerp(gul, Math.max(0, (u - 50) / 50)));
-    rv.rotation.y += dt * 5; fy += ((r.losFoler ? 1.75 : 0) - fy) * Math.min(1, dt * 4); foler.position.set(X - 0.75, 3.35 + fy * 0.75, 0.6); s.flytt(mT)(X - 0.75 - 1.1, 3.3 + fy * 0.75, 0.7);
-    mT.textContent = `Føler: ${norsk(r.maalt, 0)} °C`; mT.classList.toggle('varsel', r.losFoler); mV.classList.toggle('varsel', r.vern); mV.textContent = r.vern ? 'Vernet har slått av' : 'Overtemperaturvern';
-    stral.visible = r.kaldt > 0; spak.rotation.y += ((r.kaldt > 0 ? 0 : Math.PI / 2) - spak.rotation.y) * Math.min(1, dt * 8);
-    const h = Math.max(0.01, (u / 100) * 1.26); soyle.scale.y = h; soyle.position.y = 1.42 + h / 2;
-    [r.P, r.I, r.D].forEach((x, i) => { const w = Math.max(-1, Math.min(1, (x || 0) / 60)); leds[i].scale.x = Math.max(0.02, Math.abs(w) * 0.55); leds[i].position.x = -3.4 + (Math.sign(w) * leds[i].scale.x) / 2 + 0.3; });
+    t += dt; const k = Math.min(1, Math.max(0, (r.T - 15) / 75)); c.copy(kald).lerp(lun, Math.min(1, k * 2)).lerp(varm, Math.max(0, k * 2 - 1)); v.m.color.copy(c); v.f.color.copy(c).lerp(new THREE.Color('#ffffff'), 0.5); v.sett(H * 0.84, dt * 2.5);
+    const u = r.vern ? 0 : r.u; glo.glo(Math.min(1, u / 45), u > 60 ? '#ffb340' : '#ff5a2c'); kraft.glo(Math.min(0.8, u / 100), '#ff5a2c'); rv.rotation.y += dt * 5;
+    boble.forEach((b, i) => { const f = (t * (0.5 + (i % 3) * 0.12) + i * 0.37) % 1; b.visible = i < u / 7; b.position.set(X - 1.0 + (i * 0.137) % 1.7, B + 0.55 + f * (H * 0.84 - 0.6), 0.3 + Math.sin(i * 2) * 0.25); });
+    fy += ((r.losFoler ? 1 : 0) - fy) * Math.min(1, dt * 4); foler.position.y = TOPP - 0.35 + fy * 1.75; spiss.glo(k * (1 - fy) * 0.7, '#ff5a2c'); signal.glo(r.losFoler ? 0.7 : 0, '#ff5a45');
+    s.flytt(mT)(X - 2.05, TOPP + 0.45 + fy * 1.4, 0.5); mT.textContent = `Føler: ${norsk(r.maalt, 0)} °C`; mT.classList.toggle('varsel', r.losFoler);
+    mV.classList.toggle('varsel', r.vern); mV.textContent = r.vern ? 'Vernet har slått av' : 'Overtemperaturvern'; vernlys.glo(r.vern ? 1 : 0, '#ff3b2a');
+    stral.visible = r.kaldt > 0; aapen += ((r.kaldt > 0 ? 1 : 0) - aapen) * Math.min(1, dt * 7); kv.sett(aapen); viser.rotation.z = 2.3 - (u / 100) * 4.6;
+    vis1.skriv(`${norsk(r.maalt, 0)}°`); vis2.skriv(`${norsk(r.sett, 0)}°`);
+    [r.P, r.I, r.D].forEach((x, i) => { const w = Math.max(-1, Math.min(1, (x || 0) / 60)); soyler[i].scale.x = Math.max(0.015, Math.abs(w) * 0.34); soyler[i].position.x = 0.16 + (Math.sign(w) * soyler[i].scale.x) / 2; });
     s.tegn();
   };
 }

@@ -39,10 +39,12 @@ export function ror(punkter, r, farge, { strek = true, mat, rund = 0.25 } = {}) 
   return m;
 }
 
+// #bilde i adressen: gjennomsiktig bakgrunn og ingen skygge, til bildene på forsiden
+const BILDE = location.hash === '#bilde';
 export function lagScene({ kamera, mal, minAvstand = 5, maksAvstand = 18, bredde = 9, hoyde = 6, stil }) {
   const el = document.getElementById('scene');
   let renderer;
-  try { renderer = new THREE.WebGLRenderer({ antialias: true }); } catch {
+  try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: BILDE }); } catch {
     el.insertAdjacentHTML('afterbegin', '<p class="ikke3d">Nettleseren viser ikke 3D. Diagrammet og knappene virker likevel.</p>');
     return null;
   }
@@ -56,6 +58,7 @@ export function lagScene({ kamera, mal, minAvstand = 5, maksAvstand = 18, bredde
   const gulv = new THREE.Mesh(new THREE.PlaneGeometry(80, 30), new THREE.MeshBasicMaterial({ color: 0xa892f2 }));
   gulv.rotation.x = -Math.PI / 2; gulv.position.z = 11.5; scene.add(gulv);
   if (stil) { scene.background.set(0xffffff); scene.remove(gulv); }
+  if (BILDE) { scene.background = null; renderer.setClearColor(0, 0); }
   const cam = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
   const c = new OrbitControls(cam, renderer.domElement);
   c.target.set(...mal); c.enablePan = false; c.enableDamping = true;
@@ -83,6 +86,7 @@ export function lagScene({ kamera, mal, minAvstand = 5, maksAvstand = 18, bredde
       merker.push([s, new THREE.Vector3(...pos)]); return s;
     },
     tegn() {
+      if (BILDE) scene.traverse((o) => { if (o.userData.skygge) o.visible = false; });
       c.update(); tegnScene(scene, cam);
       for (const [s, p] of merker) {
         v.copy(p).project(cam);
@@ -96,8 +100,8 @@ export function lagScene({ kamera, mal, minAvstand = 5, maksAvstand = 18, bredde
 // Kjører steg(dt) i faste små steg, og tegn(dt) én gang per bilde
 export function kjor(steg, tegn) {
   let sist = performance.now(), rest = 0;
-  const runde = (na) => {
-    const dt = Math.min((na - sist) / 1000, 0.2); sist = na; rest += dt;
+  const runde = (na) => { // første bilde kan ha et tidspunkt før «sist», derfor aldri under 0
+    const dt = Math.max(0, Math.min((na - sist) / 1000, 0.2)); sist = na; rest += dt;
     while (rest >= 0.02) { steg(0.02); rest -= 0.02; }
     tegn(dt); requestAnimationFrame(runde);
   };

@@ -36,6 +36,17 @@ Vedtatt av Even, i rekkefølge:
 Foreslås ikke på nytt:
 - Kolibrimodellen i Phyto Hermes: uklar lisens
 
+## Kvalitetskrav til alle modeller
+Bestemt av Even 29.12.2026: Den nye elektromotoren er standarden for alt som lages.
+
+- **Tegnestil:** `hvordan/egne/stil.js` (malt metall, glass, blekkstrek, myk skygge, hvit bunn). `lagScene({ …, stil: (r) => lagBlekk(r, 4.5) })`. Aldri flate farger, lilla bakgrunn eller de gamle `boks`/`syl`/`form` fra `felles.js`.
+- **Deler:** Bruk `deler.js` (rør, flens, ventil, girmotor, pumpe, føler, tank, skap, skinne, strøm i ledninger) og `land.js` (landskap med lag, hus og skog) før du lager noe nytt. Nye deler som kan brukes igjen, legges der.
+- **Åpnet:** Modellen er snittet opp, eller har en forstørret del, så eleven ser hvordan det virker inni.
+- **Ekte detaljer:** Bolter, klemmer, flenser, lager, ribber, skruer og kabler der de finnes i virkeligheten. En kloss med etikett er ikke godt nok.
+- **Det som skjer, vises i 3D:** Væske, strøm, varme og bevegelse følger simuleringen.
+- **Kontroll før Even får se den:** Se på bilder på PC og mobil (390 px), og sammenlign med elektromotoren og jetmotoren. Ingenting skal sveve, gå gjennom hverandre eller flimre. La modellen gå i minst 15 sekunder og sjekk at tallene og bildet faktisk endrer seg. «Ingen feilmeldinger» er ikke nok.
+- **Bilde til forsiden:** Åpne modellen med `#bilde` i adressen. Da er bakgrunnen gjennomsiktig.
+
 ## Standarder og kilder
 Bestemt av Even 29.12.2026: Alt skal bygge på norske og europeiske standarder. Ingen amerikanske.
 

@@ -135,7 +135,7 @@ export function lagBlekk(renderer, mal = 5) {
   const comp = new T.ShaderMaterial({ uniforms: { tN: { value: rt.texture }, tD: { value: rt.depthTexture }, px: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 1 }, k: { value: 1 }, mal: { value: mal } }, vertexShader: 'void main(){ gl_Position = vec4(position.xy, 0.0, 1.0); }', fragmentShader: BLEKK, transparent: true, depthTest: false, depthWrite: false });
   const qs = new T.Scene(), qc = new T.Camera(), q = new T.Mesh(new T.PlaneGeometry(2, 2), comp); q.frustumCulled = false; qs.add(q);
   let oid = 0; const sz = new T.Vector2();
-  const nmat = (o) => { const m0 = o.material; if (o.userData.nmat?.userData.av === m0) return o.userData.nmat; const m = new T.ShaderMaterial({ uniforms: { oid: { value: (++oid * 0.1372549) % 1 } }, vertexShader: NVS, fragmentShader: NFS, defines: m0.userData.fylt ? { FILLED: '' } : {}, clipping: !!m0.clippingPlanes?.length, side: m0.side }); m.clippingPlanes = m0.clippingPlanes; m.clipIntersection = m0.clipIntersection; m.userData.av = m0; o.userData.nmat = m; return m; };
+  const nmat = (o) => { const m0 = o.material; if (o.userData.nmat?.userData.av === m0) return o.userData.nmat; const m = new T.ShaderMaterial({ uniforms: { oid: { value: ((((o.userData.oid ?? ++oid) * 35) % 253) + 1) / 255 } }, vertexShader: NVS, fragmentShader: NFS, defines: m0.userData.fylt ? { FILLED: '' } : {}, clipping: !!m0.clippingPlanes?.length, side: m0.side }); m.clippingPlanes = m0.clippingPlanes; m.clipIntersection = m0.clipIntersection; m.userData.av = m0; o.userData.nmat = m; return m; };
   renderer.localClippingEnabled = true;
   return (scene, cam) => {
     renderer.getDrawingBufferSize(sz); if (rt.width !== sz.x || rt.height !== sz.y) rt.setSize(sz.x, sz.y);
@@ -153,5 +153,21 @@ export function lagBlekk(renderer, mal = 5) {
 export function skygge(bx, bz) {
   const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'), r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
   r.addColorStop(0, 'rgba(36,40,56,0.34)'); r.addColorStop(0.55, 'rgba(36,40,56,0.14)'); r.addColorStop(1, 'rgba(36,40,56,0)'); g.fillStyle = r; g.fillRect(0, 0, 128, 128);
-  const m = new T.Mesh(new T.PlaneGeometry(bx, bz), new T.MeshBasicMaterial({ map: new T.CanvasTexture(c), transparent: true, depthWrite: false })); m.rotation.x = -Math.PI / 2; m.renderOrder = -1; return m;
+  const m = new T.Mesh(new T.PlaneGeometry(bx, bz), new T.MeshBasicMaterial({ map: new T.CanvasTexture(c), transparent: true, depthWrite: false })); m.rotation.x = -Math.PI / 2; m.renderOrder = -1; m.userData.skygge = true; return m;
+}
+// Som lagSnitt, men rundt den loddrette aksen gjennom (x0, z0). 0 grader er mot leseren, 90 mot høyre.
+export function snittY(a, b, x0 = 0, z0 = 0) {
+  const r = Math.PI / 180, ret = (g) => new T.Vector3(Math.sin(g * r), 0, Math.cos(g * r)), Y = new T.Vector3(0, 1, 0), P = new T.Vector3(x0, 0, z0), midt = ret((a + b) / 2);
+  return [ret(a), ret(b)].map((v) => { const n = Y.clone().cross(v); if (n.dot(midt) > 0) n.negate(); return new T.Plane().setFromNormalAndCoplanarPoint(n, P); });
+}
+// Glass på hvit bunn: nesten usynlig midt på, mørk strek langs kanten og et lyst høylys
+export function glass(farge = '#a9cfe6', kropp = 0.1) {
+  return new T.ShaderMaterial({ uniforms: { color: { value: new T.Color(farge) }, body: { value: kropp } }, transparent: true, depthWrite: false, side: T.DoubleSide, vertexShader: VS,
+    fragmentShader: `uniform vec3 color; uniform float body; varying vec3 vN; varying vec3 vV; varying vec3 vL;
+void main(){
+  vec3 n = normalize(vN), v = normalize(vV); if (!gl_FrontFacing) n = -n; float f = 1.0 - abs(dot(n, v)), kant = smoothstep(0.72, 0.95, f), lys = smoothstep(0.93, 0.985, dot(reflect(-v, n), normalize(vec3(-0.55, 0.45, 0.7))));
+  vec3 col = mix(mix(color, color*0.62, smoothstep(0.3, 0.8, f)), vec3(0.035, 0.05, 0.12), kant); col = mix(col, vec3(1.0), lys*(1.0 - kant));
+  gl_FragColor = vec4(col, max(body + 0.28*smoothstep(0.25, 0.8, f) + 0.5*kant, lys*0.9*(1.0 - kant)));
+  #include <colorspace_fragment>
+}` });
 }
